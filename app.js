@@ -90,7 +90,7 @@ function navigation(){
   const incomplete=Object.values(data.sources).some(s=>!s.ok);
   $('fresh').classList.toggle('warn',incomplete||!fresh);
   $('fresh').innerHTML=`<span>${t('Updated ','更新于 ')}${recent}<span class="stamp">${fresh?' · '+clock(data.updated):''}</span></span>`;
-  $('fresh').title=t('Update history and event sources','更新与活动来源');
+  $('fresh').title=t('Sources','来源');
   $('lang').innerHTML=icon('world')+t('中文','EN');
   $('lang').ariaLabel=t('切换至中文','Switch to English');
   document.documentElement.lang=t('en','zh');
@@ -98,31 +98,34 @@ function navigation(){
   $('search').placeholder=t('look for AI events','搜索 AI 活动');
   $('search').ariaLabel=$('search').placeholder;
   if($('contactRole'))$('contactRole').textContent=t('BioAI PhD Student @ CUHK-SZ','香港中文大学（深圳）生物人工智能博士生');
-  $('foot').innerHTML=`<span>${t('All times are local (UTC+8).','所有时间均为当地时间（UTC+8）。')} · ${t('Listings include','部分活动来自')} ${external('https://yatslist.com/',"Yat’s List (yatslist.com)")}</span><button data-info>${icon('info')}${t('Sources & updates','来源与更新')}</button>`;
+  $('foot').innerHTML=`<span>${t('All times are local (UTC+8).','所有时间均为当地时间（UTC+8）。')}</span><button data-info>${icon('info')}${t('Sources','来源')}</button>`;
 }
 function select(key,sym,options,name=options[0][1]){
   const current=options.find(o=>o[0]===state[key])||options[0];
   return `<label class="select ${state[key]==='all'?'':'chosen'}">${icon(sym)}<span>${esc(current[0]==='all'?name:current[1])}</span>${icon('down')}<select id="filter-${key}" aria-label="${esc(name)}" data-filter="${key}">${options.map(([value,txt])=>`<option value="${esc(value)}" ${current[0]===value?'selected':''}>${esc(txt)}</option>`).join('')}</select></label>`;
 }
-const languageLabels={en:['English','英语'],zh:['Chinese','中文'],cmn:['Mandarin','普通话'],yue:['Cantonese','粤语']};
+const languageLabels={en:['English','英语'],zh:['Chinese (variety unspecified)','中文（未注明语种）'],cmn:['Mandarin','普通话'],yue:['Cantonese','粤语']};
 function languagesFor(e){
   return Array.isArray(e.languages)?e.languages.filter(k=>Object.hasOwn(languageLabels,k)):[];
 }
 function matchesLanguage(e,key){
   if(key==='all')return true;
   const spoken=languagesFor(e);
-  if(key==='unknown')return !spoken.length;
-  return spoken.some(k=>(k==='en'?'en':'zh')===key);
+  if(key==='unknown')return !spoken.some(k=>k!=='zh');
+  return spoken.includes(key);
 }
 function languageText(e){
   const spoken=languagesFor(e);
   if(!spoken.length)return '';
   const names=keys=>keys.map(k=>t(...languageLabels[k])).join(t(' & ','和'));
-  if(e.languageNote==='en-interpretation')return names(spoken.filter(k=>k!=='en'))+t(' with English interpretation','，提供英语传译');
-  if(e.languageNote==='zh-interpretation')return t('English with Chinese interpretation','英语，提供中文传译');
+  const interpreted=spoken.find(k=>e.languageNote===k+'-interpretation');
+  if(interpreted){
+    const name=interpreted==='zh'?t('Chinese','中文'):names([interpreted]);
+    return names(spoken.filter(k=>k!==interpreted))+t(' with '+name+' interpretation','，提供'+name+'传译');
+  }
   if(e.languageNote==='en-support')return t('Cantonese with English support','粤语，提供英语协助');
   if(e.languageNote==='en-talks')return t('English presentations','英语报告');
-  return names(spoken);
+  return e.languageInferred?t('Likely ','可能为')+names(spoken):names(spoken);
 }
 const topicLabels = {research:['AI Research','AI 研究'], robotics:['Robotics','机器人'], applied:['Applied AI','AI 应用'], chips:['Chips & Data Centers','芯片与数据中心']};
 const topicName = key => t(...topicLabels[key]);
@@ -185,7 +188,7 @@ function controls(){
     `<button data-period="${key}" aria-pressed="${state.date===key}">${name}</button>`).join('');
   const formats=[['all',t('All formats','全部形式')],...Object.keys(types).filter(k=>data.events.some(e=>e.type===k)).map(k=>[k,typeName(k)])];
   const ps=[['all',t('Any price','全部票价')],['free',t('Free','免费')],['paid',t('Paid','付费')]];
-  const languages=[['all',t('All languages','全部语言')],['en',t(...languageLabels.en)],['zh',t(...languageLabels.zh)],['unknown',t('Not listed','未注明')]];
+  const languages=[['all',t('All languages','全部语言')],['en',t(...languageLabels.en)],['cmn',t(...languageLabels.cmn)],['yue',t(...languageLabels.yue)],['unknown',t('Not listed','未注明')]];
   $('filters').innerHTML=(state.page==='calendar'?'':select('date','calendar',ds))+
     select('language','speech',languages,t('Event language','活动语言'))+topicSelector()+
     select('format','people',formats,t('Format','形式'))+select('price','ticket',ps);
@@ -348,11 +351,9 @@ function output(){
   let events=data.events.filter(filtersApply);
   const cal=state.page==='calendar',bookmarks=state.page==='saved';
   const filtered=state.q.trim()||state.city!=='all'||state.topics.length||state.date!=='all'||state.format!=='all'||state.price!=='all'||state.language!=='all'||state.day;
-  const hint={
-    en:t('Includes events with English interpretation','含提供英语传译的活动'),
-    zh:t('Includes Mandarin and Cantonese','含普通话和粤语活动'),
-    unknown:t('Language not specified','未注明活动语言')
-  }[state.language]||t('By start date · UTC+8','按开始日期 · UTC+8');
+  const hint=state.language==='all'?t('By start date · UTC+8','按开始日期 · UTC+8'):
+    state.language==='unknown'?t('Spoken language unspecified','未注明具体活动语言'):
+    t('“Likely” is estimated from the announcement','“可能为”表示根据活动介绍推测');
   $('notice').innerHTML=filtered?`<span>${hint}</span><button class="reset" data-reset>${icon('x')}${t('Clear filters','清除筛选')}</button>`:'';
   if(cal) events=calendar(events);
   else $('calendar').innerHTML='';
@@ -409,8 +410,8 @@ function sources(){
     const time=s?.checked?dayText(s.checked)+' · '+clock(s.checked):t('No data','暂无数据');
     return `<div class="row">${external(url,sourceName(key)+city)}<small>${!s?.ok?t('Unavailable · ','暂不可用 · '):''}${time}</small></div>`;
   }).join('');
-  show(`<div class="detail"><h2 id="detailTitle">${t('Sources & updates','来源与更新')}</h2>
-    <p>${t('The daily check is scheduled for 08:47 local time (UTC+8). Each refresh searches event directories, community calendars and university announcements in English and Chinese. Times below show the last successful checks.','每日计划于当地时间 08:47（UTC+8）更新。每次更新都会检索中英文活动平台、社区日历和大学公告。以下为最近一次成功检查的时间。')}</p>
+  show(`<div class="detail"><h2 id="detailTitle">${t('Sources','来源')}</h2>
+    <p>${t('Last updated','上次更新')} <time datetime="${esc(data.updated)}">${dayText(data.updated)} · ${clock(data.updated)} (UTC+8)</time></p>
     ${list}</div>`);
 }
 // Fold iCalendar lines by UTF-8 octet count without splitting multibyte characters.

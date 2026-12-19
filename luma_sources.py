@@ -210,3 +210,42 @@ SOURCES = {
     "luma-community": _source("Luma · AI communities and startups", "startupshk",
                               "tuesday-ai-meetup", "promptinprogress", "hashsocials"),
 }
+
+
+def check_languages(events):
+    """Look at the organizer's own announcement, including cross-listed events."""
+    import languages
+    import photos
+
+    def inspect(url):
+        page = photos._page(url)
+        for tag in page.select('script[type="application/ld+json"]'):
+            record = json.loads(tag.string or "{}")
+            if (isinstance(record, dict) and record.get("@type") == "Event"
+                    and record.get("url") == url):
+                return {"announcementTitle": _clean(record.get("name")),
+                        "announcementBody": _clean(record.get("description"))[:16000],
+                        "agenda": _clean(record.get("description"))[:16000],
+                        "inLanguage": record.get("inLanguage")}
+
+    candidates = {}
+    for e in events:
+        if e.get("languages") and not e.get("languageInferred"):
+            continue
+        url = photos._post(e.get("url"))
+        if url and url.startswith(BASE):
+            candidates.setdefault(url, []).append(e)
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        jobs = {url: pool.submit(inspect, url) for url in sorted(candidates)[:40]}
+        for url, job in jobs.items():
+            try:
+                item = job.result()
+                if not item:
+                    continue
+                for e in candidates[url]:
+                    result = languages.fields(dict(item, city=e["city"]), e["id"])
+                    if result:
+                        e.pop("languageInferred", None)
+                        e.update(result)
+            except Exception as exc:
+                logging.info("Skipping optional language check for %s (%s)", url, type(exc).__name__)

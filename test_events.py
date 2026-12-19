@@ -198,23 +198,30 @@ class TopicAndCoverTests(unittest.TestCase):
             state.topics=['chips','research'];
             assert.equal(filtersApply(sat),true);
             const bilingual={...sat,languages:['en','yue']};
-            for(const key of ['en','zh']){
+            for(const key of ['en','yue']){
                 state.language=key;
                 assert.equal(filtersApply(bilingual),true);
                 assert.equal(filtersApply(sat),false);
-                assert.equal(filtersApply({...sat,languages:['cmn']}),key==='zh');
+                assert.equal(filtersApply({...sat,languages:['cmn']}),false);
                 assert.equal(filtersApply({...sat,languages:['en']}),key==='en');
                 assert.equal(filtersApply({...bilingual,topics:['applied']}),false);
                 zh=!zh;
                 assert.equal(filtersApply(bilingual),true);
                 assert.equal(languageText(bilingual),zh?'英语和粤语':'English & Cantonese');
             }
+            state.language='cmn';
+            assert.equal(filtersApply(bilingual),false);
+            assert.equal(filtersApply({...sat,languages:['cmn']}),true);
+            assert.equal(filtersApply({...sat,languages:['zh']}),false);
+            assert.equal(languageText({...sat,languages:['yue'],languageInferred:true}),'Likely Cantonese');
+            assert.equal(languageText({...sat,languages:['cmn'],languageInferred:true}),'Likely Mandarin');
+            assert.equal(languageText({...sat,languages:['en','yue'],languageNote:'yue-interpretation'}),'English with Cantonese interpretation');
             state.language='unknown';
             assert.equal(filtersApply(bilingual),false);
             assert.equal(filtersApply(sat),true);
             assert.equal(base().language,'all');
             assert.equal(base().format,'all');
-            Object.assign(state,base(),{format:'Workshop',date:'weekend',language:'zh'});
+            Object.assign(state,base(),{format:'Workshop',date:'weekend',language:'yue'});
             assert.equal(filtersApply({...bilingual,type:'Workshop'}),true);
             assert.equal(filtersApply({...bilingual,type:'Meetup'}),false);
             assert.equal(filtersApply({...sat,type:'Workshop'}),false);

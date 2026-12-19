@@ -270,8 +270,15 @@ def yats(city):
         if key == "deqe0s":
             venue = "Gateway Tower 5, Tsim Sha Tsui"
             end = "2026-12-20T17:30:00+08:00"
+        # Yat publishes translated titles for all events. Use the local text
+        # only for Chinese-first ticket platforms, never for translated Luma posts.
+        host = urlsplit(link(a.get("url"))).hostname or ""
+        local_ad = (host in {"www.huodongxing.com", "a.wearesellers.com", "p.eda.cn"}
+                    or re.fullmatch(r"h5-party-[a-z0-9]+\.hudongba\.com", host))
         rows.append(dict(title=title, titleZh=zh, venue=venue, venueZh=text(a.get("venue")), host=text(a.get("organizer_en") or a.get("organizer")),
                          start=start, end=end, type=kind, city=city, summary=desc, fee=price(text(a.get("fee"))), feeZh=text(a.get("fee")),
+                         announcementTitle=text(a.get("title")) if local_ad else "",
+                         announcementBody=summaries[1] if local_ad else "",
                          agenda=description, sourceUrl=a["link"], url=link(a.get("url")), ref=key,
                          languages=a.get("languages") or a.get("language")))
     return rows
@@ -366,6 +373,9 @@ def normalize(item, feed, now):
     e.update(start=start, end=end or None, feed=feed, topics=topics_for(item, feed))
     identity = (e.get("ref") or e.get("url") or e.get("sourceUrl")) + "|" + start[:10]
     e["id"] = sha256(identity.encode()).hexdigest()[:14]
+    if feed in ("aen-sz", "aen-hk", "lianpu", "eventbrite-hk") or feed.startswith("luma-"):
+        item = dict(item, announcementTitle=item.get("titleZh") or item.get("title"),
+                    announcementBody=text(item.get("agenda")))
     e.update(languages.fields(item, e["id"]))
     return e
 
@@ -408,10 +418,12 @@ def combine(rows):
             first = e.copy()
             out.append(first)
         else:
-            if e.get("languages") and not first.get("languages"):
-                first["languages"] = e["languages"]
-                if e.get("languageNote"):
-                    first["languageNote"] = e["languageNote"]
+            if e.get("languages") and (not first.get("languages") or
+                    (first.get("languageInferred") and not e.get("languageInferred"))):
+                for key in ("languages", "languageNote", "languageInferred"):
+                    first.pop(key, None)
+                    if key in e:
+                        first[key] = e[key]
             if e.get("cover") and not first.get("cover"):
                 first.update(cover=e["cover"], coverSource=e["coverSource"])
             for k in ("titleZh", "summary", "host"):
@@ -519,6 +531,7 @@ def refresh(now, path=FILE, providers=None):
     if not final or not any(e["feed"] != "organizer" for e in final):
         raise RuntimeError("No usable feed results. Retaining the existing publication.")
     if providers is None:
+        luma_sources.check_languages(final)
         try:
             import photos
             photos.enrich(final, old.get("events", []))
