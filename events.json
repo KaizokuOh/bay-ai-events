@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-19T21:28:27+08:00",
+  "updated": "2026-12-19T21:30:37+08:00",
   "topicVersion": 4,
   "sources": {
     "hkust": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true
     },
     "hkstp": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true
     },
     "yat-sz": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true
     },
     "yat-hk": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true
     },
     "assistant": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true
     },
     "gm": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true
     },
     "hkust-calendar": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true,
       "label": "HKUST University Event Calendar",
       "page": "https://calendar.hkust.edu.hk/events/new"
     },
     "cuhk-cse": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true,
       "label": "CUHK Computer Science & Engineering",
       "page": "https://www.cse.cuhk.edu.hk/all-events/"
     },
     "hku-cs": {
-      "checked": "2026-12-19T21:04:33+08:00",
-      "ok": false,
+      "checked": "2026-12-19T21:30:37+08:00",
+      "ok": true,
       "label": "HKU Computer Science",
       "page": "https://www.cs.hku.hk/events/"
     },
@@ -57,127 +57,127 @@
       "page": "https://sds.cuhk.edu.cn/en/taxonomy/term/298"
     },
     "slai": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true,
       "label": "Shenzhen Loop Area Institute",
       "page": "https://www.slai.edu.cn/zh-hans/taxonomy/term/184"
     },
     "sustech": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true,
       "label": "Southern University of Science and Technology",
       "page": "https://www.sustech.edu.cn/en/events.html"
     },
     "astri": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true,
       "label": "Hong Kong ASTRI",
       "page": "https://www.astri.org/en/news/events"
     },
     "eventbrite-hk": {
       "checked": "2026-12-19T21:28:27+08:00",
-      "ok": true,
+      "ok": false,
       "label": "Eventbrite · Hong Kong",
       "page": "https://www.eventbrite.hk/d/hong-kong-sar--hong-kong/artificial-intelligence/"
     },
     "luma-hk": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true,
       "label": "Luma · Hong Kong AI and tech",
       "page": "https://luma.com/discover/hongkong/ai"
     },
     "luma-sz": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true,
       "label": "Luma · Shenzhen builders and robotics",
       "page": "https://luma.com/siah"
     },
     "luma-community": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true,
       "label": "Luma · AI communities and startups",
       "page": "https://luma.com/startupshk"
     },
     "aen-sz": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true,
       "label": "AIEventNow · Shenzhen",
       "page": "https://aieventnow.com/city/shenzhen/"
     },
     "aen-hk": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true,
       "label": "AIEventNow · Hong Kong",
       "page": "https://aieventnow.com/city/hongkong/"
     },
     "lianpu": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true,
       "label": "Lianpu · Shenzhen AI",
       "page": "https://lianpu.com/topics/shenzhen-ai"
     },
     "szmeetups": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true,
       "label": "SZMeetups · Tech & Startups",
       "page": "https://szmeetups.com/meetups/tech-and-startups"
     },
     "polyu-comp": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true,
       "label": "PolyU Computing",
       "page": "https://www.polyu.edu.hk/comp/news-and-events/research-seminars-and-conferences/"
     },
     "polyu-eee": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true,
       "label": "PolyU Electrical & Electronic Engineering",
       "page": "https://www.polyu.edu.hk/eee/news-and-events/events/"
     },
     "polyu-ise": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true,
       "label": "PolyU Industrial & Systems Engineering",
       "page": "https://www.polyu.edu.hk/ise/news-and-events/event-listing/"
     },
     "cityu-cs": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true,
       "label": "CityUHK Computer Science",
       "page": "https://www.cs.cityu.edu.hk/en/events/cs-seminars/recent-cs-colloquiums"
     },
     "cityu-ds": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true,
       "label": "CityUHK Data Science",
       "page": "https://www.ds.cityu.edu.hk/en/news-event/seminars/seminar-schedule"
     },
     "hku-lawtech": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true,
       "label": "HKU Law Tech",
       "page": "https://www.lawtech.hku.hk/event/"
     },
     "wqai": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true,
       "label": "GBA AI Calendar",
       "page": "https://wqai.ltd/calendar/"
     },
     "waytoagi": {
-      "checked": "2026-12-19T21:25:19+08:00",
-      "ok": false,
+      "checked": "2026-12-19T21:30:37+08:00",
+      "ok": true,
       "label": "WaytoAGI Events",
       "page": "https://events.waytoagi.com/events"
     },
     "sustech-stat": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true,
       "label": "SUSTech Statistics · Invited talks",
       "page": "https://stat-ds.sustech.edu.cn/portal/list/seminar"
     },
     "sustech-colloquium": {
-      "checked": "2026-12-19T21:28:27+08:00",
+      "checked": "2026-12-19T21:30:37+08:00",
       "ok": true,
       "label": "SUSTech Statistics · Colloquia",
       "page": "https://stat-ds.sustech.edu.cn/portal/list/ssScience"
@@ -3042,6 +3042,30 @@
       "coverSource": "https://luma.com/66b3k49z"
     },
     {
+      "title": "Practical AI with Gemini and NotebookLM · First Session",
+      "titleZh": "AI 實戰課程：掌握 Gemini 應用之道（第二屆首課）",
+      "venue": "HKFYG Building, 21 Pak Fuk Road, North Point",
+      "venueZh": "香港北角百福道21號香港青年協會大廈",
+      "host": "HKFYG Leadership Institute",
+      "fee": "HK$2,150",
+      "summary": "First of four Tuesday and Thursday evening classes on prompting, document research and building a Gemini assistant. Check the organizer’s page for early registration discounts.",
+      "city": "hk",
+      "type": "Workshop",
+      "url": "https://leadershipinstitute.hkfyg.org.hk/events/ai-gemini/",
+      "start": "2027-01-05T19:30:00+08:00",
+      "end": "2027-01-05T21:30:00+08:00",
+      "feed": "organizer",
+      "topics": [
+        "llms",
+        "agents"
+      ],
+      "id": "185178e49a669e",
+      "languages": [
+        "yue"
+      ],
+      "languageNote": "en-support"
+    },
+    {
       "title": "Language Production in the Age of Multilingualism and Generative AI",
       "city": "hk",
       "venue": "LI-3505, City University of Hong Kong, Kowloon Tong",
@@ -4204,6 +4228,28 @@
       ]
     },
     {
+      "title": "Prompt Like a Pro · Microsoft Copilot and AI Agents",
+      "titleZh": "進階 Microsoft Copilot、AI 智能代理與商業內容創作",
+      "venue": "Chamber Theatre, 22/F, United Centre, Admiralty",
+      "host": "Hong Kong General Chamber of Commerce",
+      "fee": "HK$900–1,100",
+      "summary": "Turn source material into a briefing and presentation with Copilot. Bring a laptop with chatbot access. The member fee is HK$900 and non-members pay HK$1,100.",
+      "city": "hk",
+      "type": "Workshop",
+      "url": "https://www.chamber.org.hk/en/event-details/W270114TD/prompt-like-a-pro-advanced-microsoft-copilot-ai-agents-and-business-content-creation",
+      "start": "2027-01-14T14:30:00+08:00",
+      "end": "2027-01-14T17:30:00+08:00",
+      "feed": "organizer",
+      "topics": [
+        "llms",
+        "agents"
+      ],
+      "id": "fe37947824c72b",
+      "languages": [
+        "yue"
+      ]
+    },
+    {
       "city": "sz",
       "title": "AI Writing and Digital Records Management",
       "titleZh": "公文智能写作与档案管理数字化",
@@ -4699,6 +4745,27 @@
       "coverSource": "https://aiforall.hkstp.org/Build_your_AI_assistant.html"
     },
     {
+      "title": "Practical AI for Healthcare Administration",
+      "titleZh": "醫療健康機構 AI 實戰班",
+      "venue": "1/F, HKPC Building, 78 Tat Chee Avenue, Kowloon Tong",
+      "venueZh": "九龍達之路78號生產力大樓一樓",
+      "host": "HKPC Academy",
+      "summary": "Practice drafting appointment reminders, patient information and administrative documents with human review. This workshop covers non-clinical tasks. HKPC confirms places by email.",
+      "city": "hk",
+      "type": "Workshop",
+      "url": "https://www.hkpcacademy.org/f0001427-itib-business-empowerment-%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E6%A9%9F%E6%A7%8B-ai-%E5%AF%A6%E6%88%B0%E7%8F%AD/",
+      "start": "2027-01-20T14:30:00+08:00",
+      "end": "2027-01-20T17:30:00+08:00",
+      "feed": "organizer",
+      "topics": [
+        "llms"
+      ],
+      "id": "a53e21f2d20318",
+      "languages": [
+        "yue"
+      ]
+    },
+    {
       "title": "Semiconductor Asia AI Summit",
       "city": "hk",
       "venue": "Grand Hall, 1/F, Building 12W, Hong Kong Science Park",
@@ -4835,8 +4902,8 @@
         "other"
       ],
       "id": "6c3cb38b9da4ac",
-      "cover": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196414792%2F239812797439%2F1%2Foriginal.20261023-020222?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f009d0df03cdd5da9b17c93449b39438",
-      "coverSource": "https://www.eventbrite.com/e/ai-2030-summit-hong-kong-2027-tickets-1257641101389",
+      "cover": "https://images.lumacdn.com/uploads/v5/84b631a4-fd16-4b20-a299-4740adff5487.png",
+      "coverSource": "https://luma.com/2xcixrxw",
       "summary": "The organizer reviews registrations."
     },
     {
