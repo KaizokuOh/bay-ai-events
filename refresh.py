@@ -14,6 +14,7 @@ from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 
 from academic import AI, HKT, hkstp, hkust
+import languages
 from event_duplicates import alias_signatures
 
 ROOT = Path(__file__).resolve().parent
@@ -271,7 +272,8 @@ def yats(city):
             end = "2026-12-20T17:30:00+08:00"
         rows.append(dict(title=title, titleZh=zh, venue=venue, venueZh=text(a.get("venue")), host=text(a.get("organizer_en") or a.get("organizer")),
                          start=start, end=end, type=kind, city=city, summary=desc, fee=price(text(a.get("fee"))), feeZh=text(a.get("fee")),
-                         agenda=description, sourceUrl=a["link"], url=link(a.get("url")), ref=key))
+                         agenda=description, sourceUrl=a["link"], url=link(a.get("url")), ref=key,
+                         languages=a.get("languages") or a.get("language")))
     return rows
 
 
@@ -297,7 +299,8 @@ def assistant():
         else:
             desc = ""
         rows.append(dict(title=title, city="sz", start=start, end=end, type=kind, venue=e.get("location"), summary=desc, agenda=e.get("description"),
-                         sourceUrl="https://shenzhenassistant.com/events", url=e["url"]))
+                         sourceUrl="https://shenzhenassistant.com/events", url=e["url"],
+                         languages=e.get("languages") or e.get("language")))
     return rows
 
 
@@ -311,7 +314,8 @@ def gm():
             start, end = e.get("local_start_date"), None
         fee = "Free" if e.get("is_free") else (f"{e['currency']} {e['price']}" if e.get("price") else "")
         rows.append(dict(title=e["title"], venue=e.get("venue") or e.get("location"), start=start, end=end, host=e.get("organizer"),
-                         city="hk", type=classify(e["title"]), sourceUrl=e.get("referral_url") or e["url"], url=e.get("registration_url"), fee=fee))
+                         city="hk", type=classify(e["title"]), sourceUrl=e.get("referral_url") or e["url"], url=e.get("registration_url"), fee=fee,
+                         languages=e.get("languages") or e.get("language")))
     return rows
 
 
@@ -362,6 +366,7 @@ def normalize(item, feed, now):
     e.update(start=start, end=end or None, feed=feed, topics=topics_for(item, feed))
     identity = (e.get("ref") or e.get("url") or e.get("sourceUrl")) + "|" + start[:10]
     e["id"] = sha256(identity.encode()).hexdigest()[:14]
+    e.update(languages.fields(item, e["id"]))
     return e
 
 
@@ -403,6 +408,10 @@ def combine(rows):
             first = e.copy()
             out.append(first)
         else:
+            if e.get("languages") and not first.get("languages"):
+                first["languages"] = e["languages"]
+                if e.get("languageNote"):
+                    first["languageNote"] = e["languageNote"]
             if e.get("cover") and not first.get("cover"):
                 first.update(cover=e["cover"], coverSource=e["coverSource"])
             for k in ("titleZh", "summary", "host"):

@@ -72,7 +72,7 @@ END:VEVENT
             {"name": "AI Workshop", "url": url},
             {"name": "AI Workshop", "url": "https://example.org/events/demo"},
             {"name": "Lunch", "url": url + "2"}]}}
-        event = {"@type": "SocialEvent", "name": "AI Workshop", "startDate": "2027-01-09",
+        event = {"@type": "SocialEvent", "name": "AI Workshop", "inLanguage": ["en", "zh"], "startDate": "2027-01-09",
                  "eventStatus": "https://schema.org/EventScheduled",
                  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
                  "location": {"name": "Test", "address": {"addressLocality": "Shenzhen"}}}
@@ -80,6 +80,7 @@ END:VEVENT
             return '<script type="application/ld+json">' + json.dumps({industry.MEETUPS: listing, url: event}[page]) + '</script>'
         item, = industry.szmeetups(fetch, TODAY)
         self.assertEqual(item["title"], "AI Workshop")
+        self.assertEqual(item["languages"], ["en", "zh"])
         event["eventStatus"] = "https://schema.org/EventCancelled"
         self.assertEqual(industry.szmeetups(fetch, TODAY), [])
 

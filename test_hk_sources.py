@@ -18,6 +18,7 @@ UST_DETAIL = """
 <div class="field--name-field-venue">Room 2128A, HKUST</div>
 <div class="field--name-field-time">2:00pm - 5:00pm</div>
 <div class="field--name-field-category">Thesis Defense</div>
+<div class="field--name-field-event-language"><div class="field__item">English</div></div>
 """
 CU_INDEX = """
 <script type="application/ld+json">
@@ -44,6 +45,7 @@ class HKCalendars(unittest.TestCase):
         self.assertEqual(event["start"], "2026-12-21T14:00:00+08:00")
         self.assertEqual(event["end"], "2026-12-21T17:00:00+08:00")
         self.assertIn("Thesis defense", event["title"])
+        self.assertEqual(event["languages"], ["English"])
         self.assertEqual(event["topics"], ["research", "applied"])
         self.assertEqual(event["url"], hk.HKUST + "/events/ai-talk")
 

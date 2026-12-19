@@ -5,6 +5,7 @@ const glyphs = {
   calendar:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.8 2.8v4.4M16.2 2.8v4.4M3 10.2h18"/>',
   bookmark:'<path d="M6 4.5a1.7 1.7 0 0 1 1.7-1.7h8.6A1.7 1.7 0 0 1 18 4.5V21l-6-4.2L6 21z"/>',
   world:'<circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/>',
+  speech:'<path d="M5 3.5h14A2.5 2.5 0 0 1 21.5 6v9a2.5 2.5 0 0 1-2.5 2.5H11L5 21v-3.5A2.5 2.5 0 0 1 2.5 15V6A2.5 2.5 0 0 1 5 3.5zM7 8.5h10m-10 4h6"/>',
   search:'<circle cx="10.5" cy="10.5" r="7.3"/><path d="m16 16 5 5"/>',
   down:'<path d="m6 9 6 6 6-6"/>',prev:'<path d="m15 6-6 6 6 6"/>',next:'<path d="m9 6 6 6-6 6"/>',
   category:'<path d="M3 7.8 12 3l9 4.8-9 4.7zM3 12l9 4.7 9-4.7M3 16.4l9 4.6 9-4.6"/>',
@@ -42,7 +43,7 @@ const fee = e => !e.fee?'': e.fee==='Free'?t('Free','免费'):e.fee==='See optio
 const sourceName = id => data?.sources?.[id]?.label || ({'yat-hk':"Yat’s List (yatslist.com)",'yat-sz':"Yat’s List (yatslist.com)",hkstp:'HKSTP',hkust:'HKUST CSE',assistant:'Shenzhen Assistant',gm:'GMAsia',organizer:t('Event organizer','主办方')})[id] || t('Event listing','活动页面');
 const sourcePages = {'yat-sz':'https://yatslist.com/szevents/','yat-hk':'https://yatslist.com/hkevents/',assistant:'https://shenzhenassistant.com/events',gm:'https://gmasia.ai/events/hong-kong',hkstp:'https://aiforall.hkstp.org/',hkust:'https://cse.hkust.edu.hk/pg/seminars/'};
 const saved = new Set(get('saved',[]));
-const base = () => ({city:'all',date:'all',topics:[],price:'all',q:'',day:'',month:dateKey().slice(0,7),limit:12});
+const base = () => ({city:'all',date:'all',topics:[],price:'all',language:'all',q:'',day:'',month:dateKey().slice(0,7),limit:12});
 const state = {page:'discover',view:get('view','grid'),...base()};
 const fmt = (d,spec) => new Intl.DateTimeFormat(zh?'zh-CN':'en-US',{timeZone:'UTC',...spec}).format(new Date(asDay(d)+'T00:00:00Z'));
 const dayText = d => fmt(d,{month:'short',day:'numeric'});
@@ -91,9 +92,29 @@ function navigation(){
   if($('contactRole'))$('contactRole').textContent=t('BioAI PhD Student @ CUHK-SZ','香港中文大学（深圳）生物人工智能博士生');
   $('foot').innerHTML=`<span>${t('All times are local (UTC+8).','所有时间均为当地时间（UTC+8）。')} · ${t('Listings include','部分活动来自')} ${external('https://yatslist.com/',"Yat’s List (yatslist.com)")}</span><button data-info>${icon('info')}${t('Sources & updates','来源与更新')}</button>`;
 }
-function select(key,sym,options){
+function select(key,sym,options,name=options[0][1]){
   const current=options.find(o=>o[0]===state[key])||options[0];
-  return `<label class="select ${state[key]==='all'?'':'chosen'}">${icon(sym)}<span>${esc(current[1])}</span>${icon('down')}<select id="filter-${key}" aria-label="${options[0][1]}" data-filter="${key}">${options.map(([value,txt])=>`<option value="${esc(value)}" ${current[0]===value?'selected':''}>${esc(txt)}</option>`).join('')}</select></label>`;
+  return `<label class="select ${state[key]==='all'?'':'chosen'}">${icon(sym)}<span>${esc(current[0]==='all'?name:current[1])}</span>${icon('down')}<select id="filter-${key}" aria-label="${esc(name)}" data-filter="${key}">${options.map(([value,txt])=>`<option value="${esc(value)}" ${current[0]===value?'selected':''}>${esc(txt)}</option>`).join('')}</select></label>`;
+}
+const languageLabels={en:['English','英语'],zh:['Chinese','中文'],cmn:['Mandarin','普通话'],yue:['Cantonese','粤语']};
+function languagesFor(e){
+  return Array.isArray(e.languages)?e.languages.filter(k=>Object.hasOwn(languageLabels,k)):[];
+}
+function matchesLanguage(e,key){
+  if(key==='all')return true;
+  const spoken=languagesFor(e);
+  if(key==='unknown')return !spoken.length;
+  return spoken.some(k=>(k==='en'?'en':'zh')===key);
+}
+function languageText(e){
+  const spoken=languagesFor(e);
+  if(!spoken.length)return '';
+  const names=keys=>keys.map(k=>t(...languageLabels[k])).join(t(' & ','和'));
+  if(e.languageNote==='en-interpretation')return names(spoken.filter(k=>k!=='en'))+t(' with English interpretation','，提供英语传译');
+  if(e.languageNote==='zh-interpretation')return t('English with Chinese interpretation','英语，提供中文传译');
+  if(e.languageNote==='en-support')return t('Cantonese with English support','粤语，提供英语协助');
+  if(e.languageNote==='en-talks')return t('English presentations','英语报告');
+  return names(spoken);
 }
 const topicLabels = {research:['AI Research','AI 研究'], robotics:['Robotics','机器人'], applied:['Applied AI','AI 应用'], chips:['Chips & Data Centers','芯片与数据中心']};
 const topicName = key => t(...topicLabels[key]);
@@ -151,12 +172,14 @@ function controls(){
   $('cities').innerHTML=['all','sz','hk'].map(key=>`<button data-city="${key}" aria-pressed="${state.city===key}">${icon(key)}${cityName(key)}</button>`).join('');
   const ds=[['all',t('All dates','全部日期')],['today',t('Today','今天')],['tomorrow',t('Tomorrow','明天')],['weekend',t('This weekend','本周末')],['week',t('Next 7 days','未来7天')],['month',t('Next 30 days','未来30天')]];
   const ps=[['all',t('Any price','全部票价')],['free',t('Free','免费')],['paid',t('Paid','付费')]];
-  $('filters').innerHTML=(state.page==='calendar'?'':select('date','calendar',ds))+topicSelector()+select('price','ticket',ps);
+  const languages=[['all',t('All languages','全部语言')],['en',t(...languageLabels.en)],['zh',t(...languageLabels.zh)],['unknown',t('Not listed','未注明')]];
+  $('filters').innerHTML=(state.page==='calendar'?'':select('date','calendar',ds))+topicSelector()+select('price','ticket',ps)+select('language','speech',languages,t('Event language','活动语言'));
   $('view').innerHTML=['grid','list'].map(k=>`<button data-view="${k}" aria-pressed="${state.view===k}" aria-label="${k==='grid'?t('Grid view','网格视图'):t('List view','列表视图')}">${icon(k)}</button>`).join('');
   $('search').value=state.q;
 }
 function filtersApply(e) {
   if (over(e) || (state.page==='saved' && !saved.has(e.id))) return false;
+  if (!matchesLanguage(e,state.language)) return false;
   if (state.city!=='all' && state.city!==e.city || state.topics.length && !topicsFor(e).some(key=>state.topics.includes(key))) return false;
   if (state.price==='free' && e.fee!=='Free' || state.price==='paid' && (!e.fee || ['Free','See options'].includes(e.fee) || /(?:^|[¥$ ])0(?:\D|$)/.test(e.fee))) return false;
   // Local dates in the feed are already normalized to UTC+8.
@@ -297,17 +320,24 @@ function saveButton(e,detail=false){
   return `<button class="${detail?'action'+(active?' saved':''):'book'}" data-save="${e.id}" aria-label="${name} · ${esc(label(e))}" title="${name}" aria-pressed="${active}">${icon('bookmark')}${detail?(active?t('Saved','已收藏'):t('Save','收藏')):''}</button>`;
 }
 function card(e,cover){
+  const language=languageText(e);
   const date=`<div class="date"><b>${fmt(e.start,{month:'short'})}</b><strong>${Number(e.start.slice(8,10))}</strong></div>`;
   return `<article class="card">${art(e,cover,date)}<div class="body">${meta(e)}<h3>${esc(label(e))}</h3>
     <div class="time">${icon('clock')}${started(e)?t('In progress · ','进行中 · '):''}${stamp(e)}</div>
-    <div class="place">${icon('pin')}<span>${esc(venue(e))}</span></div></div>
-    <button class="open" data-id="${e.id}" data-cover="${cover}" aria-haspopup="dialog" aria-label="${esc(label(e)+' · '+dayText(e.start)+' · '+cityName(e.city))}"></button>${saveButton(e)}</article>`;
+    <div class="place">${icon('pin')}<span>${esc(venue(e))}</span></div>
+    ${language?`<div class="place spoken">${icon('speech')}${esc(language)}</div>`:''}</div>
+    <button class="open" data-id="${e.id}" data-cover="${cover}" aria-haspopup="dialog" aria-label="${esc([label(e),dayText(e.start),cityName(e.city),language].filter(Boolean).join(' · '))}"></button>${saveButton(e)}</article>`;
 }
 function output(){
   let events=data.events.filter(filtersApply);
   const cal=state.page==='calendar',bookmarks=state.page==='saved';
-  const filtered=state.q.trim()||state.city!=='all'||state.topics.length||state.date!=='all'||state.price!=='all'||state.day;
-  $('notice').innerHTML=filtered?`<span>${t('By start date · UTC+8','按开始日期 · UTC+8')}</span><button class="reset" data-reset>${icon('x')}${t('Clear filters','清除筛选')}</button>`:'';
+  const filtered=state.q.trim()||state.city!=='all'||state.topics.length||state.date!=='all'||state.price!=='all'||state.language!=='all'||state.day;
+  const hint={
+    en:t('Includes events with English interpretation','含提供英语传译的活动'),
+    zh:t('Includes Mandarin and Cantonese','含普通话和粤语活动'),
+    unknown:t('Language not specified','未注明活动语言')
+  }[state.language]||t('By start date · UTC+8','按开始日期 · UTC+8');
+  $('notice').innerHTML=filtered?`<span>${hint}</span><button class="reset" data-reset>${icon('x')}${t('Clear filters','清除筛选')}</button>`:'';
   if(cal) events=calendar(events);
   else $('calendar').innerHTML='';
   // Show upcoming starts first. Events in progress are available under Today and in Calendar.
@@ -340,6 +370,7 @@ function details(e,n){
   const item=(sym,txt)=>`<div class="info">${icon(sym)}<span>${esc(txt)}</span></div>`;
   show(art(e,n)+`<div class="detail">${meta(e)}<h2 id="detailTitle">${esc(label(e))}</h2>
     ${item('calendar',stamp(e,true))}${item('pin',venue(e)+' · '+cityName(e.city))}${e.host?item('people',e.host):''}
+    ${item('speech',t('Event language','活动语言')+' · '+(languageText(e)||t('Not listed','未注明')))}
     ${e.summary?`<p>${esc(e.summary)}</p>`:''}
     ${!zh&&e.titleZh&&e.titleZh!==e.title?`<p class="hint">${esc(e.titleZh)}</p>`:''}
     ${zh&&e.feeZh?`<p class="hint">${esc(e.feeZh)}</p>`:''}
@@ -381,7 +412,8 @@ function calendarFile(e) {
     lines.push('DTSTART:'+utc(e.start));
     if(e.end) lines.push('DTEND:'+utc(e.end));
   }
-  lines.push('SUMMARY:'+clean(label(e)),'LOCATION:'+clean(venue(e)+', '+cityName(e.city)),'DESCRIPTION:'+clean((e.summary||'')+'\n'+sourceName(e.feed)+' '+(e.sourceUrl||e.url)),'URL:'+(e.sourceUrl||e.url),'END:VEVENT','END:VCALENDAR');
+  const description=[e.summary,languageText(e),sourceName(e.feed)+' '+(e.sourceUrl||e.url)].filter(Boolean).join('\n');
+  lines.push('SUMMARY:'+clean(label(e)),'LOCATION:'+clean(venue(e)+', '+cityName(e.city)),'DESCRIPTION:'+clean(description),'URL:'+(e.sourceUrl||e.url),'END:VEVENT','END:VCALENDAR');
   return lines.map(fold).join('\r\n')+'\r\n';
 }
 function save(e){

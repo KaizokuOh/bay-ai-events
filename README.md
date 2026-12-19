@@ -1,10 +1,11 @@
 # Bayline
 
-Find in-person AI events in Shenzhen and Hong Kong. Switch between English and Chinese, browse cards or a compact list, and filter by city, start date, topic and price. All times use UTC+8.
+Find in-person AI events in Shenzhen and Hong Kong. Switch between English and Chinese, browse cards or a compact list, and filter by city, start date, topic, price and event language. All times use UTC+8.
 
 - Search by event name, venue, organizer or keyword. Press `/` to focus the search box. Each search word must match somewhere in the listing.
 - Choose any combination of **AI Research**, **Robotics**, **Applied AI** and **Chips & Data Centers**. An event matches if it has at least one selected topic.
 - The default view shows upcoming starts. Choose **Today** to include sessions that started earlier today and are still running. Multi-day events appear under their first date.
+- The event language filter works independently of the site's display language. Chinese includes Mandarin and Cantonese. Bilingual events and events with live interpretation match both languages. Informal assistance alone does not qualify. Select **Not listed** to see events without confirmed language information.
 - Open a listing for its source, organizer website or registration link. Some listings are available in only one language. Verify fees, times and access requirements with the organizer.
 
 ### Restore Calendar, Saved and calendar downloads
@@ -55,7 +56,7 @@ If a group fails, the refresh can reuse its unexpired listings for up to seven d
 
 A separate ChatGPT scheduled search can check the web around **07:00 UTC+8** for events outside the 22 groups and update `web_events.json`. It requires its own schedule and write access to the repository. The installer configures GitHub Pages and Actions only. A commit to that file triggers a refresh, and the regular 08:47 run proceeds independently.
 
-To add an announcement by hand, follow an existing entry in `curated.json`. Both input files use JSON arrays. Include a title, city (`sz` or `hk`), event type, venue, start and organizer URL. For a known time, use a timestamp such as `2027-01-17T10:00:00+08:00`. For an unknown time, use a date such as `2027-01-17`. Date-only end dates are inclusive. The refresh drops expired entries. It regenerates `events.json`, so edits to that output will be overwritten.
+To add an announcement by hand, follow an existing entry in `curated.json`. Both input files use JSON arrays. For curated events, set `"languages": ["en", "zh"]` for both or use a single code. Use `cmn` for Mandarin and `yue` for Cantonese when specified. Omit the field if unknown. Include a title, city (`sz` or `hk`), event type, venue, start and organizer URL. For a known time, use a timestamp such as `2027-01-17T10:00:00+08:00`. For an unknown time, use a date such as `2027-01-17`. Date-only end dates are inclusive. The refresh drops expired entries. It regenerates `events.json`, so edits to that output will be overwritten.
 
 ## Data and images
 
@@ -69,7 +70,7 @@ To add an announcement by hand, follow an existing entry in `curated.json`. Both
 | --- | --- |
 | Public site | `index.html`, `style.css`, `app.js`, `bayline.svg`, `dmsans.woff2`, `OFL.txt`, `harbour.webp`, `events-a.webp`, `events-b.webp`, `events.json` |
 | Supplemental listings | `curated.json`, `web_events.json` |
-| Collection and merging | `refresh.py`, `academic.py`, `photos.py`, `event_duplicates.py` |
+| Collection and merging | `refresh.py`, `academic.py`, `languages.py`, `photos.py`, `event_duplicates.py` |
 | Additional sources | `directory_sources.py`, `hk_sources.py`, `industry_sources.py`, `luma_sources.py`, `sz_sources.py` |
 | Offline tests | `test_events.py`, `test_event_duplicates.py`, `test_directory_sources.py`, `test_hk_sources.py`, `test_industry_sources.py`, `test_luma_sources.py`, `test_sz_sources.py` |
 | Setup and deployment | `README.md`, `publish.py`, `requirements.txt`, `.github/workflows/pages.yml` |

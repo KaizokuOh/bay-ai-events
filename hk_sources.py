@@ -76,6 +76,9 @@ def _ust_detail(html, url, today):
     if defense:
         title = "Thesis defense · " + title
     event = _event(title, venue, start, end, url, "HKUST", kind)
+    spoken = soup.select(".field--name-field-event-language .field__item")
+    if spoken:
+        event["languages"] = [_text(el) for el in spoken]
     if defense:
         event["summary"] = "University thesis defense. Check with the department about visitor access before travelling."
     image = soup.select_one(".field--name-field-event-image img[src]")

@@ -249,7 +249,8 @@ def szmeetups(fetch, today):
                 continue
             rows.append(dict(city="sz", title=e["name"], type=_kind(e["name"]), url=url,
                              start=e["startDate"], end=e.get("endDate"), venue=location["name"],
-                             host=e.get("organizer", {}).get("name"), agenda=e.get("description")))
+                             host=e.get("organizer", {}).get("name"), agenda=e.get("description"),
+                             languages=e.get("inLanguage")))
     return rows
 
 

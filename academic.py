@@ -6,6 +6,7 @@ from datetime import date, datetime, timedelta, timezone
 from urllib.parse import urljoin, urlsplit
 
 from bs4 import BeautifulSoup
+import languages
 
 HKSTP = "https://aiforall.hkstp.org/"
 HKUST = "https://cse.hkust.edu.hk/pg/seminars/"
@@ -70,6 +71,18 @@ def _link(base, anchor):
     return None
 
 
+def _workshop_languages(detail, fetch):
+    """HKSTP declares the workshop language in its registration form."""
+    form = detail.find("a", href=re.compile(r"^https://hkstp\.wufoo\.com/forms/[a-zA-Z0-9]+/?$"))
+    if form:
+        try:
+            page = BeautifulSoup(fetch(form["href"]), "html.parser")
+            return languages.fields({"agenda": _text(page)[:800]}, "")
+        except Exception as exc:
+            logging.warning("HKSTP workshop language unavailable (%s)", type(exc).__name__)
+    return {}
+
+
 def hkstp(fetch, today):
     """The AI for All programme lists dates on its index and times on detail pages."""
     page = BeautifulSoup(fetch(HKSTP), "html.parser")
@@ -106,7 +119,7 @@ def hkstp(fetch, today):
             failures += 1
             continue
         events.append(dict(title=title, city="hk", venue=venue, start=start, end=end,
-                           url=url, host="HKSTP", type="Workshop"))
+                           url=url, host="HKSTP", type="Workshop", **_workshop_languages(detail, fetch)))
     if failures and not events:
         raise ValueError("No HKSTP detail pages could be parsed")
     return events

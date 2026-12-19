@@ -19,6 +19,32 @@ EVENT = dict(title="AI meetup", city="sz", type="Meetup", start="2027-01-15",
 
 
 class ListingTests(unittest.TestCase):
+    def test_explicit_event_languages_survive_cache(self):
+        for fields, labels in [
+            (dict(languages=["en-US", "zh-HK", "English"]), ["en", "zh"]),
+            (dict(agenda="Language: English and Cantonese"), ["en", "yue"]),
+            (dict(agenda="Language: Chinese (Cantonese) and English"), ["yue", "en"]),
+            (dict(agenda="Language: Mandarin with live English interpretation"), ["cmn", "en"]),
+            (dict(agenda="Language: English with Chinese interpretation"), ["en", "zh"]),
+            (dict(agenda="Language: Chinese with English subtitles"), ["zh"]),
+            (dict(agenda="本次活动以普通话和英语进行。"), ["cmn", "en"]),
+            (dict(agenda="工作坊以粵語進行，附英語支援"), ["yue"]),
+            (dict(agenda="The talks will be delivered in English."), ["en"]),
+            (dict(agenda="活動語言：中英雙語"), ["zh", "en"]),
+            (dict(agenda="Held in Chinese University of Hong Kong. English language models."), []),
+            (dict(titleZh="英语和粤语字幕生成", languages=[123, "TBC", None]), []),
+        ]:
+            with self.subTest(fields=fields):
+                row = refresh.normalize(dict(EVENT, **fields), "test", NOW)
+                self.assertEqual(row.get("languages", []), labels)
+                self.assertEqual(refresh.normalize(row, "test", NOW), row)
+
+    def test_keep_languages_from_duplicate_source(self):
+        original = dict(EVENT, languages=["cmn", "en"], languageNote="en-interpretation")
+        merged, = refresh.combine([EVENT, original])
+        self.assertEqual(merged["languages"], original["languages"])
+        self.assertEqual(merged["languageNote"], original["languageNote"])
+
     def test_utc_crosses_local_midnight(self):
         self.assertEqual(refresh.local("2027-01-01T17:15:00Z"), "2027-01-02T01:15:00+08:00")
         with self.assertRaises(ValueError):
@@ -161,6 +187,22 @@ class TopicAndCoverTests(unittest.TestCase):
             }
             state.topics=['chips','research'];
             assert.equal(filtersApply(sat),true);
+            const bilingual={...sat,languages:['en','yue']};
+            for(const key of ['en','zh']){
+                state.language=key;
+                assert.equal(filtersApply(bilingual),true);
+                assert.equal(filtersApply(sat),false);
+                assert.equal(filtersApply({...sat,languages:['cmn']}),key==='zh');
+                assert.equal(filtersApply({...sat,languages:['en']}),key==='en');
+                assert.equal(filtersApply({...bilingual,topics:['applied']}),false);
+                zh=!zh;
+                assert.equal(filtersApply(bilingual),true);
+                assert.equal(languageText(bilingual),zh?'英语和粤语':'English & Cantonese');
+            }
+            state.language='unknown';
+            assert.equal(filtersApply(bilingual),false);
+            assert.equal(filtersApply(sat),true);
+            assert.equal(base().language,'all');
         `;
         const stub = {addEventListener(){},getElementById(){return this;}};
         require('node:vm').runInNewContext(source + checks, {
@@ -208,6 +250,18 @@ class PublicationTests(unittest.TestCase):
 
 
 class AcademicTests(unittest.TestCase):
+    def test_workshop_registration_form_language_is_optional(self):
+        form = "https://hkstp.wufoo.com/forms/test123/"
+        detail = academic.BeautifulSoup(f'<a href="{form}">Register</a>', "html.parser")
+        reader = Mock(return_value="<strong>Language</strong> : English")
+        self.assertEqual(academic._workshop_languages(detail, reader), {"languages": ["en"]})
+        reader.assert_called_once_with(form)
+        with self.assertLogs(level="WARNING"):
+            self.assertEqual(academic._workshop_languages(detail, Mock(side_effect=TimeoutError)), {})
+        detail.a["href"] = "https://hkstp.wufoo.com.example.com/forms/test123/"
+        self.assertEqual(academic._workshop_languages(detail, reader), {})
+        reader.assert_called_once_with(form)
+
     def test_hkust_filters_by_topic_and_venue(self):
         row = ('<tr><td>5 January 2027 15:00–16:00</td><td>{}</td>'
                '<td><a href="talk.html">{}</a></td></tr>')

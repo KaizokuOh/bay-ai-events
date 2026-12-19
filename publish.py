@@ -17,7 +17,7 @@ FILES = [
     "index.html", "style.css", "app.js", "bayline.svg", "dmsans.woff2", "OFL.txt",
     "harbour.webp", "events-a.webp", "events-b.webp",
     "events.json", "curated.json", "web_events.json",
-    "refresh.py", "academic.py", "photos.py", "event_duplicates.py",
+    "refresh.py", "academic.py", "languages.py", "photos.py", "event_duplicates.py",
     "test_events.py", "test_event_duplicates.py",
     *[f"{name}_sources.py" for name in SOURCE_MODULES],
     *[f"test_{name}_sources.py" for name in SOURCE_MODULES],
