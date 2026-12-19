@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-19T20:56:44+08:00",
+  "updated": "2026-12-19T21:04:33+08:00",
   "topicVersion": 2,
   "sources": {
     "hkust": {
-      "checked": "2026-12-19T20:56:44+08:00",
+      "checked": "2026-12-19T21:04:33+08:00",
       "ok": true
     },
     "hkstp": {
-      "checked": "2026-12-19T20:56:44+08:00",
+      "checked": "2026-12-19T21:04:33+08:00",
       "ok": true
     },
     "yat-sz": {
-      "checked": "2026-12-19T20:56:44+08:00",
+      "checked": "2026-12-19T21:04:33+08:00",
       "ok": true
     },
     "yat-hk": {
-      "checked": "2026-12-19T20:56:44+08:00",
+      "checked": "2026-12-19T21:04:33+08:00",
       "ok": true
     },
     "assistant": {
-      "checked": "2026-12-19T20:56:44+08:00",
+      "checked": "2026-12-19T21:04:33+08:00",
       "ok": true
     },
     "gm": {
-      "checked": "2026-12-19T20:56:44+08:00",
+      "checked": "2026-12-19T21:04:33+08:00",
       "ok": true
     },
     "hkust-calendar": {
-      "checked": "2026-12-19T20:56:44+08:00",
+      "checked": "2026-12-19T21:04:33+08:00",
       "ok": true,
       "label": "HKUST University Event Calendar",
       "page": "https://calendar.hkust.edu.hk/events/new"
     },
     "cuhk-cse": {
-      "checked": "2026-12-19T20:56:44+08:00",
+      "checked": "2026-12-19T21:04:33+08:00",
       "ok": true,
       "label": "CUHK Computer Science & Engineering",
       "page": "https://www.cse.cuhk.edu.hk/all-events/"
     },
     "hku-cs": {
-      "checked": "2026-12-19T20:56:44+08:00",
+      "checked": "2026-12-19T21:04:33+08:00",
       "ok": true,
       "label": "HKU Computer Science",
       "page": "https://www.cs.hku.hk/events/"
@@ -57,19 +57,19 @@
       "page": "https://sds.cuhk.edu.cn/en/taxonomy/term/298"
     },
     "slai": {
-      "checked": "2026-12-19T20:56:44+08:00",
+      "checked": "2026-12-19T21:04:33+08:00",
       "ok": true,
       "label": "Shenzhen Loop Area Institute",
       "page": "https://www.slai.edu.cn/zh-hans/taxonomy/term/184"
     },
     "sustech": {
-      "checked": "2026-12-19T20:56:44+08:00",
+      "checked": "2026-12-19T21:04:33+08:00",
       "ok": true,
       "label": "Southern University of Science and Technology",
       "page": "https://www.sustech.edu.cn/en/events.html"
     },
     "astri": {
-      "checked": "2026-12-19T20:56:44+08:00",
+      "checked": "2026-12-19T21:04:33+08:00",
       "ok": true,
       "label": "Hong Kong ASTRI",
       "page": "https://www.astri.org/en/news/events"
@@ -81,43 +81,43 @@
       "page": "https://www.eventbrite.hk/d/hong-kong-sar--hong-kong/artificial-intelligence/"
     },
     "luma-hk": {
-      "checked": "2026-12-19T20:56:44+08:00",
+      "checked": "2026-12-19T21:04:33+08:00",
       "ok": true,
       "label": "Luma · Hong Kong AI and tech",
       "page": "https://luma.com/discover/hongkong/ai"
     },
     "luma-sz": {
-      "checked": "2026-12-19T20:56:44+08:00",
+      "checked": "2026-12-19T21:04:33+08:00",
       "ok": true,
       "label": "Luma · Shenzhen builders and robotics",
       "page": "https://luma.com/siah"
     },
     "luma-community": {
-      "checked": "2026-12-19T20:56:44+08:00",
+      "checked": "2026-12-19T21:04:33+08:00",
       "ok": true,
       "label": "Luma · AI communities and startups",
       "page": "https://luma.com/startupshk"
     },
     "aen-sz": {
-      "checked": "2026-12-19T20:56:44+08:00",
+      "checked": "2026-12-19T21:04:33+08:00",
       "ok": true,
       "label": "AIEventNow · Shenzhen",
       "page": "https://aieventnow.com/city/shenzhen/"
     },
     "aen-hk": {
-      "checked": "2026-12-19T20:56:44+08:00",
+      "checked": "2026-12-19T21:04:33+08:00",
       "ok": true,
       "label": "AIEventNow · Hong Kong",
       "page": "https://aieventnow.com/city/hongkong/"
     },
     "lianpu": {
-      "checked": "2026-12-19T20:56:44+08:00",
+      "checked": "2026-12-19T21:04:33+08:00",
       "ok": true,
       "label": "Lianpu · Shenzhen AI",
       "page": "https://lianpu.com/topics/shenzhen-ai"
     },
     "szmeetups": {
-      "checked": "2026-12-19T20:56:44+08:00",
+      "checked": "2026-12-19T21:04:33+08:00",
       "ok": true,
       "label": "SZMeetups · Tech & Startups",
       "page": "https://szmeetups.com/meetups/tech-and-startups"
@@ -144,6 +144,10 @@
         "applied"
       ],
       "id": "1b18531dbb3777",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://wimg.huodongxing.com/logo/202612/7889699421300/496178477924172_v2.jpg@!wmlogo",
       "coverSource": "https://www.huodongxing.com/event/7889699421300"
     },
@@ -209,29 +213,6 @@
       "id": "a186fc45564ba6"
     },
     {
-      "title": "FIRST Conference: 2nd Intelligent Robotics Academic & Industrial Frontier Forum and Shenzhen Robotics Association Annual Conference",
-      "titleZh": "FIRST大会·第二届智能机器人学术产业前沿论坛暨深圳市机器人协会年会",
-      "venue": "Xingheji Hotel Shenzhen",
-      "venueZh": "深圳星河吉酒店",
-      "host": "Shenzhen Robotics Association (supported by FAIR plus)",
-      "type": "Conference",
-      "city": "sz",
-      "fee": "From ¥800",
-      "feeZh": "¥800起",
-      "ref": "9xpzqa",
-      "sourceUrl": "https://yatslist.com/e/9xpzqa/?ref=agent",
-      "url": "https://fairplus.cn/en/category/exhibition-news/",
-      "start": "2026-12-19T09:00:00+08:00",
-      "end": "2026-12-19T21:00:00+08:00",
-      "feed": "yat-sz",
-      "topics": [
-        "research",
-        "robotics",
-        "applied"
-      ],
-      "id": "d8cd44954565b9"
-    },
-    {
       "title": "Startup Project Roadshow · Shenzhen (Dream City, weekends)",
       "titleZh": "创业项目路演 · 深圳（深圳梦想城，每周六日）",
       "venue": "Shenzhen Dream City, Xixiang, Bao'an",
@@ -251,6 +232,10 @@
         "applied"
       ],
       "id": "9a80f0c5b1555e",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://wimg.huodongxing.com/logo/202611/6886535419100/336156496437577_v2.jpg@!wmlogo",
       "coverSource": "https://www.huodongxing.com/event/6886535419100"
     },
@@ -276,6 +261,10 @@
         "robotics"
       ],
       "id": "bbc9633fcd7b33",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/570ff8f33439.jpg",
       "coverSource": "https://aieventnow.com/e/c1288544e7/"
     },
@@ -298,6 +287,10 @@
         "applied"
       ],
       "id": "08b73c458c661a",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://assets.qundaosys.com/uploads/web-event-cover/0000/web-event-cover_admin8_17974787420446058_md.webp",
       "coverSource": "https://lianpu.com/event/ai-hardware-co-creation-salon"
     },
@@ -322,6 +315,10 @@
         "applied"
       ],
       "id": "e235d3c100bd14",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://img-user-resource-uc.hudongba.cn/upload/_oss/userpartyimg/202612/14/1071000051797213043097_party0.png?x-oss-process=style/pc-detail-post-image",
       "coverSource": "https://h5-party-yss77.hudongba.com/party/yss77.html"
     },
@@ -346,6 +343,10 @@
         "applied"
       ],
       "id": "6bacbbca0de31f",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/f9dd5ecea5ad.jpg",
       "coverSource": "https://aieventnow.com/e/245f99f727/"
     },
@@ -369,6 +370,10 @@
         "applied"
       ],
       "id": "05f5950252c933",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://img-user-resource-uc.hudongba.cn/jootun_user_resource/upload/U36_3u8hwu/image/202612/12_1797049582384_548_2091.jpg?x-oss-process=style/pc-detail-post-image",
       "coverSource": "https://h5-party-0ys77.hudongba.com/party/0ys77.html"
     },
@@ -391,7 +396,11 @@
       "topics": [
         "applied"
       ],
-      "id": "12a5aa0141057b"
+      "id": "12a5aa0141057b",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "title": "Dec 20 Startup Project Roadshow · Shenzhen",
@@ -413,6 +422,10 @@
         "applied"
       ],
       "id": "10f18f66946585",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://wimg.huodongxing.com/logo/202612/9891475672611/536190802856616_v2.jpg@!wmlogo",
       "coverSource": "https://www.huodongxing.com/event/9891475672611"
     },
@@ -460,6 +473,10 @@
         "applied"
       ],
       "id": "8b0d392b69e054",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/cfbb2a5cfc3b.jpg",
       "coverSource": "https://aieventnow.com/e/0c60c59250/"
     },
@@ -483,6 +500,10 @@
         "applied"
       ],
       "id": "6f08f6a99c53c3",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/aca417173550.jpg",
       "coverSource": "https://aieventnow.com/e/70a9b39390/"
     },
@@ -505,7 +526,11 @@
       "topics": [
         "applied"
       ],
-      "id": "a77965de8b83de"
+      "id": "a77965de8b83de",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "city": "sz",
@@ -526,7 +551,11 @@
         "robotics",
         "applied"
       ],
-      "id": "7af06a284bb0ab"
+      "id": "7af06a284bb0ab",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "title": "Huanlema OPC × Yingqing AI Joint Hands-on Salon: Easy Automated Customer Acquisition with Yingqing AI",
@@ -569,6 +598,10 @@
         "applied"
       ],
       "id": "988af1e5554433",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/3fbc842c71a8.jpg",
       "coverSource": "https://aieventnow.com/e/17dbbc4480/"
     },
@@ -594,6 +627,10 @@
         "applied"
       ],
       "id": "20914927cf307d",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/4d0770287f2b.jpg",
       "coverSource": "https://aieventnow.com/e/d951f443df/"
     },
@@ -696,6 +733,10 @@
         "applied"
       ],
       "id": "452d49ddb549c7",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://wimg.huodongxing.com/logo/202612/2892041765500/596194734665480_v2.jpg@!wmlogo",
       "coverSource": "https://www.huodongxing.com/event/2892041765500"
     },
@@ -782,7 +823,11 @@
       ],
       "id": "7559c732adf971",
       "cover": "https://images.lumacdn.com/uploads/3e/b9c13a56-e01d-4ab0-895f-f8c49eeb85b8.png",
-      "coverSource": "https://luma.com/dvjez9cq"
+      "coverSource": "https://luma.com/dvjez9cq",
+      "languages": [
+        "en"
+      ],
+      "languageInferred": true
     },
     {
       "title": "GAIC 2026: Global AI Conference",
@@ -806,6 +851,10 @@
         "applied"
       ],
       "id": "c35f2b80b8606f",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/b932bfba593f.jpg",
       "coverSource": "https://aieventnow.com/e/8e39303784/"
     },
@@ -829,6 +878,10 @@
         "applied"
       ],
       "id": "1d3a6c8a920671",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/24c4a930081e.jpg",
       "coverSource": "https://aieventnow.com/e/b1a63fbf43/"
     },
@@ -876,6 +929,10 @@
         "applied"
       ],
       "id": "e41af21afaaf8c",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/acf9727cccd1.jpg",
       "coverSource": "https://aieventnow.com/e/e462232248/"
     },
@@ -899,6 +956,10 @@
         "applied"
       ],
       "id": "b3cbb92ebd3f2c",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/d73aae3d0387.jpg",
       "coverSource": "https://aieventnow.com/e/ceba7151c2/"
     },
@@ -967,6 +1028,10 @@
         "applied"
       ],
       "id": "afa7589291a1ec",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/6dc4de96ba89.jpg",
       "coverSource": "https://aieventnow.com/e/915d924bbf/"
     },
@@ -989,7 +1054,11 @@
       "topics": [
         "applied"
       ],
-      "id": "9a1ff8b0003913"
+      "id": "9a1ff8b0003913",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "title": "AI + Brand Global Expansion & ToB Channel Onboarding — Luohu Session",
@@ -1011,6 +1080,10 @@
         "applied"
       ],
       "id": "679154f54c76be",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/b8da9b29b19c.jpg",
       "coverSource": "https://aieventnow.com/e/3bd0181c9a/"
     },
@@ -1034,6 +1107,10 @@
         "applied"
       ],
       "id": "7aae0fe7b031b6",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://assets.qundaosys.com/uploads/web-event-cover/0000/web-event-cover_admin8_17975668005071476_md.webp",
       "coverSource": "https://lianpu.com/event/opc-ai-chuangye-bimenhuit"
     },
@@ -1057,6 +1134,10 @@
         "applied"
       ],
       "id": "37dac70097b3b0",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/b02dd5495447.jpg",
       "coverSource": "https://aieventnow.com/e/1cb33d8cba/"
     },
@@ -1075,9 +1156,13 @@
         "research"
       ],
       "id": "047598647fa298",
+      "languages": [
+        "en"
+      ],
       "cover": "https://images.lumacdn.com/uploads/in/1aabe7e8-b6ba-4975-872c-66d8bcfbdf30.jpg",
       "coverSource": "https://luma.com/26j6u4gs",
-      "host": "SIAH"
+      "host": "SIAH",
+      "languageInferred": true
     },
     {
       "title": "Thesis defense · Structured Multi-Agent System for Kernel Data Race Hunting",
@@ -1117,7 +1202,11 @@
       "topics": [
         "applied"
       ],
-      "id": "4a41433d97b1ac"
+      "id": "4a41433d97b1ac",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "title": "SigmaStar Comake Developer Conference",
@@ -1178,6 +1267,10 @@
         "applied"
       ],
       "id": "344005d14c233e",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://assets.qundaosys.com/uploads/web-event-cover/0000/web-event-cover_admin8_17975667603771776_md.webp",
       "coverSource": "https://lianpu.com/event/chuhai-qiye-ai-zhuanxing-shizhan-gongzuofang"
     },
@@ -1200,7 +1293,11 @@
       "topics": [
         "applied"
       ],
-      "id": "a7b0d75ae7c85b"
+      "id": "a7b0d75ae7c85b",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "title": "AI x TikTok Latin America operations summit",
@@ -1221,6 +1318,10 @@
         "applied"
       ],
       "id": "0f787809f1d325",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://img-user-resource-uc.hudongba.cn/jootun_user_resource/upload/U36_yst1zu/image/202611/16_1794810671984_1305_9994.png?x-oss-process=style/pc-detail-post-image",
       "coverSource": "https://h5-party-ebz77.hudongba.com/party/ebz77.html"
     },
@@ -1245,6 +1346,10 @@
         "applied"
       ],
       "id": "0c04ba37c880d3",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://img-user-resource-uc.hudongba.cn/jootun_user_resource/upload/U36_qaz6a/image/202612/10_1796892216354_1228_6392.png?x-oss-process=style/pc-detail-post-image",
       "coverSource": "https://h5-party-axf77.hudongba.com/party/axf77.html"
     },
@@ -1268,6 +1373,10 @@
         "applied"
       ],
       "id": "954e806b42c83f",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://assets.qundaosys.com/uploads/web-event-cover/0000/web-event-cover_admin8_17975667200166636_md.webp",
       "coverSource": "https://lianpu.com/event/ai-cross-border-social-media-fde-salon"
     },
@@ -1290,6 +1399,10 @@
         "applied"
       ],
       "id": "cad250ed860f1d",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://img-user-resource-uc.hudongba.cn/upload/_oss/userpartyimg/202612/14/1153645581797211809731_party0.png?x-oss-process=style/pc-detail-post-image",
       "coverSource": "https://h5-party-sfs77.hudongba.com/party/sfs77.html"
     },
@@ -1315,7 +1428,11 @@
       ],
       "id": "345e30b65cd6c1",
       "cover": "https://aieventnow.com/covers/864b270aa17b.jpg",
-      "coverSource": "https://aieventnow.com/e/69e6e9bfc7/"
+      "coverSource": "https://aieventnow.com/e/69e6e9bfc7/",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "title": "Back to the Future · A Pearl Social Salon",
@@ -1338,6 +1455,10 @@
         "applied"
       ],
       "id": "864bc9350ece6b",
+      "languages": [
+        "en"
+      ],
+      "languageInferred": true,
       "cover": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/uploads/um/c89f63cb-86c1-4d6e-bb1b-0e74c936e063.png",
       "coverSource": "https://luma.com/bm83z0iv"
     },
@@ -1362,7 +1483,11 @@
         "robotics",
         "applied"
       ],
-      "id": "b5a17c984e464d"
+      "id": "b5a17c984e464d",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "city": "sz",
@@ -1383,7 +1508,11 @@
       "topics": [
         "applied"
       ],
-      "id": "4c7aa582aae3ee"
+      "id": "4c7aa582aae3ee",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "title": "\"Silver\" Leading New Business: New Opportunities for Age-Friendly Products Going Global",
@@ -1405,6 +1534,10 @@
         "applied"
       ],
       "id": "3a974393a9df00",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://wimg.huodongxing.com/logo/202611/1888720140700/636191629158144_v2.jpg@!wmlogo",
       "coverSource": "https://www.huodongxing.com/event/1888720140700"
     },
@@ -1428,6 +1561,10 @@
         "applied"
       ],
       "id": "ff5bcb15fb9ec6",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/28d121a71995.jpg",
       "coverSource": "https://aieventnow.com/e/90f13f11e5/"
     },
@@ -1451,6 +1588,10 @@
         "applied"
       ],
       "id": "3a56ea9b650895",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://img-user-resource-uc.hudongba.cn/jootun_user_resource/upload/U36_5esxcu/image/202612/18_1797565304439_1271_9477.png?x-oss-process=style/pc-detail-post-image",
       "coverSource": "https://h5-party-y10t7.hudongba.com/party/y10t7.html"
     },
@@ -1473,7 +1614,11 @@
       "topics": [
         "applied"
       ],
-      "id": "b987ac25c8e7e5"
+      "id": "b987ac25c8e7e5",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "city": "sz",
@@ -1494,7 +1639,11 @@
       "topics": [
         "applied"
       ],
-      "id": "b6928e0f809d4c"
+      "id": "b6928e0f809d4c",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "title": "Amazon Advertising Full-Funnel Growth Bootcamp (Shenzhen)",
@@ -1515,6 +1664,10 @@
         "applied"
       ],
       "id": "3f5b5de955f46d",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://oss-twzg-activity.oss-cn-shenzhen.aliyuncs.com/uploadfile/2026/10/22/971703981648646144.jpg",
       "coverSource": "https://a.wearesellers.com/course/it/629"
     },
@@ -1538,6 +1691,10 @@
         "applied"
       ],
       "id": "50ded524365f07",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://assets.qundaosys.com/uploads/web-event-cover/0000/web-event-cover_admin8_17975667802083019_md.webp",
       "coverSource": "https://lianpu.com/event/ai-zhong-xie-kua-jing-fa-ze-cong-yun-ying-xuan-pin-dao-guang"
     },
@@ -1560,7 +1717,11 @@
       "topics": [
         "applied"
       ],
-      "id": "2193eb855ed3c5"
+      "id": "2193eb855ed3c5",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "title": "Year-End: Do the AI Math for Your Cross-Border Team",
@@ -1582,6 +1743,10 @@
         "applied"
       ],
       "id": "c31de9ad9c28ac",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://wimg.huodongxing.com/logo/202612/9891187631100/636188803110399_v2.jpg@!wmlogo",
       "coverSource": "https://www.huodongxing.com/event/9891187631100"
     },
@@ -1606,6 +1771,10 @@
         "applied"
       ],
       "id": "cc836e6a8c3311",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/2006304c8f3c.jpg",
       "coverSource": "https://aieventnow.com/e/c9d1cea34f/"
     },
@@ -1629,6 +1798,10 @@
         "applied"
       ],
       "id": "7cdfcb838a4ee9",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/8b3322f07617.jpg",
       "coverSource": "https://aieventnow.com/e/c6c7c15628/"
     },
@@ -1652,6 +1825,10 @@
         "applied"
       ],
       "id": "e6627c816a2bb3",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://img-user-resource-uc.hudongba.cn/jootun_user_resource/upload/U36_3u8hwu/image/202612/16_1797400986544_1283_5466.png?x-oss-process=style/pc-detail-post-image",
       "coverSource": "https://h5-party-cxx77.hudongba.com/party/cxx77.html"
     },
@@ -1674,7 +1851,11 @@
       "topics": [
         "applied"
       ],
-      "id": "b456f8c3855182"
+      "id": "b456f8c3855182",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "title": "WaytoBOT Global PA Summit 2026 · Shenzhen — First Personal Agent Conference",
@@ -1696,6 +1877,10 @@
         "applied"
       ],
       "id": "b33c38683477c7",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/uploads/f6/da32b5b8-79ff-4b43-a079-c3dd06c80f29.jpg",
       "coverSource": "https://luma.com/vtpi7lcj"
     },
@@ -1741,6 +1926,10 @@
         "applied"
       ],
       "id": "64fcf368290ae3",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://assets.qundaosys.com/uploads/web-event-cover/0000/web-event-cover_admin8_17975666991844596_md.webp",
       "coverSource": "https://lianpu.com/event/ai-zhan-lue-de-peng-zhuang"
     },
@@ -1786,6 +1975,10 @@
         "applied"
       ],
       "id": "6be03c0945ee44",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://wimg.huodongxing.com/logo/202610/5881942820700/576124603194905_v2.jpg@!wmlogo",
       "coverSource": "https://www.huodongxing.com/event/5881942820700"
     },
@@ -1850,6 +2043,10 @@
         "applied"
       ],
       "id": "f062b89549a9c0",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://img-user-resource-uc.hudongba.cn/jootun_user_resource/upload/U36_8y4khu/image/202612/07_1796633931584_1277_3250.png?x-oss-process=style/pc-detail-post-image",
       "coverSource": "https://h5-party-bhy77.hudongba.com/party/bhy77.html"
     },
@@ -1873,6 +2070,10 @@
         "applied"
       ],
       "id": "c704a37b2feca0",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/b94618b9088f.jpg",
       "coverSource": "https://aieventnow.com/e/4d81548776/"
     },
@@ -1896,6 +2097,10 @@
         "applied"
       ],
       "id": "8c8944f4166c4d",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/3eecca1af931.jpg",
       "coverSource": "https://aieventnow.com/e/80fdfdd271/"
     },
@@ -1918,7 +2123,11 @@
       "topics": [
         "applied"
       ],
-      "id": "f17206a32a39b2"
+      "id": "f17206a32a39b2",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "title": "Cross-Border AI Application Field Test: Finding the Best Agent for Sellers",
@@ -1940,6 +2149,10 @@
         "applied"
       ],
       "id": "f209061c52cd50",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://img-user-resource-uc.hudongba.cn/jootun_user_resource/upload/U36_ytx01u/image/202612/17_1797473554663_1251_5939.png?x-oss-process=style/pc-detail-post-image",
       "coverSource": "https://h5-party-te0t7.hudongba.com/party/te0t7.html"
     },
@@ -1983,7 +2196,11 @@
       "topics": [
         "applied"
       ],
-      "id": "f38c212b7322ea"
+      "id": "f38c212b7322ea",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "title": "Organizational & Personal Productivity in the AI Era — Salon",
@@ -2005,6 +2222,10 @@
         "applied"
       ],
       "id": "06d3f56957925d",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/a47db1fa76d2.jpg",
       "coverSource": "https://aieventnow.com/e/8a8ae69e1d/"
     },
@@ -2029,6 +2250,10 @@
         "applied"
       ],
       "id": "890254bfd8cf36",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/65687f75de38.jpg",
       "coverSource": "https://aieventnow.com/e/bf646dc6e7/"
     },
@@ -2052,6 +2277,10 @@
         "applied"
       ],
       "id": "fa989f796c86ef",
+      "languages": [
+        "en"
+      ],
+      "languageInferred": true,
       "cover": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/uploads/tf/7f8ed327-3d09-47ff-8873-9d627cf4fac7.jpg",
       "coverSource": "https://luma.com/sk12xjas"
     },
@@ -2075,6 +2304,10 @@
         "applied"
       ],
       "id": "7f4554eaa8a739",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/85c00cc18bb2.jpg",
       "coverSource": "https://aieventnow.com/e/6eedbc6730/"
     },
@@ -2099,6 +2332,10 @@
         "applied"
       ],
       "id": "95ceece86cf851",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://assets.qundaosys.com/uploads/web-event-cover/0000/web-event-cover_admin8_17975667408221974_md.webp",
       "coverSource": "https://lianpu.com/event/aizq-2026-gba-ai-hardware-carnival"
     },
@@ -2121,6 +2358,10 @@
         "applied"
       ],
       "id": "af989c9d46b43f",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/3a2eb20abaec.jpg",
       "coverSource": "https://aieventnow.com/e/014a3dacc1/",
       "host": "TikTok 卖家门户网TKFFF"
@@ -2145,6 +2386,10 @@
         "applied"
       ],
       "id": "5fdc5fddc0a06e",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://wimg.huodongxing.com/logo/202612/6889705746400/416178511823086_v2.jpg@!wmlogo",
       "coverSource": "https://www.huodongxing.com/event/6889705746400"
     },
@@ -2190,6 +2435,10 @@
         "applied"
       ],
       "id": "4d0911de47bfb2",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/7487cd18230f.jpg",
       "coverSource": "https://aieventnow.com/e/e24bd2fd6f/"
     },
@@ -2213,6 +2462,10 @@
         "applied"
       ],
       "id": "e1f104edb62479",
+      "languages": [
+        "yue"
+      ],
+      "languageInferred": true,
       "cover": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/uploads/5l/784dff83-8900-461d-8737-437960646c13.png",
       "coverSource": "https://luma.com/dmcj5tps"
     },
@@ -2236,7 +2489,11 @@
         "robotics",
         "applied"
       ],
-      "id": "13c3db51309363"
+      "id": "13c3db51309363",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "title": "eCG AI 數位行銷研討會",
@@ -2304,6 +2561,10 @@
         "applied"
       ],
       "id": "e78e8cd62ebe99",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/2cad0b550124.jpg",
       "coverSource": "https://aieventnow.com/e/cb410a7a25/"
     },
@@ -2354,6 +2615,10 @@
         "applied"
       ],
       "id": "ba35b913180dbd",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://wimg.huodongxing.com/logo/202611/4887708049111/686164640476936_v2.jpg@!wmlogo",
       "coverSource": "https://www.huodongxing.com/event/4887708049111"
     },
@@ -2398,7 +2663,11 @@
       "topics": [
         "applied"
       ],
-      "id": "653641263a8b13"
+      "id": "653641263a8b13",
+      "languages": [
+        "en"
+      ],
+      "languageInferred": true
     },
     {
       "title": "HKGHH Event 2: Premier Networking Night @ Central Market Tuesday 7-9pm ✨ THEME: Pre-IPOs & AI ✨",
@@ -2482,6 +2751,10 @@
         "applied"
       ],
       "id": "eec5a1151e18bd",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/855dfa34bcc4.jpg",
       "coverSource": "https://aieventnow.com/e/30c751fbed/"
     },
@@ -2524,7 +2797,11 @@
       "topics": [
         "applied"
       ],
-      "id": "77f20409649319"
+      "id": "77f20409649319",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "city": "sz",
@@ -2545,7 +2822,11 @@
       "topics": [
         "applied"
       ],
-      "id": "31d3809f70d31b"
+      "id": "31d3809f70d31b",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "city": "sz",
@@ -2566,7 +2847,11 @@
       "topics": [
         "applied"
       ],
-      "id": "45d3d1e16ea774"
+      "id": "45d3d1e16ea774",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "title": "EMC² — Embedded Systems, Mobile Communication and Computing",
@@ -2604,7 +2889,11 @@
       "topics": [
         "applied"
       ],
-      "id": "fa7f4c416abc2b"
+      "id": "fa7f4c416abc2b",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "title": "AI Bootcamp: Codex-Driven Amazon Operations (Shenzhen)",
@@ -2625,6 +2914,10 @@
         "applied"
       ],
       "id": "3f21b9a306be37",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://oss-twzg-activity.oss-cn-shenzhen.aliyuncs.com/uploadfile/2026/10/19/970744624035401728.jpg",
       "coverSource": "https://a.wearesellers.com/course/it/666"
     },
@@ -2672,6 +2965,10 @@
         "applied"
       ],
       "id": "59b9fe5d24399f",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/b92a3b959408.jpg",
       "coverSource": "https://aieventnow.com/e/2d7299642a/"
     },
@@ -2733,6 +3030,10 @@
         "applied"
       ],
       "id": "be395298f4f1e3",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://oss-twzg-activity.oss-cn-shenzhen.aliyuncs.com/uploadfile/2026/10/26/973288232009601024.jpg",
       "coverSource": "https://a.wearesellers.com/course/it/654"
     },
@@ -2822,6 +3123,10 @@
         "applied"
       ],
       "id": "05bff61ce4c5a7",
+      "languages": [
+        "en"
+      ],
+      "languageInferred": true,
       "cover": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/uploads/7u/fce8ba83-5fb1-4455-b66c-c6bfc4ed4604.png",
       "coverSource": "https://luma.com/q08rb7le"
     },
@@ -2845,6 +3150,10 @@
         "applied"
       ],
       "id": "2d03427407bdd4",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://wimg.huodongxing.com/logo/202611/5888579033800/496188778225214_v2.jpg@!wmlogo",
       "coverSource": "https://www.huodongxing.com/event/5888579033800"
     },
@@ -2912,6 +3221,10 @@
         "applied"
       ],
       "id": "8a6878f675ba35",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://wimg.huodongxing.com/logo/202611/3887834909900/356165569339717_v2.jpg@!wmlogo",
       "coverSource": "https://www.huodongxing.com/event/3887834909900"
     },
@@ -2936,6 +3249,10 @@
         "applied"
       ],
       "id": "3d2d9da4ad3fe9",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/4e31a4d98a42.jpg",
       "coverSource": "https://aieventnow.com/e/3257ff8e91/"
     },
@@ -2961,7 +3278,11 @@
       "id": "1cbafb3ca55a26",
       "cover": "https://images.lumacdn.com/uploads/gn/75eb2809-c7b6-459a-abb7-c76e969a5496.png",
       "coverSource": "https://luma.com/sxuyttya",
-      "summary": "The organizer reviews registrations."
+      "summary": "The organizer reviews registrations.",
+      "languages": [
+        "yue"
+      ],
+      "languageInferred": true
     },
     {
       "title": "Build Sprint: 10 days in Shenzhen",
@@ -2978,7 +3299,11 @@
       "topics": [
         "robotics"
       ],
-      "id": "2f914e01fb4a9a"
+      "id": "2f914e01fb4a9a",
+      "languages": [
+        "en"
+      ],
+      "languageInferred": true
     },
     {
       "city": "hk",
@@ -3046,6 +3371,10 @@
         "applied"
       ],
       "id": "4a1eedc88416ee",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://wimg.huodongxing.com/logo/202612/5889892924700/106179822790372_v2.jpg@!wmlogo",
       "coverSource": "https://www.huodongxing.com/event/5889892924700"
     },
@@ -3112,6 +3441,10 @@
         "applied"
       ],
       "id": "73d80d96b6e442",
+      "languages": [
+        "en"
+      ],
+      "languageInferred": true,
       "cover": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/uploads/2i/4aecda5c-e7a8-4570-b402-c6c99479c7be.png",
       "coverSource": "https://luma.com/6qn661hq"
     },
@@ -3150,6 +3483,10 @@
         "applied"
       ],
       "id": "83bfdfad7dc14f",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://wimg.huodongxing.com/logo/202611/8885525454600/366149495292222_v2.jpg@!wmlogo",
       "coverSource": "https://www.huodongxing.com/event/8885525454600"
     },
@@ -3173,6 +3510,10 @@
         "applied"
       ],
       "id": "bbeebf4001043d",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/5670cce50b60.jpg",
       "coverSource": "https://aieventnow.com/e/51cc6b3bc7/"
     },
@@ -3197,8 +3538,12 @@
         "applied"
       ],
       "id": "b90b896cc38e2c",
+      "languages": [
+        "yue"
+      ],
       "cover": "https://images.lumacdn.com/uploads/y4/13151c6c-fbd4-4e85-a8d3-c974b00b9209.png",
-      "coverSource": "https://luma.com/r3rxh4hw"
+      "coverSource": "https://luma.com/r3rxh4hw",
+      "languageInferred": true
     },
     {
       "title": "W3C Web of Things Open Day · Shenzhen",
@@ -3240,7 +3585,11 @@
       "topics": [
         "applied"
       ],
-      "id": "fde690de8a63fd"
+      "id": "fde690de8a63fd",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "title": "The 5th Greater Bay Area Big Data and Artificial Intelligence Forum",
@@ -3305,6 +3654,10 @@
         "applied"
       ],
       "id": "eee317fd6affbf",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/e991873f8df3.jpg",
       "coverSource": "https://aieventnow.com/e/e86c26b028/"
     },
@@ -3348,6 +3701,10 @@
         "applied"
       ],
       "id": "cd4aece62f360e",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://aieventnow.com/covers/bb7cac93046c.jpg",
       "coverSource": "https://aieventnow.com/e/d76787125e/"
     },
@@ -3388,6 +3745,10 @@
         "applied"
       ],
       "id": "f692043c6c490f",
+      "languages": [
+        "en"
+      ],
+      "languageInferred": true,
       "cover": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/uploads/03/2a0b7bbe-6df5-4065-9820-6f8491111ea7.webp",
       "coverSource": "https://luma.com/ss69778f"
     },
@@ -3530,6 +3891,10 @@
         "applied"
       ],
       "id": "988666c9488924",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://wimg.huodongxing.com/logo/202612/9890758567000/136185823630590_v2.jpg@!wmlogo",
       "coverSource": "https://www.huodongxing.com/event/9890758567000"
     },
@@ -3647,7 +4012,11 @@
       "topics": [
         "applied"
       ],
-      "id": "343387d09a8d2b"
+      "id": "343387d09a8d2b",
+      "languages": [
+        "en"
+      ],
+      "languageInferred": true
     },
     {
       "title": "Hybrid AI for Reliable Control of Distributed Energy Resources",
@@ -3701,7 +4070,11 @@
       "topics": [
         "applied"
       ],
-      "id": "8ef6618f07256e"
+      "id": "8ef6618f07256e",
+      "languages": [
+        "en"
+      ],
+      "languageInferred": true
     },
     {
       "title": "Entrepreneurs' Next Competition in the AI Era — DBA Program",
@@ -3722,6 +4095,10 @@
         "applied"
       ],
       "id": "81c491cfae9342",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
       "cover": "https://wimg.huodongxing.com/logo/202612/1890995883311/126187474910135_v2.jpg@!wmlogo",
       "coverSource": "https://www.huodongxing.com/event/1890995883311"
     },
