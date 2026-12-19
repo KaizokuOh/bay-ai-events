@@ -406,9 +406,7 @@ function sources(){
   }).join('');
   show(`<div class="detail"><h2 id="detailTitle">${t('Sources & updates','来源与更新')}</h2>
     <p>${t('The daily check is scheduled for 08:47 local time (UTC+8). Each refresh searches event directories, community calendars and university announcements in English and Chinese. Times below show the last successful checks.','每日计划于当地时间 08:47（UTC+8）更新。每次更新都会检索中英文活动平台、社区日历和大学公告。以下为最近一次成功检查的时间。')}</p>
-    ${list}
-    <p class="hint">${t('Includes selected organizer announcements. A feed outage may leave listings up to seven days old. Dates refer to when an event starts in Shenzhen or Hong Kong. Today includes sessions that began earlier today and are still running.','另收录部分主办方公告。部分来源中断时最多保留七天的缓存。日期按活动的当地开始日计算。今天包含今天开始且尚未结束的活动。')}</p>
-    <p class="hint">${t('Covers come from event listings when available. Other photos illustrate the topic.','优先使用活动页面的封面，其余图片仅为主题配图。')}</p></div>`);
+    ${list}</div>`);
 }
 // Fold iCalendar lines by UTF-8 octet count without splitting multibyte characters.
 function calendarFile(e) {
