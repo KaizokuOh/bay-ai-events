@@ -1,0 +1,56 @@
+[
+  {
+    "title": "COSAI 2026 · Optimization, Statistics & AI",
+    "city": "hk", "venue": "Room TU107, Core T, Hong Kong Polytechnic University",
+    "host": "Hong Kong Polytechnic University", "type": "Workshop",
+    "start": "2026-12-21T15:00:00+08:00", "end": "2026-12-23T17:10:00+08:00",
+    "summary": "Research workshop on optimization and statistics, including generative modelling and efficient LLM training. Registration starts on the 21st, with talks on the 22nd and 23rd.",
+    "url": "https://events.polyu.edu.hk/cosai/home"
+  },
+  {
+    "title": "Language Production in the Age of Multilingualism and Generative AI",
+    "city": "hk", "venue": "LI-3505, City University of Hong Kong, Kowloon Tong",
+    "host": "CityU Department of Linguistics and Translation", "type": "Workshop",
+    "start": "2027-01-06T08:30:00+08:00", "end": "2027-01-08T14:15:00+08:00",
+    "summary": "The International Workshop on Language Production brings together researchers studying how people and language models produce language.",
+    "url": "https://lt.cityu.edu.hk/iwolp2027/details.html"
+  },
+  {
+    "title": "AI in Engineering Workshop",
+    "city": "hk", "venue": "Room FJ303, Hong Kong Polytechnic University",
+    "host": "PolyU MILES Alumni Association", "type": "Workshop",
+    "start": "2027-01-09T09:00:00+08:00", "end": "2027-01-09T13:00:00+08:00", "fee": "Free",
+    "summary": "Explore machine vision and retrieval-augmented generation in engineering. The registration deadline is 4 January.",
+    "url": "https://www.polyu.edu.hk/ise/about-ise/alumni/milesaa/activities_index/activities_upcoming/upcoming/ai-in-engineering-workshop/"
+  },
+  {
+    "title": "Will AI Supercharge or Supersede Operations Research?",
+    "city": "hk", "venue": "Room 5583, HKUST", "host": "HKUST IEDA & ISOM", "type": "Talk",
+    "start": "2027-01-12T10:30:00+08:00", "end": "2027-01-12T11:30:00+08:00",
+    "summary": "A joint research seminar with Tinglong Dai on AI and supply chain planning. Check university access requirements before attending.",
+    "url": "https://calendar.hkust.edu.hk/events/department-industrial-engineering-decision-analytics-joint-iedaisom-seminar-will-ai?organizer_landing=14424"
+  },
+  {
+    "title": "Semiconductor Asia AI Summit",
+    "city": "hk", "venue": "Grand Hall, 1/F, Building 12W, Hong Kong Science Park",
+    "host": "HKUST Office of Knowledge Transfer", "type": "Conference",
+    "start": "2027-01-21T09:30:00+08:00", "end": "2027-01-21T17:30:00+08:00",
+    "summary": "A summit on chip design and semiconductor technology for AI hardware.",
+    "url": "https://okt.hkust.edu.hk/saais-event"
+  },
+  {
+    "title": "FAIR plus · Fair of AI and Robotics",
+    "city": "sz", "venue": "Hall 1, Shenzhen Convention & Exhibition Center, Futian",
+    "type": "Expo", "start": "2027-04-21", "end": "2027-04-23",
+    "summary": "Exhibitions and technical forums on robotics hardware, perception and embodied AI.",
+    "url": "https://fairplus.cn/en/about-fairplus/"
+  },
+  {
+    "title": "AGIC Shenzhen · AI and Robotics Expo",
+    "city": "sz", "venue": "Shenzhen World Exhibition & Convention Center, Bao’an",
+    "host": "Shenzhen Artificial Intelligence Industry Association and partners", "type": "Expo",
+    "start": "2027-09-01", "end": "2027-09-03",
+    "summary": "An industry exhibition covering AI agents, intelligent hardware and embodied robotics.",
+    "url": "https://www.agicexpo.com/AIHTML/AGICIntro"
+  }
+]

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Bayline · AI Events in Shenzhen &amp; Hong Kong</title>
+  <meta name="description" content="Find AI conferences, talks, workshops, hackathons and meetups in Shenzhen and Hong Kong. Browse by city and date, save events and add them to your calendar.">
+  <link rel="icon" href="bayline.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="./" id="home"><img src="bayline.svg" width="40" height="38" alt="">Bayline</a>
+      <nav id="nav" aria-label="Main"></nav>
+      <div class="tools">
+        <button id="fresh" class="fresh" aria-haspopup="dialog"></button>
+        <span class="divider"></span>
+        <button id="lang"></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="mast">
+      <div class="panorama"></div>
+      <div class="wrap intro">
+        <h1 id="heading">AI Events</h1>
+        <p id="sub">Shenzhen &amp; Hong Kong</p>
+        <div class="search"><span id="glass"></span><input type="search" autocomplete="off" id="search" placeholder="Search events, topics, or venues" aria-label="Search events"><kbd>/</kbd></div>
+      </div>
+    </section>
+    <div class="wrap">
+      <div class="filters">
+        <div class="cities" id="cities" role="group" aria-label="City"></div>
+        <div id="filters"></div>
+      </div>
+      <div id="notice" role="status"></div>
+      <div id="calendar"></div>
+      <div class="titles">
+        <h2 id="results" aria-live="polite">Upcoming events</h2>
+        <div class="view" id="view"></div>
+      </div>
+      <div id="cards" aria-labelledby="results"></div>
+      <div class="more" id="more"></div>
+      <noscript>Enable JavaScript to browse events. You can also view the <a href="events.json">event data</a>.</noscript>
+    </div>
+  </main>
+  <footer><div class="wrap foot" id="foot"></div></footer>
+  <dialog id="modal" aria-labelledby="detailTitle"></dialog>
+  <div class="toast" role="status" id="toast"></div>
+</body>
+</html>
