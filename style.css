@@ -93,12 +93,12 @@ h3{font-size:1.25rem;line-height:1.28;letter-spacing:-.027em;font-weight:720;mar
 .list .card{flex-direction:row;align-items:center;padding:15px;gap:21px}
 .list .art{width:225px;aspect-ratio:1.65;border-radius:12px}
 .list .poster{height:100%;width:auto}
-.list .date{left:10px;top:10px;transform:scale(.8);transform-origin:top left}
+.list .date{display:none}
 .list .body{padding:0 50px 0 0}
 .list .book{border:1px solid var(--line);box-shadow:none;top:18px;right:18px}
 .list .price{margin:0 5px}
 .list h3{margin:9px 0}
-#more{padding:34px 0 56px;justify-content:center}
+#more{display:flex;padding:34px 0 56px;justify-content:center}
 .load,.empty button,.action{padding:12px 21px;gap:9px;justify-content:center;border:1px solid var(--line);background:#fff;font-weight:620;border-radius:11px;font-size:.96rem;color:var(--ink)}
 .load:hover,.action:hover,.empty button:hover{background:var(--light);color:var(--blue);text-decoration:none}
 .empty{grid-column:1/-1;text-align:center;background:#f6f9fc;border-radius:15px;padding:58px 24px}
@@ -173,7 +173,7 @@ dialog .art{aspect-ratio:2.85}
  .cities button svg{display:none}.select>svg:first-child{width:16px;height:16px}.select{min-width:0}
  .select span{overflow:hidden;text-overflow:ellipsis}h1,h2{font-size:1.3rem}.titles{padding:18px 0 14px}.view button{height:28px;width:30px}
  #cards{grid-template-columns:minmax(0,1fr)}.body{padding:17px}.meta{gap:7px}h3{font-size:1.24rem}
- .list .art{width:84px;height:99px}.list .card{padding:10px;gap:11px}.list .date{transform:scale(.72);top:7px;left:7px}.list .body{padding:0}.list .book{right:9px;top:7px;width:31px;height:31px;border:none}.list .book svg{height:18px}
+ .list .art{width:84px;height:99px}.list .card{padding:10px;gap:11px}.list .body{padding:0}.list .book{right:9px;top:7px;width:31px;height:31px;border:none}.list .book svg{height:18px}
  .list .meta{padding-right:28px;gap:4px;font-size:.76rem}.list .city,.list .genre{padding:3px 5px}.list h3{margin:6px 0;font-size:1rem}.list .time,.list .place{font-size:.81rem;gap:6px;margin:0}
  .list .time svg,.list .place svg{height:13px;width:13px}.detail{padding:20px}.detail h2{font-size:1.42rem}.toast{width:max-content;max-width:92vw}
  .foot{justify-content:center;text-align:center}.dates>*{min-height:55px;padding:5px;align-items:center;font-size:.93rem}.dates small{font-size:.75rem}.dates i{margin-right:3px;width:5px;height:5px}
@@ -244,11 +244,13 @@ nav [data-page=discover] svg path{fill:var(--blue);stroke-width:1.3}
 .search input{padding:0}
 .search kbd{background:#fff}
 .cities{margin-left:auto}
-#when{display:flex;align-items:center;gap:clamp(5px,1vw,16px)}
-#when button{padding:10px 12px;border-radius:10px;color:var(--sub);font-size:.94rem;letter-spacing:-.015em;white-space:nowrap}
+#when{display:flex;align-items:center;gap:5px}
+#when button{padding:10px 9px;border-radius:10px;color:var(--sub);font-size:.94rem;letter-spacing:-.015em;white-space:nowrap}
 #when button:hover{color:#124fc5;background:#f5f8fe}
 #when button[aria-pressed=true]{background:#eaf2ff;color:#1056d7;font-weight:670}
 #filters{margin-left:auto}
+#filters .select{padding-inline:10px;gap:6px}
+#filters .select>svg:last-of-type{margin-left:0}
 #filters label:has(#filter-date){display:none}
 .groupDay{display:flex;align-items:center;gap:16px;font-size:1.05rem;letter-spacing:-.01em;margin:10px 0 2px;color:#233750}
 .groupDay:first-child{margin-top:0}
@@ -327,28 +329,32 @@ body:not([data-personal-tools="hidden"]) .discovery{flex-wrap:wrap}
 @media(min-width:791px) and (max-width:1050px){
  .cities svg,.select>svg:first-child{display:none}
 }
+@media(min-width:1000px) and (max-width:1270px){
+  #when{gap:2px}
+  #when button{padding-inline:6px;font-size:.88rem}
+  #filters .select>svg:first-child{display:none}
+  #filters .select{padding-inline:8px;font-size:.89rem}
+}
+@media(min-width:681px) and (max-width:999px){
+  #filters{display:grid;grid-template-columns:1fr 1.3fr .9fr 1fr .9fr}
+  #filters .select{justify-content:center;padding-inline:5px;gap:4px}
+  #filters .select>span{overflow:hidden;text-overflow:ellipsis}
+}
 @media(max-width:680px){
- #filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
- #filters:not(:has(#filter-date))>.select:last-child{grid-column:1/-1}
- #filters .select{justify-content:flex-start;padding-inline:12px}
- #filters .select>svg:first-child{display:block}
- #filters .select>svg:last-of-type{margin-left:auto}
- #filters .select>span{overflow:hidden;text-overflow:ellipsis}
- #filters #topics summary{justify-content:flex-start}
+  #filters{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+  #filters>*{grid-column:span 2}
+  #filters>label:has(#filter-date),#filters>label:has(#filter-language){grid-column:span 3}
+  #filters .select{padding-inline:8px;justify-content:space-between;gap:4px}
+  #filters .select>span{overflow:hidden;text-overflow:ellipsis}
+  #filters .select>svg:last-of-type{margin-left:auto}
+  #filters #topics summary{justify-content:space-between}
 }
 @media(max-width:440px){
- #filters .select>svg:first-child{display:none}
- #filters .select{padding-inline:9px}
+  #filters .select{padding-inline:6px;font-size:.83rem}
+  #filters .select>svg:last-of-type{width:14px}
 }
-@media(min-width:1000px) and (max-width:1120px){
-  #when button{padding-inline:7px;font-size:.88rem}
-  #filters .select>svg:first-child{display:none}
-}
-@media(min-width:1121px) and (max-width:1220px){
-  #when{gap:4px}
-  #when button{padding-inline:9px}
-}
-@media(min-width:791px) and (max-width:999px){
-  #filters .select>span{overflow:hidden;text-overflow:ellipsis}
-  #filters .select{justify-content:center}
+@media(max-width:365px){
+  #filters{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #filters>*,#filters>label:has(#filter-language){grid-column:span 1}
+  #filters>label:has(#filter-date){grid-column:1/-1}
 }

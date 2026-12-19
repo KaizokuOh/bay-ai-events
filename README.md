@@ -1,8 +1,9 @@
 # Bayline
 
-Find in-person AI events in Shenzhen and Hong Kong. Switch between English and Chinese, browse cards or a compact list, and filter by city, start date, topic, price and event language. All times use UTC+8.
+Find in-person AI events in Shenzhen and Hong Kong. Switch between English and Chinese, browse cards or a compact list, and filter by city, start date, topic, format, price and event language. All times use UTC+8.
 
 - Click **Discover** to clear the search and filters. The wide layout offers one-click date choices. On narrow screens, choose **All dates** to open the date menu. List view groups results by local start date.
+- Use **Format** to focus on workshops, talks, meetups, conferences, expos or hackathons.
 - Search by event name, venue, organizer or keyword. Press `/` to focus the search box. Each search word must match somewhere in the listing.
 - Choose any combination of **AI Research**, **Robotics**, **Applied AI** and **Chips & Data Centers**. An event matches if it has at least one selected topic.
 - The default view shows upcoming starts. Choose **Today** to include sessions that started earlier today and are still running. Multi-day events appear under their first date.

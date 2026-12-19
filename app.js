@@ -43,7 +43,7 @@ const fee = e => !e.fee?'': e.fee==='Free'?t('Free','免费'):e.fee==='See optio
 const sourceName = id => data?.sources?.[id]?.label || ({'yat-hk':"Yat’s List (yatslist.com)",'yat-sz':"Yat’s List (yatslist.com)",hkstp:'HKSTP',hkust:'HKUST CSE',assistant:'Shenzhen Assistant',gm:'GMAsia',organizer:t('Event organizer','主办方')})[id] || t('Event listing','活动页面');
 const sourcePages = {'yat-sz':'https://yatslist.com/szevents/','yat-hk':'https://yatslist.com/hkevents/',assistant:'https://shenzhenassistant.com/events',gm:'https://gmasia.ai/events/hong-kong',hkstp:'https://aiforall.hkstp.org/',hkust:'https://cse.hkust.edu.hk/pg/seminars/'};
 const saved = new Set(get('saved',[]));
-const base = () => ({city:'all',date:'all',topics:[],price:'all',language:'all',q:'',day:'',month:dateKey().slice(0,7),limit:12});
+const base = () => ({city:'all',date:'all',topics:[],format:'all',price:'all',language:'all',q:'',day:'',month:dateKey().slice(0,7),limit:12});
 const state = {page:'discover',view:get('view','grid'),...base()};
 const fmt = (d,spec) => new Intl.DateTimeFormat(zh?'zh-CN':'en-US',{timeZone:'UTC',...spec}).format(new Date(asDay(d)+'T00:00:00Z'));
 const dayText = d => fmt(d,{month:'short',day:'numeric'});
@@ -183,14 +183,18 @@ function controls(){
   $('when').ariaLabel=t('Dates','活动日期');
   $('when').innerHTML=state.page==='calendar'?'':ds.map(([key,name])=>
     `<button data-period="${key}" aria-pressed="${state.date===key}">${name}</button>`).join('');
+  const formats=[['all',t('All formats','全部形式')],...Object.keys(types).filter(k=>data.events.some(e=>e.type===k)).map(k=>[k,typeName(k)])];
   const ps=[['all',t('Any price','全部票价')],['free',t('Free','免费')],['paid',t('Paid','付费')]];
   const languages=[['all',t('All languages','全部语言')],['en',t(...languageLabels.en)],['zh',t(...languageLabels.zh)],['unknown',t('Not listed','未注明')]];
-  $('filters').innerHTML=(state.page==='calendar'?'':select('date','calendar',ds))+topicSelector()+select('price','ticket',ps)+select('language','speech',languages,t('Event language','活动语言'));
+  $('filters').innerHTML=(state.page==='calendar'?'':select('date','calendar',ds))+
+    select('language','speech',languages,t('Event language','活动语言'))+topicSelector()+
+    select('format','people',formats,t('Format','形式'))+select('price','ticket',ps);
   $('view').innerHTML=['grid','list'].map(k=>`<button data-view="${k}" aria-pressed="${state.view===k}" aria-label="${k==='grid'?t('Grid view','网格视图'):t('List view','列表视图')}">${icon(k)}</button>`).join('');
   $('search').value=state.q;
 }
 function filtersApply(e) {
   if (over(e) || (state.page==='saved' && !saved.has(e.id))) return false;
+  if (state.format!=='all' && state.format!==e.type) return false;
   if (!matchesLanguage(e,state.language)) return false;
   if (state.city!=='all' && state.city!==e.city || state.topics.length && !topicsFor(e).some(key=>state.topics.includes(key))) return false;
   if (state.price==='free' && e.fee!=='Free' || state.price==='paid' && (!e.fee || ['Free','See options'].includes(e.fee) || /(?:^|[¥$ ])0(?:\D|$)/.test(e.fee))) return false;
@@ -343,7 +347,7 @@ function card(e,cover){
 function output(){
   let events=data.events.filter(filtersApply);
   const cal=state.page==='calendar',bookmarks=state.page==='saved';
-  const filtered=state.q.trim()||state.city!=='all'||state.topics.length||state.date!=='all'||state.price!=='all'||state.language!=='all'||state.day;
+  const filtered=state.q.trim()||state.city!=='all'||state.topics.length||state.date!=='all'||state.format!=='all'||state.price!=='all'||state.language!=='all'||state.day;
   const hint={
     en:t('Includes events with English interpretation','含提供英语传译的活动'),
     zh:t('Includes Mandarin and Cantonese','含普通话和粤语活动'),
@@ -384,6 +388,7 @@ function details(e,n){
   const item=(sym,txt)=>`<div class="info">${icon(sym)}<span>${esc(txt)}</span></div>`;
   show(art(e,n)+`<div class="detail">${meta(e)}<h2 id="detailTitle">${esc(label(e))}</h2>
     ${item('calendar',stamp(e,true))}${item('pin',venue(e)+' · '+cityName(e.city))}${e.host?item('people',e.host):''}
+    ${e.type?item('category',t('Format','形式')+' · '+typeName(e.type)):''}
     ${item('speech',t('Event language','活动语言')+' · '+(languageText(e)||t('Not listed','未注明')))}
     ${e.summary?`<p>${esc(e.summary)}</p>`:''}
     ${!zh&&e.titleZh&&e.titleZh!==e.title?`<p class="hint">${esc(e.titleZh)}</p>`:''}

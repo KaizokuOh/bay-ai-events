@@ -213,6 +213,15 @@ class TopicAndCoverTests(unittest.TestCase):
             assert.equal(filtersApply(bilingual),false);
             assert.equal(filtersApply(sat),true);
             assert.equal(base().language,'all');
+            assert.equal(base().format,'all');
+            Object.assign(state,base(),{format:'Workshop',date:'weekend',language:'zh'});
+            assert.equal(filtersApply({...bilingual,type:'Workshop'}),true);
+            assert.equal(filtersApply({...bilingual,type:'Meetup'}),false);
+            assert.equal(filtersApply({...sat,type:'Workshop'}),false);
+            assert.equal(filtersApply({...bilingual,type:'Workshop',start:'2026-12-22',end:'2026-12-23'}),false);
+            zh=true;
+            assert.equal(filtersApply({...bilingual,type:'Workshop'}),true);
+            assert.equal(typeName(state.format),'工作坊');
         `;
         const stub = {addEventListener(){},getElementById(){return this;}};
         require('node:vm').runInNewContext(source + checks, {
