@@ -2,6 +2,7 @@
 
 Find in-person AI events in Shenzhen and Hong Kong. Switch between English and Chinese, browse cards or a compact list, and filter by city, start date, topic, price and event language. All times use UTC+8.
 
+- Click **Discover** to clear the search and filters. The wide layout offers one-click date choices. On narrow screens, choose **All dates** to open the date menu. List view groups results by local start date.
 - Search by event name, venue, organizer or keyword. Press `/` to focus the search box. Each search word must match somewhere in the listing.
 - Choose any combination of **AI Research**, **Robotics**, **Applied AI** and **Chips & Data Centers**. An event matches if it has at least one selected topic.
 - The default view shows upcoming starts. Choose **Today** to include sessions that started earlier today and are still running. Multi-day events appear under their first date.
@@ -10,7 +11,7 @@ Find in-person AI events in Shenzhen and Hong Kong. Switch between English and C
 
 ### Restore Calendar, Saved and calendar downloads
 
-The public layout hides the navigation tabs, bookmarks and **Add to calendar** controls. In `index.html`, change `<body data-personal-tools="hidden">` to `<body>` and commit to `main`. This restores all the controls on the next deployment. Restore the attribute to hide them again. Bookmarks stay in the current browser on that device. An iCalendar download captures the event as it appeared at download time.
+The public layout hides the Calendar and Saved tabs, bookmarks and **Add to calendar** controls. In `index.html`, change `<body data-personal-tools="hidden">` to `<body>` and commit to `main`. This restores all the controls on the next deployment. Restore the attribute to hide them again. Bookmarks stay in the current browser on that device. An iCalendar download captures the event as it appeared at download time.
 
 The header displays the maintainer’s name, role and email. To adapt the site for another maintainer, edit the contact block in `index.html` and the two role translations in `app.js`.
 
@@ -62,7 +63,7 @@ To add an announcement by hand, follow an existing entry in `curated.json`. Both
 
 - [Yat’s List (yatslist.com)](https://yatslist.com/) supplies city listings, translations and registration links. Event details credit the source. Public calendars and keyword searches may miss events or misclassify them.
 - The refresh checks English and Chinese titles and programme descriptions. The Chips & Data Centers topic requires a specific focus such as chip design, GPU architecture or data center cooling. General mobile computing alone does not qualify.
-- When available, the browser loads an event cover directly from the source’s image host without a referrer. If that image is missing or blocked, the site displays an illustrative photograph and credits its photographer in the event details. The bundled photographs use the [Unsplash License](https://unsplash.com/license). The skyline banner is an AI-generated illustration. Daily updates generate no new images.
+- When available, the browser loads an event cover directly from the source’s image host without a referrer. If that image is missing or blocked, the site displays an illustrative photograph and credits its photographer in the event details. The bundled photographs use the [Unsplash License](https://unsplash.com/license). The former skyline illustration is kept as an unused asset. Daily updates generate no new images.
 
 ## Project file list
 

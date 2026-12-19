@@ -164,6 +164,11 @@ class TopicAndCoverTests(unittest.TestCase):
         const checks = `
             Date.now = () => Date.parse('2026-12-18T16:01:00Z');
             assert.equal(dateKey(), '2026-12-19');
+            assert.equal(relativeDay('2026-12-19'), 'Today');
+            assert.equal(relativeDay('2026-12-20'), 'Tomorrow');
+            assert.equal(relativeDay('2026-12-21'), '');
+            assert.match(listHeading('2026-12-20'), /Tomorrow.*Dec 20/);
+            assert.match(listHeading('2027-01-02'), /2027/);
             const summit = {start:'2026-12-18',end:'2026-12-19'};
             const course = {start:'2026-12-11',end:'2027-01-10'};
             const sat = {start:'2026-12-19T13:00:00+08:00',end:'2026-12-20',topics:['research','robotics']};

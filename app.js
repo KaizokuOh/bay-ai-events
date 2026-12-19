@@ -57,9 +57,19 @@ function over(e){
   return stop.length===10 ? stop<dateKey() : Date.parse(stop)<=Date.now();
 }
 function started(e){return e.start.length>10?Date.parse(e.start)<=Date.now():e.start<dateKey();}
+function relativeDay(day,today=dateKey()){
+  if(day===today)return t('Today','今天');
+  if(day===shift(today,1))return t('Tomorrow','明天');
+  return '';
+}
+function listHeading(day){
+  const prefix=relativeDay(day)||fmt(day,{weekday:'long'});
+  const date=fmt(day,{month:'short',day:'numeric',...(day.slice(0,4)!==dateKey().slice(0,4)?{year:'numeric'}:{})});
+  return `<h2 class="groupDay"><time datetime="${esc(day)}">${esc(prefix)} <span>${esc(date)}</span></time></h2>`;
+}
 function stamp(e,detail=false){
   let multi=asDay(e.start)!==lastDay(e);
-  let begin=detail?fmt(e.start,{month:'short',day:'numeric',weekday:'short',year:'numeric'}):fmt(e.start,{weekday:'short'});
+  let begin=detail?fmt(e.start,{month:'short',day:'numeric',weekday:'short',year:'numeric'}):relativeDay(asDay(e.start))||fmt(e.start,{weekday:'short'});
   if (multi) begin=dayText(e.start)+' – '+dayText(e.end)+(detail?' '+lastDay(e).slice(0,4):'');
   let when=e.start.length===10?t('Time TBA','时间待定'):clock(e.start)+(e.end?.length>10&&!multi?' – '+clock(e.end):'');
   if (detail && multi && e.start.length>10) return `${dayText(e.start)} ${clock(e.start)} – ${dayText(e.end)} ${clock(e.end)} (UTC+8)`;
@@ -84,10 +94,8 @@ function navigation(){
   $('lang').innerHTML=icon('world')+t('中文','EN');
   $('lang').ariaLabel=t('切换至中文','Switch to English');
   document.documentElement.lang=t('en','zh');
-  $('heading').textContent=t('AI Events','AI 活动');
-  $('sub').textContent=t('Shenzhen & Hong Kong','深圳与香港');
   $('glass').innerHTML=icon('search');
-  $('search').placeholder=t('Search events, topics, or venues','搜索活动、主题或地点');
+  $('search').placeholder=t('look for AI events','搜索 AI 活动');
   $('search').ariaLabel=$('search').placeholder;
   if($('contactRole'))$('contactRole').textContent=t('BioAI PhD Student @ CUHK-SZ','香港中文大学（深圳）生物人工智能博士生');
   $('foot').innerHTML=`<span>${t('All times are local (UTC+8).','所有时间均为当地时间（UTC+8）。')} · ${t('Listings include','部分活动来自')} ${external('https://yatslist.com/',"Yat’s List (yatslist.com)")}</span><button data-info>${icon('info')}${t('Sources & updates','来源与更新')}</button>`;
@@ -171,6 +179,10 @@ function matchesCalendar(start,month,day){
 function controls(){
   $('cities').innerHTML=['all','sz','hk'].map(key=>`<button data-city="${key}" aria-pressed="${state.city===key}">${icon(key)}${cityName(key)}</button>`).join('');
   const ds=[['all',t('All dates','全部日期')],['today',t('Today','今天')],['tomorrow',t('Tomorrow','明天')],['weekend',t('This weekend','本周末')],['week',t('Next 7 days','未来7天')],['month',t('Next 30 days','未来30天')]];
+  $('cities').ariaLabel=t('City','城市');
+  $('when').ariaLabel=t('Dates','活动日期');
+  $('when').innerHTML=state.page==='calendar'?'':ds.map(([key,name])=>
+    `<button data-period="${key}" aria-pressed="${state.date===key}">${name}</button>`).join('');
   const ps=[['all',t('Any price','全部票价')],['free',t('Free','免费')],['paid',t('Paid','付费')]];
   const languages=[['all',t('All languages','全部语言')],['en',t(...languageLabels.en)],['zh',t(...languageLabels.zh)],['unknown',t('Not listed','未注明')]];
   $('filters').innerHTML=(state.page==='calendar'?'':select('date','calendar',ds))+topicSelector()+select('price','ticket',ps)+select('language','speech',languages,t('Event language','活动语言'));
@@ -346,8 +358,10 @@ function output(){
   $('results').innerHTML=esc(title)+`<small>${events.length}</small>`;
   $('cards').className=state.view==='list'?'list':'';
   const covers=[];
-  $('cards').innerHTML=events.slice(0,state.limit).map(e=>{
-    const n=coverIndex(e,covers);covers.push(n);return card(e,n);
+  $('cards').innerHTML=events.slice(0,state.limit).map((e,i)=>{
+    const day=asDay(e.start);
+    const section=state.view==='list'&&(!i||day!==asDay(events[i-1].start))?listHeading(day):'';
+    const n=coverIndex(e,covers);covers.push(n);return section+card(e,n);
   }).join('');
   if(!events.length){
     const emptySaved=bookmarks&&!filtered;
@@ -394,7 +408,7 @@ function sources(){
     <p>${t('The daily check is scheduled for 08:47 local time (UTC+8). Each refresh searches event directories, community calendars and university announcements in English and Chinese. Times below show the last successful checks.','每日计划于当地时间 08:47（UTC+8）更新。每次更新都会检索中英文活动平台、社区日历和大学公告。以下为最近一次成功检查的时间。')}</p>
     ${list}
     <p class="hint">${t('Includes selected organizer announcements. A feed outage may leave listings up to seven days old. Dates refer to when an event starts in Shenzhen or Hong Kong. Today includes sessions that began earlier today and are still running.','另收录部分主办方公告。部分来源中断时最多保留七天的缓存。日期按活动的当地开始日计算。今天包含今天开始且尚未结束的活动。')}</p>
-    <p class="hint">${t('Covers come from event listings when available. Other photos illustrate the topic.','优先使用活动页面的封面，其余图片仅为主题配图。')}</p><p class="hint">${t('The Hong Kong skyline is an AI-generated illustration.','香港天际线为 AI 生成的插画。')}</p></div>`);
+    <p class="hint">${t('Covers come from event listings when available. Other photos illustrate the topic.','优先使用活动页面的封面，其余图片仅为主题配图。')}</p></div>`);
 }
 // Fold iCalendar lines by UTF-8 octet count without splitting multibyte characters.
 function calendarFile(e) {
@@ -437,7 +451,7 @@ function reset(){
 }
 document.addEventListener('click',ev=>{
   if($('topics')?.open&&!ev.target.closest('#topics'))$('topics').open=false;
-  const el=ev.target.closest('button, #home');
+  const el=ev.target.closest('button');
   if(ev.target===$('modal')&&!ev.target.closest('.detail')){
     const r=$('modal').getBoundingClientRect();
     if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)$('modal').close();
@@ -446,8 +460,8 @@ document.addEventListener('click',ev=>{
   if('retry' in el.dataset){loadData();return;}
   if(!data)return;
   const a=el.dataset;
-  if(el.id==='home'||a.page){
-    ev.preventDefault();state.page=a.page||'discover';reset();window.scrollTo(0,0);
+  if(a.page){
+    ev.preventDefault();state.page=a.page;reset();window.scrollTo(0,0);
   }else if(el.id==='lang'){zh=!zh;put('zh',zh);render();}
   else if(el.id==='fresh'||'info' in a)sources();
   else if('close' in a)$('modal').close();
@@ -456,6 +470,10 @@ document.addEventListener('click',ev=>{
   else if('topicclear' in a){
     $('topics').querySelectorAll('input').forEach(el=>el.checked=false);
     updateTopics();
+  }
+  else if(a.period){
+    state.date=a.period;state.limit=12;controls();output();
+    $('when').querySelector('[aria-pressed="true"]').focus({preventScroll:true});
   }
   else if(a.city){state.city=a.city;state.limit=12;controls();output();}
   else if(a.view){state.view=a.view;put('view',state.view);controls();output();}
