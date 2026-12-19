@@ -164,6 +164,11 @@ class TopicAndCoverTests(unittest.TestCase):
         const checks = `
             Date.now = () => Date.parse('2026-12-18T16:01:00Z');
             assert.equal(dateKey(), '2026-12-19');
+            const post={cover:'https://example.org/cover.jpg',coverSource:'https://example.org/event'};
+            assert.match(art(post,0), /eventCover/);
+            assert.equal(photoCredit(post,0), '');
+            failedImages.add(post.cover);
+            assert.match(photoCredit(post,0), /Unsplash/);
             assert.equal(relativeDay('2026-12-19'), 'Today');
             assert.equal(relativeDay('2026-12-20'), 'Tomorrow');
             assert.equal(relativeDay('2026-12-21'), '');
@@ -211,7 +216,7 @@ class TopicAndCoverTests(unittest.TestCase):
         `;
         const stub = {addEventListener(){},getElementById(){return this;}};
         require('node:vm').runInNewContext(source + checks, {
-            assert, document:stub, window:{}, setInterval(){}, fetch:()=>new Promise(()=>{})
+            assert, URL, document:stub, window:{}, setInterval(){}, fetch:()=>new Promise(()=>{})
         });
         """
         subprocess.run(["node", "-e", script], cwd=Path(__file__).parent, check=True)

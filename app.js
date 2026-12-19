@@ -308,7 +308,7 @@ function art(e,n,inner=''){
   return `<div class="art" aria-hidden="true"><div class="poster ${sheetB?'b':''}" style="--x:${x}%;--y:${y}%"></div>${post}${inner}</div>`;
 }
 function photoCredit(e,n){
-  if(postCover(e))return external(e.coverSource,t('Image from event listing','活动页面图片'));
+  if(postCover(e))return '';
   const [name,url]=photoCredits[n];
   return t('Illustrative photo by ','配图摄影 ')+external(url,name)+' · '+external('https://unsplash.com/license','Unsplash');
 }
