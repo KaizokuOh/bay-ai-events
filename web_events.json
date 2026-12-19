@@ -1,37 +1,130 @@
 [
   {
+    "title": "AI for Business Day · From Enterprise Deployment to Everyday Operations",
+    "titleZh": "人工智能商業應用日 — 從企業應用到日常運作",
+    "city": "hk",
+    "type": "Workshop",
+    "venue": "Inno Space, 1/F, HKPC Building, 78 Tat Chee Avenue, Kowloon",
+    "start": "2026-12-21T14:30:00+08:00",
+    "end": "2026-12-21T17:00:00+08:00",
+    "url": "https://www.hkpcacademy.org/f0001412-itib-business-empowerment-ai-for-business-day-from-enterprise-deployment-to-everyday-experiences/",
+    "topics": [
+      "applied"
+    ],
+    "host": "HKPC Academy",
+    "fee": "Free",
+    "summary": "A practical event for SMEs on deploying AI agents, data-driven decisions, generative-engine optimization and workflow automation across business functions."
+  },
+  {
+    "title": "Weirding AI · The Model as Medium",
+    "city": "hk",
+    "type": "Workshop",
+    "venue": "Innovation Zone, LG/F, University Library, CUHK",
+    "start": "2027-01-11T15:00:00+08:00",
+    "end": "2027-01-11T17:00:00+08:00",
+    "url": "https://rih.cuhk.edu.hk/news-and-events/weirding-ai-halim-madi/",
+    "topics": [
+      "applied"
+    ],
+    "host": "CUHK Research Institute for the Humanities",
+    "summary": "A hands-on, no-code workshop treating language models as a creative medium; participants should bring a laptop."
+  },
+  {
+    "title": "How to Make a Baby · AI Computer-Theatre Performance",
+    "city": "hk",
+    "type": "Performance",
+    "venue": "VR Zone, LG/F, University Library, CUHK",
+    "start": "2027-01-12T15:30:00+08:00",
+    "end": "2027-01-12T17:00:00+08:00",
+    "url": "https://rih.cuhk.edu.hk/news-and-events/weirding-ai-halim-madi/",
+    "topics": [
+      "applied"
+    ],
+    "host": "CUHK Research Institute for the Humanities",
+    "summary": "Halim Madi performs a 20-minute work of interactive computer theatre followed by conversation; audience input helps shape the piece."
+  },
+  {
     "title": "IAPR/IEEE Winter School on Biometrics 2027",
-    "city": "sz", "type": "Workshop",
-    "start": "2027-01-17", "end": "2027-01-21",
+    "city": "sz",
+    "type": "Workshop",
+    "start": "2027-01-17",
+    "end": "2027-01-21",
     "venue": "Room 102, School of Business, SUSTech, Nanshan",
-    "topics": ["agents", "vision"],
+    "topics": [
+      "agents",
+      "vision"
+    ],
     "summary": "A winter school on multimodal foundation models, generative AI and agents in biometrics and behavioural science.",
     "url": "https://www.comp.hkbu.edu.hk/wsb2027/"
   },
   {
+    "title": "Vibe Coding Workshop · January 26",
+    "titleZh": "免費 · Vibe Coding Workshop",
+    "city": "hk",
+    "type": "Workshop",
+    "venue": "1/F, HKPC Building, 78 Tat Chee Avenue, Kowloon Tong",
+    "start": "2027-01-26T19:15:00+08:00",
+    "end": "2027-01-26T22:00:00+08:00",
+    "url": "https://www.eventbrite.hk/e/-vibe-coding-workshop-tickets-2006909025921",
+    "topics": [
+      "applied"
+    ],
+    "host": "Feva Works IT Education Centre",
+    "fee": "Free",
+    "summary": "A practical introduction to building and refining applications with natural-language instructions and AI coding tools."
+  },
+  {
+    "title": "The Evidence of the Small · Digital Historical Forensics in Wartime Chinese Visual Culture",
+    "city": "hk",
+    "type": "Talk",
+    "venue": "Digital Scholarship Lab, G/F, University Library, CUHK",
+    "start": "2027-01-27T16:00:00+08:00",
+    "end": "2027-01-27T17:30:00+08:00",
+    "url": "https://rih.cuhk.edu.hk/news-and-events/27jan2027_dulin/",
+    "topics": [
+      "research",
+      "applied"
+    ],
+    "host": "CUHK Research Institute for the Humanities",
+    "summary": "Lin Du explains how computer vision and close visual reading can trace reused photographs and reconstruct lost wartime exhibitions."
+  },
+  {
     "title": "Data Center Asia Hong Kong 2027",
-    "city": "hk", "type": "Expo",
-    "start": "2027-07-07", "end": "2027-07-08",
+    "city": "hk",
+    "type": "Expo",
+    "start": "2027-07-07",
+    "end": "2027-07-08",
     "venue": "Hong Kong Convention and Exhibition Centre, Wan Chai",
-    "topics": ["chips"],
+    "topics": [
+      "chips"
+    ],
     "summary": "Cloud, data centre and AI computing infrastructure for operators and engineering teams.",
     "url": "https://www.datacenter-asia.com/dca-hk-2027/"
   },
   {
     "title": "MAID 2027 · International Conference on Materials AI Discovery",
-    "city": "hk", "type": "Conference",
-    "start": "2027-08-13", "end": "2027-08-15",
+    "city": "hk",
+    "type": "Conference",
+    "start": "2027-08-13",
+    "end": "2027-08-15",
     "venue": "Hong Kong Polytechnic University, Hung Hom",
-    "topics": ["science"],
+    "topics": [
+      "science"
+    ],
     "summary": "AI for discovering new materials and exploring chemical space.",
     "url": "https://www.maid2027.org/"
   },
   {
     "title": "RoboTech Asia 2027 · Intelligent Robotics Expo",
     "titleZh": "RoboTech 2027 智能机器人博览会",
-    "city": "sz", "type": "Expo", "start": "2027-10-27", "end": "2027-10-29",
+    "city": "sz",
+    "type": "Expo",
+    "start": "2027-10-27",
+    "end": "2027-10-29",
     "venue": "Shenzhen World Exhibition & Convention Center, Bao’an",
-    "topics": ["embodied"],
+    "topics": [
+      "embodied"
+    ],
     "url": "https://www.robotechasia.com/zh-cn/about/zhgl.html"
   }
 ]
