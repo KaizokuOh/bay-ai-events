@@ -10,9 +10,19 @@ import sys
 ROOT = Path(__file__).resolve().parent
 REPO = "bay-ai-events"
 WORKFLOW = ".github/workflows/pages.yml"
-FILES = ("index.html style.css app.js bayline.svg dmsans.woff2 OFL.txt harbour.webp "
-         "events-a.webp events-b.webp events.json curated.json refresh.py academic.py photos.py "
-         "requirements.txt test_events.py README.md").split()
+# Publish only the project's files, even when launched in a working directory
+# that also contains local credentials, browser captures or private notes.
+SOURCE_MODULES = ("directory", "hk", "industry", "luma", "sz")
+FILES = [
+    "index.html", "style.css", "app.js", "bayline.svg", "dmsans.woff2", "OFL.txt",
+    "harbour.webp", "events-a.webp", "events-b.webp",
+    "events.json", "curated.json", "web_events.json",
+    "refresh.py", "academic.py", "photos.py", "event_duplicates.py",
+    "test_events.py", "test_event_duplicates.py",
+    *[f"{name}_sources.py" for name in SOURCE_MODULES],
+    *[f"test_{name}_sources.py" for name in SOURCE_MODULES],
+    "requirements.txt", "publish.py", "README.md",
+]
 
 
 def run(*args, cwd=ROOT, output=False):

@@ -39,7 +39,7 @@ const typeName = k => (zh && types[k]) || k;
 const label = e => zh && e.titleZh || e.title;
 const venue = e => (zh && e.venueZh || e.venue) || t('Check with organizer','请向主办方确认');
 const fee = e => !e.fee?'': e.fee==='Free'?t('Free','免费'):e.fee==='See options'?t('Ticket options','多种票价'):e.fee.replace(/^From /,t('From ','起价 '));
-const sourceName = id => ({'yat-hk':"Yat’s List (yatslist.com)",'yat-sz':"Yat’s List (yatslist.com)",hkstp:'HKSTP',hkust:'HKUST CSE',assistant:'Shenzhen Assistant',gm:'GMAsia',organizer:t('Event organizer','主办方')})[id];
+const sourceName = id => data?.sources?.[id]?.label || ({'yat-hk':"Yat’s List (yatslist.com)",'yat-sz':"Yat’s List (yatslist.com)",hkstp:'HKSTP',hkust:'HKUST CSE',assistant:'Shenzhen Assistant',gm:'GMAsia',organizer:t('Event organizer','主办方')})[id] || t('Event listing','活动页面');
 const sourcePages = {'yat-sz':'https://yatslist.com/szevents/','yat-hk':'https://yatslist.com/hkevents/',assistant:'https://shenzhenassistant.com/events',gm:'https://gmasia.ai/events/hong-kong',hkstp:'https://aiforall.hkstp.org/',hkust:'https://cse.hkust.edu.hk/pg/seminars/'};
 const saved = new Set(get('saved',[]));
 const base = () => ({city:'all',date:'all',topics:[],price:'all',q:'',day:'',month:dateKey().slice(0,7),limit:12});
@@ -352,16 +352,18 @@ function details(e,n){
 }
 function sources(){
   selected=null;
-  const list=Object.entries(sourcePages).map(([key,url])=>{
+  const pages={...sourcePages};
+  for(const [key,record] of Object.entries(data.sources))if(record.page)pages[key]=record.page;
+  const list=Object.entries(pages).map(([key,url])=>{
     const s=data.sources[key],city=key.startsWith('yat-')?' · '+cityName(key.slice(-2)):'';
     const time=s?.checked?dayText(s.checked)+' · '+clock(s.checked):t('No data','暂无数据');
     return `<div class="row">${external(url,sourceName(key)+city)}<small>${!s?.ok?t('Unavailable · ','暂不可用 · '):''}${time}</small></div>`;
   }).join('');
   show(`<div class="detail"><h2 id="detailTitle">${t('Sources & updates','来源与更新')}</h2>
-    <p>${t('The daily check is scheduled for 08:47 local time (UTC+8). These are the last successful checks for each source.','每日计划于当地时间 08:47（UTC+8）更新。下方显示各来源上次成功获取数据的时间。')}</p>
+    <p>${t('The daily check is scheduled for 08:47 local time (UTC+8). Each refresh searches event directories, community calendars and university announcements in English and Chinese. Times below show the last successful checks.','每日计划于当地时间 08:47（UTC+8）更新。每次更新都会检索中英文活动平台、社区日历和大学公告。以下为最近一次成功检查的时间。')}</p>
     ${list}
     <p class="hint">${t('Includes selected organizer announcements. A feed outage may leave listings up to seven days old. Dates refer to when an event starts in Shenzhen or Hong Kong. Today includes sessions that began earlier today and are still running.','另收录部分主办方公告。部分来源中断时最多保留七天的缓存。日期按活动的当地开始日计算。今天包含今天开始且尚未结束的活动。')}</p>
-    <p class="hint">${t('Covers come from event listings when available. Other photos illustrate the topic. Bookmarks stay in this browser.','优先使用活动页面的封面，其余图片仅为主题配图。收藏仅保存在当前浏览器。')}</p><p class="hint">${t('The Hong Kong skyline is an AI-generated illustration.','香港天际线为 AI 生成的插画。')}</p></div>`);
+    <p class="hint">${t('Covers come from event listings when available. Other photos illustrate the topic.','优先使用活动页面的封面，其余图片仅为主题配图。')}</p><p class="hint">${t('The Hong Kong skyline is an AI-generated illustration.','香港天际线为 AI 生成的插画。')}</p></div>`);
 }
 // Fold iCalendar lines by UTF-8 octet count without splitting multibyte characters.
 function calendarFile(e) {

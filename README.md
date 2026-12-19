@@ -1,6 +1,17 @@
 # Bayline
 
-AI events in Shenzhen and Hong Kong, in English and Chinese. All times use UTC+8. The calendar, search, filters, local bookmarks and individual iCalendar downloads work entirely in the browser.
+Find in-person AI events in Shenzhen and Hong Kong. Switch between English and Chinese, browse cards or a compact list, and filter by city, start date, topic and price. All times use UTC+8.
+
+- Search by event name, venue, organizer or keyword. Press `/` to focus the search box. Each search word must match somewhere in the listing.
+- Choose any combination of **AI Research**, **Robotics**, **Applied AI** and **Chips & Data Centers**. An event matches if it has at least one selected topic.
+- The default view shows upcoming starts. Choose **Today** to include sessions that started earlier today and are still running. Multi-day events appear under their first date.
+- Open a listing for its source, organizer website or registration link. Some listings are available in only one language. Verify fees, times and access requirements with the organizer.
+
+### Restore Calendar, Saved and calendar downloads
+
+The public layout hides the navigation tabs, bookmarks and **Add to calendar** controls. In `index.html`, change `<body data-personal-tools="hidden">` to `<body>` and commit to `main`. This restores all the controls on the next deployment. Restore the attribute to hide them again. Bookmarks stay in the current browser on that device. An iCalendar download captures the event as it appeared at download time.
+
+The header displays the maintainer’s name, role and email. To adapt the site for another maintainer, edit the contact block in `index.html` and the two role translations in `app.js`.
 
 ## Publish on GitHub Pages
 
@@ -17,7 +28,7 @@ The setup script creates a new public repository named **bay-ai-events** in your
 ### Manual setup or recovery
 
 1. Create an empty [public repository](https://github.com/new) named **bay-ai-events**. Use main as the default branch. If the script already created this repository, open that one.
-2. Upload the top-level site files, JSON data, Python files and requirements.txt. Commit to main. Skip files already uploaded.
+2. Upload all the files in the project file list below except the workflow, which is added in step 4. Commit to main. Skip files already uploaded.
 3. Under **Settings → Pages → Build and deployment → Source**, select **GitHub Actions**.
 4. If missing, create **.github/workflows/pages.yml** using **Add file → Create new file**. Copy the exact contents of the matching file from the ZIP. Commit to main. Uploading only the ZIP will not deploy a website.
 5. Open **Actions → Refresh and publish Bayline**. If needed, use **Run workflow** on main. Open the URL shown under the successful publish job.
@@ -25,20 +36,45 @@ The setup script creates a new public repository named **bay-ai-events** in your
 
 ## Daily operation
 
-The workflow runs on a push to main, manually, and at 00:47 UTC (08:47 Shenzhen and Hong Kong time) daily. GitHub may delay scheduled jobs. It validates the scripts, downloads public listings, filters for local AI events, combines known duplicates, saves the latest JSON in the repository, and deploys just the public files. All source links open separately. Open the update time in the header to see each feed’s last successful check.
+**GitHub Actions checks 22 source groups on every refresh.** The scheduled run starts at 08:47 in Shenzhen and Hong Kong (00:47 UTC). GitHub may delay a scheduled job. A push to `main` also triggers a refresh unless the only changes are to `README.md` or `publish.py`. For an immediate check, open **Actions → Refresh and publish Bayline → Run workflow**.
 
-If one source fails, unexpired entries from that feed are retained for up to seven days. If all feeds fail the current site stays published. The browser hides expired entries and checks for fresh data every 15 minutes and on returning to the tab. Scheduled jobs in public repositories can be disabled after 60 days without repository activity. If updates stop, check the Actions tab, re-enable the workflow if needed, and run it manually.
+Each run tests the code, collects public listings, checks dates and locations, assigns topics, merges duplicates and publishes the site. Click the update time in the header or **Sources & updates** in the footer to inspect the latest successful check for each group. A group may cover several calendars and can return no matching events.
 
-## Data and scope
+| Source groups | Coverage |
+| --- | --- |
+| 6 core feeds | Yat’s List for each city, Shenzhen Assistant, GMAsia, HKSTP and HKUST Computer Science and Engineering |
+| 3 Hong Kong university groups | HKUST University Event Calendar, CUHK Computer Science and Engineering, HKU Computer Science |
+| 4 Shenzhen academic groups | CUHK-Shenzhen’s schools of AI and Data Science, Shenzhen Loop Area Institute, SUSTech |
+| 4 local technology groups | AIEventNow for both cities, Lianpu, SZMeetups |
+| 3 Luma groups | Hong Kong city and topic calendars, Shenzhen builders and robotics, AI communities and startups |
+| 2 additional directories | Hong Kong ASTRI and Eventbrite Hong Kong |
 
-- [Yat’s List (yatslist.com)](https://yatslist.com/) supplies city listings, translations and organizer links. Each of its event detail views credits the corresponding listing. Use Registration for the organizer's registration page when available.
-- [Shenzhen Assistant](https://shenzhenassistant.com/events), [GMAsia](https://gmasia.ai/feeds/), [HKSTP](https://aiforall.hkstp.org/) and [HKUST CSE](https://cse.hkust.edu.hk/pg/seminars/) add developer, conference, workshop and research events.
-- Additional organizer announcements in curated.json expire automatically. These are manually selected and may need review if dates change. To add one, follow an existing example. Date-only multi-day events use an inclusive final day.
-- Discovery is based on public listings and keywords. Coverage, classification and admission details can be incomplete. Verify with the organizer. Some listings are available in only one language.
-- The date controls and calendar use the local start date. A conference spanning multiple days appears on its first date only. Today includes sessions that began today and are still in progress. The default Discover view shows upcoming starts.
-- Each listing can carry several topics. Choose any combination of AI Research, Robotics, Applied AI and Chips & Data Centers to see events matching at least one selected topic. The refresh checks English and Chinese titles and descriptions, with reviewed overrides in refresh.py. The Chips & Data Centers tag requires a clear headline or programme focus such as chip design, GPU architecture or data center cooling. General embedded systems and mobile computing alone do not qualify.
-- When a supported listing provides a cover, the browser requests it directly from the source's image host without a referrer. The cover may be an organizer's poster. If the cover is missing or cannot load, the site uses a local illustrative photograph and credits the photographer in the event details. The Hong Kong skyline banner is the original AI-generated illustration. The bundled photographs use the [Unsplash License](https://unsplash.com/license). The daily refresh does not generate images.
-- Saved events are local to the current browser and device. Individual calendar downloads are snapshots. The web font DM Sans is bundled under the license in OFL.txt.
+If a group fails, the refresh can reuse its unexpired listings for up to seven days after its last successful check. If all groups fail, the current site stays live. The browser hides expired entries and checks for updates every 15 minutes while visible and when you return to the tab. GitHub can disable scheduled jobs in public repositories after 60 days of inactivity. If updates stop, check the Actions tab and re-enable the workflow if needed.
+
+### Optional ChatGPT search
+
+A separate ChatGPT scheduled search can check the web around **07:00 UTC+8** for events outside the 22 groups and update `web_events.json`. It requires its own schedule and write access to the repository. The installer configures GitHub Pages and Actions only. A commit to that file triggers a refresh, and the regular 08:47 run proceeds independently.
+
+To add an announcement by hand, follow an existing entry in `curated.json`. Both input files use JSON arrays. Include a title, city (`sz` or `hk`), event type, venue, start and organizer URL. For a known time, use a timestamp such as `2027-01-17T10:00:00+08:00`. For an unknown time, use a date such as `2027-01-17`. Date-only end dates are inclusive. The refresh drops expired entries. It regenerates `events.json`, so edits to that output will be overwritten.
+
+## Data and images
+
+- [Yat’s List (yatslist.com)](https://yatslist.com/) supplies city listings, translations and registration links. Event details credit the source. Public calendars and keyword searches may miss events or misclassify them.
+- The refresh checks English and Chinese titles and programme descriptions. The Chips & Data Centers topic requires a specific focus such as chip design, GPU architecture or data center cooling. General mobile computing alone does not qualify.
+- When available, the browser loads an event cover directly from the source’s image host without a referrer. If that image is missing or blocked, the site displays an illustrative photograph and credits its photographer in the event details. The bundled photographs use the [Unsplash License](https://unsplash.com/license). The skyline banner is an AI-generated illustration. Daily updates generate no new images.
+
+## Project file list
+
+| Purpose | Files |
+| --- | --- |
+| Public site | `index.html`, `style.css`, `app.js`, `bayline.svg`, `dmsans.woff2`, `OFL.txt`, `harbour.webp`, `events-a.webp`, `events-b.webp`, `events.json` |
+| Supplemental listings | `curated.json`, `web_events.json` |
+| Collection and merging | `refresh.py`, `academic.py`, `photos.py`, `event_duplicates.py` |
+| Additional sources | `directory_sources.py`, `hk_sources.py`, `industry_sources.py`, `luma_sources.py`, `sz_sources.py` |
+| Offline tests | `test_events.py`, `test_event_duplicates.py`, `test_directory_sources.py`, `test_hk_sources.py`, `test_industry_sources.py`, `test_luma_sources.py`, `test_sz_sources.py` |
+| Setup and deployment | `README.md`, `publish.py`, `requirements.txt`, `.github/workflows/pages.yml` |
+
+Only the public site files are deployed to Pages. All listed files are visible in the public GitHub repository.
 
 ## Local maintenance
 

@@ -120,6 +120,8 @@ def enrich(events, old_events):
             known[post] = image
     posts = {}
     for item in events:
+        if item.get("cover"):
+            continue
         post = _post(item.get("url"))
         if post:
             posts.setdefault(post, []).append(item)
