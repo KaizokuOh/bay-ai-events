@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-19T21:30:37+08:00",
+  "updated": "2026-12-19T22:01:57+08:00",
   "topicVersion": 4,
   "sources": {
     "hkust": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true
     },
     "hkstp": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true
     },
     "yat-sz": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true
     },
     "yat-hk": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true
     },
     "assistant": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true
     },
     "gm": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true
     },
     "hkust-calendar": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true,
       "label": "HKUST University Event Calendar",
       "page": "https://calendar.hkust.edu.hk/events/new"
     },
     "cuhk-cse": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true,
       "label": "CUHK Computer Science & Engineering",
       "page": "https://www.cse.cuhk.edu.hk/all-events/"
     },
     "hku-cs": {
       "checked": "2026-12-19T21:30:37+08:00",
-      "ok": true,
+      "ok": false,
       "label": "HKU Computer Science",
       "page": "https://www.cs.hku.hk/events/"
     },
@@ -57,128 +57,128 @@
       "page": "https://sds.cuhk.edu.cn/en/taxonomy/term/298"
     },
     "slai": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true,
       "label": "Shenzhen Loop Area Institute",
       "page": "https://www.slai.edu.cn/zh-hans/taxonomy/term/184"
     },
     "sustech": {
       "checked": "2026-12-19T21:30:37+08:00",
-      "ok": true,
+      "ok": false,
       "label": "Southern University of Science and Technology",
       "page": "https://www.sustech.edu.cn/en/events.html"
     },
     "astri": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true,
       "label": "Hong Kong ASTRI",
       "page": "https://www.astri.org/en/news/events"
     },
     "eventbrite-hk": {
-      "checked": "2026-12-19T21:28:27+08:00",
-      "ok": false,
+      "checked": "2026-12-19T22:01:57+08:00",
+      "ok": true,
       "label": "Eventbrite · Hong Kong",
       "page": "https://www.eventbrite.hk/d/hong-kong-sar--hong-kong/artificial-intelligence/"
     },
     "luma-hk": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true,
       "label": "Luma · Hong Kong AI and tech",
       "page": "https://luma.com/discover/hongkong/ai"
     },
     "luma-sz": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true,
       "label": "Luma · Shenzhen builders and robotics",
       "page": "https://luma.com/siah"
     },
     "luma-community": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true,
       "label": "Luma · AI communities and startups",
       "page": "https://luma.com/startupshk"
     },
     "aen-sz": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true,
       "label": "AIEventNow · Shenzhen",
       "page": "https://aieventnow.com/city/shenzhen/"
     },
     "aen-hk": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true,
       "label": "AIEventNow · Hong Kong",
       "page": "https://aieventnow.com/city/hongkong/"
     },
     "lianpu": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true,
       "label": "Lianpu · Shenzhen AI",
       "page": "https://lianpu.com/topics/shenzhen-ai"
     },
     "szmeetups": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true,
       "label": "SZMeetups · Tech & Startups",
       "page": "https://szmeetups.com/meetups/tech-and-startups"
     },
     "polyu-comp": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true,
       "label": "PolyU Computing",
       "page": "https://www.polyu.edu.hk/comp/news-and-events/research-seminars-and-conferences/"
     },
     "polyu-eee": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true,
       "label": "PolyU Electrical & Electronic Engineering",
       "page": "https://www.polyu.edu.hk/eee/news-and-events/events/"
     },
     "polyu-ise": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true,
       "label": "PolyU Industrial & Systems Engineering",
       "page": "https://www.polyu.edu.hk/ise/news-and-events/event-listing/"
     },
     "cityu-cs": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true,
       "label": "CityUHK Computer Science",
       "page": "https://www.cs.cityu.edu.hk/en/events/cs-seminars/recent-cs-colloquiums"
     },
     "cityu-ds": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true,
       "label": "CityUHK Data Science",
       "page": "https://www.ds.cityu.edu.hk/en/news-event/seminars/seminar-schedule"
     },
     "hku-lawtech": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true,
       "label": "HKU Law Tech",
       "page": "https://www.lawtech.hku.hk/event/"
     },
     "wqai": {
-      "checked": "2026-12-19T21:30:37+08:00",
+      "checked": "2026-12-19T22:01:57+08:00",
       "ok": true,
       "label": "GBA AI Calendar",
       "page": "https://wqai.ltd/calendar/"
     },
     "waytoagi": {
       "checked": "2026-12-19T21:30:37+08:00",
-      "ok": true,
+      "ok": false,
       "label": "WaytoAGI Events",
       "page": "https://events.waytoagi.com/events"
     },
     "sustech-stat": {
       "checked": "2026-12-19T21:30:37+08:00",
-      "ok": true,
+      "ok": false,
       "label": "SUSTech Statistics · Invited talks",
       "page": "https://stat-ds.sustech.edu.cn/portal/list/seminar"
     },
     "sustech-colloquium": {
       "checked": "2026-12-19T21:30:37+08:00",
-      "ok": true,
+      "ok": false,
       "label": "SUSTech Statistics · Colloquia",
       "page": "https://stat-ds.sustech.edu.cn/portal/list/ssScience"
     }
@@ -1423,6 +1423,7 @@
       "type": "Talk",
       "host": "SUSTech Department of Statistics and Data Science",
       "venue": "Room 209, Business School Building, SUSTech, Nanshan",
+      "summary": "Wenxin Zhou of the University of Illinois Chicago discusses how dependent data affects stochastic gradient descent.",
       "url": "https://stat-ds.sustech.edu.cn/portal/page/seminar/id/337",
       "start": "2026-12-23T11:00:00+08:00",
       "end": "2026-12-23T12:00:00+08:00",
@@ -1430,8 +1431,7 @@
       "topics": [
         "ml"
       ],
-      "id": "8671345955ddc7",
-      "summary": "Wenxin Zhou of the University of Illinois Chicago discusses how dependent data affects stochastic gradient descent."
+      "id": "8671345955ddc7"
     },
     {
       "title": "AI x TikTok Latin America operations summit",
@@ -3610,7 +3610,7 @@
         "embodied"
       ],
       "id": "77903f78ceb335",
-      "cover": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198732048%2F3002155249722%2F1%2Foriginal.20261126-100404?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.514&fp-y=0.021&s=da44b25956c26ba15ddcbb8e03636714",
+      "cover": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198732048%2F3002155249722%2F1%2Foriginal.20261126-100404?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.514&fp-y=0.021&s=095b9271516e2213128e1d0642bf62f5",
       "coverSource": "https://www.eventbrite.hk/e/central-free-trialai-kiro-robot-5-7-yrs-tickets-2007047862184"
     },
     {
@@ -3632,7 +3632,7 @@
         "embodied"
       ],
       "id": "7f38dcab4da8ae",
-      "cover": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198732048%2F3002155249722%2F1%2Foriginal.20261126-100404?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.514&fp-y=0.021&s=da44b25956c26ba15ddcbb8e03636714",
+      "cover": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198732048%2F3002155249722%2F1%2Foriginal.20261126-100404?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.514&fp-y=0.021&s=095b9271516e2213128e1d0642bf62f5",
       "coverSource": "https://www.eventbrite.hk/e/copy-of-central-free-trialai-kiro-robot-5-7-yrs-tickets-2007048105913"
     },
     {
@@ -4902,8 +4902,8 @@
         "other"
       ],
       "id": "6c3cb38b9da4ac",
-      "cover": "https://images.lumacdn.com/uploads/v5/84b631a4-fd16-4b20-a299-4740adff5487.png",
-      "coverSource": "https://luma.com/2xcixrxw",
+      "cover": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196414792%2F239812797439%2F1%2Foriginal.20261023-020222?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f009d0df03cdd5da9b17c93449b39438",
+      "coverSource": "https://www.eventbrite.com/e/ai-2030-summit-hong-kong-2027-tickets-1257641101389",
       "summary": "The organizer reviews registrations."
     },
     {
