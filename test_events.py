@@ -217,6 +217,46 @@ class TopicAndCoverTests(unittest.TestCase):
         self.assertEqual(rows[0]["cover"], cached["cover"])
         self.assertNotIn("cover", rows[1])
 
+    @unittest.skipUnless(shutil.which("node"), "Node.js required to exercise pagination")
+    def test_pagination_and_home(self):
+        script = """
+        const assert = require('node:assert/strict');
+        const elements = new Map();
+        const document = {
+            documentElement: {},
+            addEventListener(name, handler){ this[name] = handler; },
+            getElementById(id){
+                if(!elements.has(id)) elements.set(id, {
+                    classList:{toggle(){}}, addEventListener: this.addEventListener
+                });
+                return elements.get(id);
+            }
+        };
+        const events = Array.from({length:61}, (_, i) => ({
+            id:i.toString(16), title:'Event '+i, city:i===60?'hk':'sz',
+            start:'2099-01-01', type:'Talk', topics:['ml']
+        }));
+        const snapshot = {events, updated:'2026-12-19T09:00:00+08:00', sources:{}};
+        const source = require('node:fs').readFileSync('app.js','utf8');
+        require('node:vm').runInNewContext(source, {
+            document, window:{BAYLINE_SNAPSHOT:snapshot,scrollTo(){}}, URL, setInterval(){}
+        });
+        const click = (dataset,id) => document.click({
+            target:{closest:()=>({dataset,id})}, preventDefault(){}
+        });
+        const check = (n,more) => {
+            assert.equal(elements.get('cards').innerHTML.split('<article').length-1,n);
+            assert.equal(elements.get('more').innerHTML.includes('data-more'),more);
+        };
+        check(30,true);
+        click({more:''}); check(60,true);
+        click({more:''}); check(61,false);
+        click({city:'sz'}); check(30,true);
+        click({more:''}); check(60,false);
+        click({page:'discover'},'home'); check(30,true);
+        """
+        subprocess.run(["node", "-e", script], cwd=Path(__file__).parent, check=True)
+
     @unittest.skipUnless(shutil.which("node"), "Node.js required to exercise browser filters")
     def test_browser_filters_start_dates_and_topics(self):
         # Run the real client code with a fixed clock and no network or browser.

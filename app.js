@@ -43,7 +43,8 @@ const fee = e => !e.fee?'': e.fee==='Free'?t('Free','免费'):e.fee==='See optio
 const sourceName = id => data?.sources?.[id]?.label || ({'yat-hk':"Yat’s List (yatslist.com)",'yat-sz':"Yat’s List (yatslist.com)",hkstp:'HKSTP',hkust:'HKUST CSE',assistant:'Shenzhen Assistant',gm:'GMAsia',organizer:t('Event organizer','主办方')})[id] || t('Event listing','活动页面');
 const sourcePages = {'yat-sz':'https://yatslist.com/szevents/','yat-hk':'https://yatslist.com/hkevents/',assistant:'https://shenzhenassistant.com/events',gm:'https://gmasia.ai/events/hong-kong',hkstp:'https://aiforall.hkstp.org/',hkust:'https://cse.hkust.edu.hk/pg/seminars/'};
 const saved = new Set(get('saved',[]));
-const base = () => ({city:'all',date:'all',topics:[],format:'all',price:'all',language:'all',q:'',day:'',month:dateKey().slice(0,7),limit:12});
+const PAGE_SIZE = 30;
+const base = () => ({city:'all',date:'all',topics:[],format:'all',price:'all',language:'all',q:'',day:'',month:dateKey().slice(0,7),limit:PAGE_SIZE});
 const state = {page:'discover',view:get('view','grid'),...base()};
 const fmt = (d,spec) => new Intl.DateTimeFormat(zh?'zh-CN':'en-US',{timeZone:'UTC',...spec}).format(new Date(asDay(d)+'T00:00:00Z'));
 const dayText = d => fmt(d,{month:'short',day:'numeric'});
@@ -161,7 +162,7 @@ function updateTopics(){
   state.topics=Array.from($('topics').querySelectorAll('input:checked'),input=>input.dataset.topic);
   $('topicText').textContent=t('Topics','主题')+(state.topics.length?' · '+state.topics.length:'');
   $('topics').querySelector('summary').classList.toggle('chosen',!!state.topics.length);
-  state.limit=12;
+  state.limit=PAGE_SIZE;
   output();
 }
 function matchesWindow(start, range, today=dateKey()){
@@ -460,7 +461,8 @@ function reset(){
 }
 document.addEventListener('click',ev=>{
   if($('topics')?.open&&!ev.target.closest('#topics'))$('topics').open=false;
-  const el=ev.target.closest('button');
+  const el=ev.target.closest('button, #home');
+  if(el?.id==='home'&&(ev.ctrlKey||ev.metaKey||ev.shiftKey||ev.altKey))return;
   if(ev.target===$('modal')&&!ev.target.closest('.detail')){
     const r=$('modal').getBoundingClientRect();
     if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)$('modal').close();
@@ -481,20 +483,20 @@ document.addEventListener('click',ev=>{
     updateTopics();
   }
   else if(a.period){
-    state.date=a.period;state.limit=12;controls();output();
+    state.date=a.period;state.limit=PAGE_SIZE;controls();output();
     $('when').querySelector('[aria-pressed="true"]').focus({preventScroll:true});
   }
-  else if(a.city){state.city=a.city;state.limit=12;controls();output();}
+  else if(a.city){state.city=a.city;state.limit=PAGE_SIZE;controls();output();}
   else if(a.view){state.view=a.view;put('view',state.view);controls();output();}
   else if(a.save){const e=data.events.find(e=>e.id===a.save)||selected?.event;if(e)save(e);}
   else if(a.id)details(data.events.find(e=>e.id===a.id),+a.cover);
-  else if('more' in a){state.limit+=12;output();}
-  else if(a.day){state.day=state.day===a.day?'':a.day;state.limit=12;output();$('results').scrollIntoView({block:'nearest'});}
+  else if('more' in a){state.limit+=PAGE_SIZE;output();}
+  else if(a.day){state.day=state.day===a.day?'':a.day;state.limit=PAGE_SIZE;output();$('results').scrollIntoView({block:'nearest'});}
   else if('month' in a){
     const date=new Date(state.month+'-01');
     date.setUTCMonth(date.getUTCMonth()+Number(a.month));
     state.month=a.month==='0'?dateKey().slice(0,7):date.toISOString().slice(0,7);
-    state.day=a.month==='0'?dateKey():'';state.limit=12;output();
+    state.day=a.month==='0'?dateKey():'';state.limit=PAGE_SIZE;output();
   }else if('ics' in a){
     const blob=new Blob([calendarFile(selected.event)],{type:'text/calendar;charset=utf-8'});
     const link=document.createElement('a');link.href=URL.createObjectURL(blob);link.download='Bayline-'+selected.event.id+'.ics';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),30000);
@@ -503,9 +505,9 @@ document.addEventListener('click',ev=>{
 $('filters').addEventListener('change',ev=>{
   if(ev.target.dataset.topic){updateTopics();return;}
   const k=ev.target.dataset.filter;
-  if(k){state[k]=ev.target.value;state.limit=12;controls();output();$('filter-'+k).focus({preventScroll:true});}
+  if(k){state[k]=ev.target.value;state.limit=PAGE_SIZE;controls();output();$('filter-'+k).focus({preventScroll:true});}
 });
-$('search').addEventListener('input',ev=>{state.q=ev.target.value;state.limit=12;if(data)output();});
+$('search').addEventListener('input',ev=>{state.q=ev.target.value;state.limit=PAGE_SIZE;if(data)output();});
 document.addEventListener('keydown',ev=>{
   if(ev.key==='Escape')closeTopics();
   if(ev.key==='/'&&!ev.ctrlKey&&!ev.metaKey&&!$('modal').open&&document.activeElement!==$('search')){ev.preventDefault();$('search').focus();}
