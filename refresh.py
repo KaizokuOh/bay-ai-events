@@ -33,7 +33,6 @@ NOTES = {
     "drmudu": ("Song of Life: An Interactive AI Concert", "Performance", "A live performance combining music with interactive AI at Tian’an Cloud Park."),
     "45w87n": ("AI Search & Brand Visibility", "Talk", "A closed-door discussion on how AI search engines select sources. Intended for brand and marketing teams."),
     "4xpjt7": ("WorkBuddy: AI Comic Creation Workshop", "Workshop", "Create a character and storyboard a scene with generative AI. Bring your laptop and set up your image and video tools in advance. Limited to 20 participants."),
-    "cqz78z": ["robotics", "applied", "chips"],  # AMD GPU architecture and ROCm lab track
     "3mvk09": ("AIRS 2026: AI & Robotics Conference", "Conference", "Academic and industry speakers discuss artificial intelligence and robotics at CUHK-Shenzhen. Admission is subject to approval."),
     "cjb5qw": ("AI Hardware Co-creation Salon", "Meetup", "Experiment with AI hardware in small groups, try out example projects and show what you build."),
     "d5v0ih": ("Feishu FDE Community Meetup", "Meetup", "An afternoon on AI workflows, hands-on accounts and FDE certification. Admission is subject to review."),

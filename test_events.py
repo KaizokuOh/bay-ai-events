@@ -50,6 +50,19 @@ class ListingTests(unittest.TestCase):
         repeat = dict(EVENT, start="2027-01-16")
         self.assertEqual(refresh.combine([repeat, EVENT, alias]), [EVENT, repeat])
 
+    def test_reviewed_topics_preserve_event_metadata(self):
+        title = "AMD AI DevDay Global Tour · Shenzhen (2026)"
+        item = dict(id="cqz78z", city_id="sz", title=title, format="线下", venue="深圳",
+                    start="2027-01-15", link="https://yatslist.com/e/cqz78z/", url="https://amdsz.bagevent.io/")
+        with patch.object(refresh, "fetch", return_value=json.dumps({"events": [item]})):
+            row, = refresh.yats("sz")
+        self.assertEqual(row["title"], title)
+        self.assertEqual(row["type"], refresh.classify(title))
+        self.assertEqual(refresh.topics_for(row, "yat-sz"), ["robotics", "applied", "chips"])
+        for ref, (name, kind, summary) in refresh.NOTES.items():
+            self.assertNotIn(name, refresh.TOPIC_PATTERNS, ref)
+            self.assertIn(kind, {k for k, _ in refresh.TYPES} | {"Performance"}, ref)
+
     def test_yat_keeps_local_in_person_ai_only(self):
         item = dict(id="test", city_id="sz", title="机器学习工作坊", format="线下",
                     venue="深圳", start="2027-01-15T00:00:00+08:00", fee="免费",

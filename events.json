@@ -73,14 +73,13 @@
       "id": "d8cd44954565b9"
     },
     {
-      "title": "robotics",
+      "title": "AMD AI DevDay Global Tour · Shenzhen (2026)",
       "titleZh": "AMD AI 开发者日全球巡回活动 · 深圳站（2026）",
       "venue": "Shenzhen Kexing Science Park International Conference Center",
       "venueZh": "深圳科兴科学园国际会议中心",
       "host": "AMD",
-      "type": "applied",
+      "type": "Meetup",
       "city": "sz",
-      "summary": "chips",
       "fee": "Free",
       "feeZh": "免费（涵盖动手实操工作坊、技术讲座以及 ROCm 认证）",
       "ref": "cqz78z",
