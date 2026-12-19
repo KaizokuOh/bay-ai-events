@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-19T14:55:46+08:00",
+  "updated": "2026-12-19T15:04:36+08:00",
   "sources": {
     "hkust": {
-      "checked": "2026-12-19T14:55:46+08:00",
+      "checked": "2026-12-19T15:04:36+08:00",
       "ok": true
     },
     "hkstp": {
-      "checked": "2026-12-19T14:55:46+08:00",
+      "checked": "2026-12-19T15:04:36+08:00",
       "ok": true
     },
     "yat-sz": {
-      "checked": "2026-12-19T14:55:46+08:00",
+      "checked": "2026-12-19T15:04:36+08:00",
       "ok": true
     },
     "yat-hk": {
-      "checked": "2026-12-19T14:55:46+08:00",
+      "checked": "2026-12-19T15:04:36+08:00",
       "ok": true
     },
     "assistant": {
-      "checked": "2026-12-19T14:55:46+08:00",
+      "checked": "2026-12-19T15:04:36+08:00",
       "ok": true
     },
     "gm": {
-      "checked": "2026-12-19T14:55:46+08:00",
+      "checked": "2026-12-19T15:04:36+08:00",
       "ok": true
     }
   },
@@ -150,7 +150,9 @@
       "topics": [
         "applied"
       ],
-      "id": "1e688092f84636"
+      "id": "1e688092f84636",
+      "cover": "https://wimg.huodongxing.com/logo/202612/1890167820300/926181730796314_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/1890167820300"
     },
     {
       "title": "Amazon Alexa AI Shopping Traffic Breakthrough Summit (Online/Onsite)",
@@ -217,7 +219,9 @@
       "topics": [
         "applied"
       ],
-      "id": "b3c5082bd89932"
+      "id": "b3c5082bd89932",
+      "cover": "https://wimg.huodongxing.com/logo/202612/2891286490800/156189488922860_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/2891286490800"
     },
     {
       "title": "Open Mic | AI Operations Workflow in Practice: From Building Workflows to Applying an Operations Knowledge Base",
@@ -261,7 +265,9 @@
       "topics": [
         "applied"
       ],
-      "id": "53fd066cd38e3a"
+      "id": "53fd066cd38e3a",
+      "cover": "https://wimg.huodongxing.com/logo/202611/4886996601600/646159699504495_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/4886996601600"
     },
     {
       "title": "Solo Founders: Alibaba International Station AI-Empowered B2B Business",
@@ -282,7 +288,9 @@
       "topics": [
         "applied"
       ],
-      "id": "941ab8349a540a"
+      "id": "941ab8349a540a",
+      "cover": "https://wimg.huodongxing.com/logo/202611/1889584503000/716177672763232_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/1889584503000"
     },
     {
       "title": "TiDB Shenzhen: Beyond Demos — AI Engineering in Practice and Building a Domestic Core Data Foundation",
@@ -325,7 +333,9 @@
       "topics": [
         "applied"
       ],
-      "id": "0820651bece8c5"
+      "id": "0820651bece8c5",
+      "cover": "https://wimg.huodongxing.com/logo/202612/6892003885111/436194471161597_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/6892003885111"
     },
     {
       "title": "WorkBuddy: AI Comic Creation Workshop",
@@ -438,7 +448,9 @@
       "topics": [
         "applied"
       ],
-      "id": "6bacbbca0de31f"
+      "id": "6bacbbca0de31f",
+      "cover": "https://wimg.huodongxing.com/logo/202612/3889839677211/366181677317826_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/3889839677211"
     },
     {
       "title": "AI Application Development Exchange",
@@ -506,7 +518,9 @@
       "topics": [
         "applied"
       ],
-      "id": "8b0d392b69e054"
+      "id": "8b0d392b69e054",
+      "cover": "https://wimg.huodongxing.com/logo/202612/1891570882200/936191511687496_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/1891570882200"
     },
     {
       "title": "Jiuxiang Business School AI Animated Drama Free Public Course — Session 3",
@@ -527,7 +541,9 @@
       "topics": [
         "applied"
       ],
-      "id": "6f08f6a99c53c3"
+      "id": "6f08f6a99c53c3",
+      "cover": "https://wimg.huodongxing.com/logo/202611/2889021302400/616186568092507_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/2889021302400"
     },
     {
       "title": "Shenzhen Hands-On Robot Duck Assembly — Offline Exchange Salon",
@@ -549,7 +565,9 @@
         "robotics",
         "applied"
       ],
-      "id": "988af1e5554433"
+      "id": "988af1e5554433",
+      "cover": "https://wimg.huodongxing.com/logo/202612/5889714067900/536187432949657_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/5889714067900"
     },
     {
       "title": "China Robot Industry Conference",
@@ -572,7 +590,9 @@
         "robotics",
         "applied"
       ],
-      "id": "20914927cf307d"
+      "id": "20914927cf307d",
+      "cover": "https://wimg.huodongxing.com/logo/202611/1887153721600/626167722468458_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/1887153721600"
     },
     {
       "title": "Sci-Tech China: AI & Robotics Roadshow",
@@ -596,7 +616,9 @@
         "applied",
         "chips"
       ],
-      "id": "452d49ddb549c7"
+      "id": "452d49ddb549c7",
+      "cover": "https://wimg.huodongxing.com/logo/202612/2892041765500/596194734665480_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/2892041765500"
     },
     {
       "title": "COSAI 2026 · Optimization, Statistics & AI",
@@ -683,7 +705,9 @@
         "robotics",
         "applied"
       ],
-      "id": "c35f2b80b8606f"
+      "id": "c35f2b80b8606f",
+      "cover": "https://wimg.huodongxing.com/logo/202611/9889554902500/986177486035856_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/9889554902500"
     },
     {
       "title": "AI Agents as Social Actors",
@@ -742,7 +766,9 @@
       "topics": [
         "applied"
       ],
-      "id": "679154f54c76be"
+      "id": "679154f54c76be",
+      "cover": "https://wimg.huodongxing.com/logo/202612/1890778041100/496185958436379_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/1890778041100"
     },
     {
       "title": "In the OPC Era, How Can Individuals Without a Technical Background Start an AI Business | Closed-Door Meeting [Shenzhen]",
@@ -763,7 +789,9 @@
       "topics": [
         "applied"
       ],
-      "id": "7aae0fe7b031b6"
+      "id": "7aae0fe7b031b6",
+      "cover": "https://wimg.huodongxing.com/logo/202609/1879914557000/506110517915371_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/1879914557000"
     },
     {
       "title": "Inside ByteDance — Agent Digital Employees for Organizational Renewal and Business Growth",
@@ -844,7 +872,9 @@
       "topics": [
         "applied"
       ],
-      "id": "344005d14c233e"
+      "id": "344005d14c233e",
+      "cover": "https://wimg.huodongxing.com/logo/202612/3891169290500/506188677957318_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/3891169290500"
     },
     {
       "title": "AI x TikTok Latin America operations summit",
@@ -954,7 +984,9 @@
       "topics": [
         "applied"
       ],
-      "id": "ff5bcb15fb9ec6"
+      "id": "ff5bcb15fb9ec6",
+      "cover": "https://wimg.huodongxing.com/logo/202612/7889730319111/746178683023714_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/7889730319111"
     },
     {
       "title": "Dual Drive Cross-Border Growth: Meta Overseas Traffic x Doubao AI Efficiency Salon",
@@ -1021,7 +1053,9 @@
       "topics": [
         "applied"
       ],
-      "id": "c31de9ad9c28ac"
+      "id": "c31de9ad9c28ac",
+      "cover": "https://wimg.huodongxing.com/logo/202612/9891187631100/636188803110399_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/9891187631100"
     },
     {
       "title": "2026 Trillion-Yuan AI Smart City Global Investment & M&A Summit",
@@ -1064,7 +1098,9 @@
       "topics": [
         "applied"
       ],
-      "id": "7cdfcb838a4ee9"
+      "id": "7cdfcb838a4ee9",
+      "cover": "https://wimg.huodongxing.com/logo/202612/7891748583600/356192698074119_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/7891748583600"
     },
     {
       "title": "AI Has Disrupted Software Development — and How You Work",
@@ -1196,7 +1232,9 @@
       "topics": [
         "applied"
       ],
-      "id": "6be03c0945ee44"
+      "id": "6be03c0945ee44",
+      "cover": "https://wimg.huodongxing.com/logo/202610/5881942820700/576124603194905_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/5881942820700"
     },
     {
       "title": "Juejin X-Lab Annual Conference: New Business Brought by AI",
@@ -1281,7 +1319,9 @@
       "topics": [
         "applied"
       ],
-      "id": "c704a37b2feca0"
+      "id": "c704a37b2feca0",
+      "cover": "https://wimg.huodongxing.com/logo/202611/3889013929700/956173729170987_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/3889013929700"
     },
     {
       "title": "IDEAFUSION Inspiration Meetup · AI Design Players Session, Shenzhen Stop",
@@ -1302,7 +1342,9 @@
       "topics": [
         "applied"
       ],
-      "id": "8c8944f4166c4d"
+      "id": "8c8944f4166c4d",
+      "cover": "https://wimg.huodongxing.com/logo/202611/4888584107200/116171701503856_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/4888584107200"
     },
     {
       "title": "Cross-Border AI Application Field Test: Finding the Best Agent for Sellers",
@@ -1366,7 +1408,9 @@
       "topics": [
         "applied"
       ],
-      "id": "06d3f56957925d"
+      "id": "06d3f56957925d",
+      "cover": "https://wimg.huodongxing.com/logo/202612/8891132346400/956188448571259_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/8891132346400"
     },
     {
       "title": "Shenzhen Hands-On Robot Arm Assembly Salon — Feel Embodied Intelligence Yourself",
@@ -1388,7 +1432,9 @@
         "robotics",
         "applied"
       ],
-      "id": "890254bfd8cf36"
+      "id": "890254bfd8cf36",
+      "cover": "https://wimg.huodongxing.com/logo/202612/1889717373200/916187437424072_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/1889717373200"
     },
     {
       "title": "eCG AI Digital Marketing Seminar",
@@ -1432,7 +1478,9 @@
       "topics": [
         "applied"
       ],
-      "id": "7f4554eaa8a739"
+      "id": "7f4554eaa8a739",
+      "cover": "https://wimg.huodongxing.com/logo/202612/4889884175700/106196416725532_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/4889884175700"
     },
     {
       "title": "AIZQ 2026 — 2nd Greater Bay Area AI Hardware Carnival for 1,000 People",
@@ -1454,7 +1502,9 @@
         "robotics",
         "applied"
       ],
-      "id": "95ceece86cf851"
+      "id": "95ceece86cf851",
+      "cover": "https://wimg.huodongxing.com/logo/202610/9882820307500/566130697148383_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/9882820307500"
     },
     {
       "title": "TikTok short-video AI automation workflow hands-on course",
@@ -1611,7 +1661,9 @@
       "topics": [
         "applied"
       ],
-      "id": "e78e8cd62ebe99"
+      "id": "e78e8cd62ebe99",
+      "cover": "https://wimg.huodongxing.com/logo/202612/9891848695500/236193393740769_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/9891848695500"
     },
     {
       "title": "Teach Each Other AI: Learn to Code",
@@ -1973,7 +2025,9 @@
       "topics": [
         "applied"
       ],
-      "id": "3d2d9da4ad3fe9"
+      "id": "3d2d9da4ad3fe9",
+      "cover": "https://wimg.huodongxing.com/logo/202612/7891782186400/506192948301665_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/7891782186400"
     },
     {
       "title": "So Many AIs, Which One Fits You? AI Selection + Communication Basics for Hongkongers",
