@@ -1,28 +1,29 @@
 {
-  "updated": "2026-12-19T15:08:42+08:00",
+  "updated": "2026-12-19T15:21:39+08:00",
+  "topicVersion": 2,
   "sources": {
     "hkust": {
-      "checked": "2026-12-19T15:08:42+08:00",
+      "checked": "2026-12-19T15:21:39+08:00",
       "ok": true
     },
     "hkstp": {
-      "checked": "2026-12-19T15:08:42+08:00",
+      "checked": "2026-12-19T15:21:39+08:00",
       "ok": true
     },
     "yat-sz": {
-      "checked": "2026-12-19T15:08:42+08:00",
+      "checked": "2026-12-19T15:21:39+08:00",
       "ok": true
     },
     "yat-hk": {
-      "checked": "2026-12-19T15:08:42+08:00",
+      "checked": "2026-12-19T15:21:39+08:00",
       "ok": true
     },
     "assistant": {
-      "checked": "2026-12-19T15:08:42+08:00",
+      "checked": "2026-12-19T15:21:39+08:00",
       "ok": true
     },
     "gm": {
-      "checked": "2026-12-19T15:08:42+08:00",
+      "checked": "2026-12-19T15:21:39+08:00",
       "ok": true
     }
   },
@@ -72,13 +73,14 @@
       "id": "d8cd44954565b9"
     },
     {
-      "title": "AMD AI DevDay Global Tour · Shenzhen (2026)",
+      "title": "robotics",
       "titleZh": "AMD AI 开发者日全球巡回活动 · 深圳站（2026）",
       "venue": "Shenzhen Kexing Science Park International Conference Center",
       "venueZh": "深圳科兴科学园国际会议中心",
       "host": "AMD",
-      "type": "Meetup",
+      "type": "applied",
       "city": "sz",
+      "summary": "chips",
       "fee": "Free",
       "feeZh": "免费（涵盖动手实操工作坊、技术讲座以及 ROCm 认证）",
       "ref": "cqz78z",
@@ -105,7 +107,7 @@
       "end": "2026-12-19T16:50:00+08:00",
       "feed": "assistant",
       "topics": [
-        "chips"
+        "applied"
       ],
       "id": "e3cd4e99deb1cf",
       "cover": "https://file1.huaqiu.com/web3/M00/7F/4A/wKgzfWsWaOSAfasOAAdsrmUTP2A347.png",
@@ -613,8 +615,7 @@
       "feed": "yat-sz",
       "topics": [
         "robotics",
-        "applied",
-        "chips"
+        "applied"
       ],
       "id": "452d49ddb549c7",
       "cover": "https://wimg.huodongxing.com/logo/202612/2892041765500/596194734665480_v2.jpg@!wmlogo",
@@ -632,8 +633,7 @@
       "end": "2026-12-23T17:10:00+08:00",
       "feed": "organizer",
       "topics": [
-        "research",
-        "applied"
+        "research"
       ],
       "id": "d30d043b04f492"
     },
@@ -846,8 +846,7 @@
       "feed": "assistant",
       "topics": [
         "robotics",
-        "applied",
-        "chips"
+        "applied"
       ],
       "id": "302878c2f4785b",
       "cover": "https://file1.huaqiu.com/web3/M00/7C/27/wKgzfmsHxRiADDYaAAPOuXk93T0853.png",
@@ -1747,8 +1746,7 @@
       "end": "2027-01-08T14:15:00+08:00",
       "feed": "organizer",
       "topics": [
-        "research",
-        "applied"
+        "research"
       ],
       "id": "5345b29fee2790"
     },
@@ -1803,8 +1801,7 @@
       "end": "2027-01-10",
       "feed": "assistant",
       "topics": [
-        "robotics",
-        "chips"
+        "robotics"
       ],
       "id": "2210677d1713ba"
     },
