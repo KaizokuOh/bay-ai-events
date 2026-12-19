@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-19T20:51:13+08:00",
+  "updated": "2026-12-19T20:53:17+08:00",
   "topicVersion": 2,
   "sources": {
     "hkust": {
-      "checked": "2026-12-19T20:51:13+08:00",
+      "checked": "2026-12-19T20:53:17+08:00",
       "ok": true
     },
     "hkstp": {
-      "checked": "2026-12-19T20:51:13+08:00",
+      "checked": "2026-12-19T20:53:17+08:00",
       "ok": true
     },
     "yat-sz": {
-      "checked": "2026-12-19T20:51:13+08:00",
+      "checked": "2026-12-19T20:53:17+08:00",
       "ok": true
     },
     "yat-hk": {
-      "checked": "2026-12-19T20:51:13+08:00",
+      "checked": "2026-12-19T20:53:17+08:00",
       "ok": true
     },
     "assistant": {
-      "checked": "2026-12-19T20:51:13+08:00",
+      "checked": "2026-12-19T20:53:17+08:00",
       "ok": true
     },
     "gm": {
-      "checked": "2026-12-19T20:51:13+08:00",
+      "checked": "2026-12-19T20:53:17+08:00",
       "ok": true
     },
     "hkust-calendar": {
-      "checked": "2026-12-19T20:51:13+08:00",
+      "checked": "2026-12-19T20:53:17+08:00",
       "ok": true,
       "label": "HKUST University Event Calendar",
       "page": "https://calendar.hkust.edu.hk/events/new"
     },
     "cuhk-cse": {
-      "checked": "2026-12-19T20:51:13+08:00",
+      "checked": "2026-12-19T20:53:17+08:00",
       "ok": true,
       "label": "CUHK Computer Science & Engineering",
       "page": "https://www.cse.cuhk.edu.hk/all-events/"
     },
     "hku-cs": {
-      "checked": "2026-12-19T20:46:15+08:00",
-      "ok": false,
+      "checked": "2026-12-19T20:53:17+08:00",
+      "ok": true,
       "label": "HKU Computer Science",
       "page": "https://www.cs.hku.hk/events/"
     },
@@ -57,19 +57,19 @@
       "page": "https://sds.cuhk.edu.cn/en/taxonomy/term/298"
     },
     "slai": {
-      "checked": "2026-12-19T20:51:13+08:00",
+      "checked": "2026-12-19T20:53:17+08:00",
       "ok": true,
       "label": "Shenzhen Loop Area Institute",
       "page": "https://www.slai.edu.cn/zh-hans/taxonomy/term/184"
     },
     "sustech": {
-      "checked": "2026-12-19T20:51:13+08:00",
+      "checked": "2026-12-19T20:53:17+08:00",
       "ok": true,
       "label": "Southern University of Science and Technology",
       "page": "https://www.sustech.edu.cn/en/events.html"
     },
     "astri": {
-      "checked": "2026-12-19T20:51:13+08:00",
+      "checked": "2026-12-19T20:53:17+08:00",
       "ok": true,
       "label": "Hong Kong ASTRI",
       "page": "https://www.astri.org/en/news/events"
@@ -81,43 +81,43 @@
       "page": "https://www.eventbrite.hk/d/hong-kong-sar--hong-kong/artificial-intelligence/"
     },
     "luma-hk": {
-      "checked": "2026-12-19T20:51:13+08:00",
+      "checked": "2026-12-19T20:53:17+08:00",
       "ok": true,
       "label": "Luma · Hong Kong AI and tech",
       "page": "https://luma.com/discover/hongkong/ai"
     },
     "luma-sz": {
-      "checked": "2026-12-19T20:51:13+08:00",
+      "checked": "2026-12-19T20:53:17+08:00",
       "ok": true,
       "label": "Luma · Shenzhen builders and robotics",
       "page": "https://luma.com/siah"
     },
     "luma-community": {
-      "checked": "2026-12-19T20:51:13+08:00",
+      "checked": "2026-12-19T20:53:17+08:00",
       "ok": true,
       "label": "Luma · AI communities and startups",
       "page": "https://luma.com/startupshk"
     },
     "aen-sz": {
-      "checked": "2026-12-19T20:51:13+08:00",
+      "checked": "2026-12-19T20:53:17+08:00",
       "ok": true,
       "label": "AIEventNow · Shenzhen",
       "page": "https://aieventnow.com/city/shenzhen/"
     },
     "aen-hk": {
-      "checked": "2026-12-19T20:51:13+08:00",
+      "checked": "2026-12-19T20:53:17+08:00",
       "ok": true,
       "label": "AIEventNow · Hong Kong",
       "page": "https://aieventnow.com/city/hongkong/"
     },
     "lianpu": {
-      "checked": "2026-12-19T20:51:13+08:00",
+      "checked": "2026-12-19T20:53:17+08:00",
       "ok": true,
       "label": "Lianpu · Shenzhen AI",
       "page": "https://lianpu.com/topics/shenzhen-ai"
     },
     "szmeetups": {
-      "checked": "2026-12-19T20:51:13+08:00",
+      "checked": "2026-12-19T20:53:17+08:00",
       "ok": true,
       "label": "SZMeetups · Tech & Startups",
       "page": "https://szmeetups.com/meetups/tech-and-startups"
