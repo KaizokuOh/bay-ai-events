@@ -1,123 +1,123 @@
 {
-  "updated": "2026-12-19T20:42:55+08:00",
+  "updated": "2026-12-19T20:44:44+08:00",
   "topicVersion": 2,
   "sources": {
     "hkust": {
-      "checked": "2026-12-19T20:42:55+08:00",
+      "checked": "2026-12-19T20:44:44+08:00",
       "ok": true
     },
     "hkstp": {
-      "checked": "2026-12-19T20:42:55+08:00",
+      "checked": "2026-12-19T20:44:44+08:00",
       "ok": true
     },
     "yat-sz": {
-      "checked": "2026-12-19T20:42:55+08:00",
+      "checked": "2026-12-19T20:44:44+08:00",
       "ok": true
     },
     "yat-hk": {
-      "checked": "2026-12-19T20:42:55+08:00",
+      "checked": "2026-12-19T20:44:44+08:00",
       "ok": true
     },
     "assistant": {
-      "checked": "2026-12-19T20:42:55+08:00",
+      "checked": "2026-12-19T20:44:44+08:00",
       "ok": true
     },
     "gm": {
-      "checked": "2026-12-19T20:42:55+08:00",
+      "checked": "2026-12-19T20:44:44+08:00",
       "ok": true
     },
     "hkust-calendar": {
-      "checked": "2026-12-19T20:42:55+08:00",
+      "checked": "2026-12-19T20:44:44+08:00",
       "ok": true,
       "label": "HKUST University Event Calendar",
       "page": "https://calendar.hkust.edu.hk/events/new"
     },
     "cuhk-cse": {
-      "checked": "2026-12-19T20:42:55+08:00",
+      "checked": "2026-12-19T20:44:44+08:00",
       "ok": true,
       "label": "CUHK Computer Science & Engineering",
       "page": "https://www.cse.cuhk.edu.hk/all-events/"
     },
     "hku-cs": {
-      "checked": "2026-12-19T20:42:55+08:00",
+      "checked": "2026-12-19T20:44:44+08:00",
       "ok": true,
       "label": "HKU Computer Science",
       "page": "https://www.cs.hku.hk/events/"
     },
     "cuhksai": {
       "checked": "2026-12-19T20:42:55+08:00",
-      "ok": true,
+      "ok": false,
       "label": "CUHK-Shenzhen School of Artificial Intelligence",
       "page": "https://sai.cuhk.edu.cn/en/taxonomy/term/66"
     },
     "cuhksds": {
       "checked": "2026-12-19T20:42:55+08:00",
-      "ok": true,
+      "ok": false,
       "label": "CUHK-Shenzhen School of Data Science",
       "page": "https://sds.cuhk.edu.cn/en/taxonomy/term/298"
     },
     "slai": {
-      "checked": "2026-12-19T20:42:55+08:00",
+      "checked": "2026-12-19T20:44:44+08:00",
       "ok": true,
       "label": "Shenzhen Loop Area Institute",
       "page": "https://www.slai.edu.cn/zh-hans/taxonomy/term/184"
     },
     "sustech": {
-      "checked": "2026-12-19T20:42:55+08:00",
+      "checked": "2026-12-19T20:44:44+08:00",
       "ok": true,
       "label": "Southern University of Science and Technology",
       "page": "https://www.sustech.edu.cn/en/events.html"
     },
     "astri": {
-      "checked": "2026-12-19T20:42:55+08:00",
+      "checked": "2026-12-19T20:44:44+08:00",
       "ok": true,
       "label": "Hong Kong ASTRI",
       "page": "https://www.astri.org/en/news/events"
     },
     "eventbrite-hk": {
       "checked": "2026-12-19T20:42:55+08:00",
-      "ok": true,
+      "ok": false,
       "label": "Eventbrite · Hong Kong",
       "page": "https://www.eventbrite.hk/d/hong-kong-sar--hong-kong/artificial-intelligence/"
     },
     "luma-hk": {
-      "checked": "2026-12-19T20:42:55+08:00",
+      "checked": "2026-12-19T20:44:44+08:00",
       "ok": true,
       "label": "Luma · Hong Kong AI and tech",
       "page": "https://luma.com/discover/hongkong/ai"
     },
     "luma-sz": {
-      "checked": "2026-12-19T20:42:55+08:00",
+      "checked": "2026-12-19T20:44:44+08:00",
       "ok": true,
       "label": "Luma · Shenzhen builders and robotics",
       "page": "https://luma.com/siah"
     },
     "luma-community": {
-      "checked": "2026-12-19T20:42:55+08:00",
+      "checked": "2026-12-19T20:44:44+08:00",
       "ok": true,
       "label": "Luma · AI communities and startups",
       "page": "https://luma.com/startupshk"
     },
     "aen-sz": {
-      "checked": "2026-12-19T20:42:55+08:00",
+      "checked": "2026-12-19T20:44:44+08:00",
       "ok": true,
       "label": "AIEventNow · Shenzhen",
       "page": "https://aieventnow.com/city/shenzhen/"
     },
     "aen-hk": {
-      "checked": "2026-12-19T20:42:55+08:00",
+      "checked": "2026-12-19T20:44:44+08:00",
       "ok": true,
       "label": "AIEventNow · Hong Kong",
       "page": "https://aieventnow.com/city/hongkong/"
     },
     "lianpu": {
-      "checked": "2026-12-19T20:42:55+08:00",
+      "checked": "2026-12-19T20:44:44+08:00",
       "ok": true,
       "label": "Lianpu · Shenzhen AI",
       "page": "https://lianpu.com/topics/shenzhen-ai"
     },
     "szmeetups": {
-      "checked": "2026-12-19T20:42:55+08:00",
+      "checked": "2026-12-19T20:44:44+08:00",
       "ok": true,
       "label": "SZMeetups · Tech & Startups",
       "page": "https://szmeetups.com/meetups/tech-and-startups"
@@ -143,7 +143,9 @@
       "topics": [
         "applied"
       ],
-      "id": "1b18531dbb3777"
+      "id": "1b18531dbb3777",
+      "cover": "https://wimg.huodongxing.com/logo/202612/7889699421300/496178477924172_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/7889699421300"
     },
     {
       "title": "First Conference on Brain Network Omics and Brain-Computer Intelligence",
@@ -248,7 +250,9 @@
       "topics": [
         "applied"
       ],
-      "id": "9a80f0c5b1555e"
+      "id": "9a80f0c5b1555e",
+      "cover": "https://wimg.huodongxing.com/logo/202611/6886535419100/336156496437577_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/6886535419100"
     },
     {
       "title": "AIRS 2026: AI & Robotics Conference",
@@ -378,7 +382,7 @@
       "host": "草莓小饼干",
       "fee": "¥98–191",
       "sourceUrl": "https://aieventnow.com/e/7ec13aa26d/",
-      "url": "https://aieventnow.com/e/7ec13aa26d/",
+      "url": "https://www.huodongxing.com/event/1891611953511",
       "cover": "https://aieventnow.com/covers/e8734600a53e.jpg",
       "coverSource": "https://aieventnow.com/e/7ec13aa26d/",
       "start": "2026-12-20T14:00:00+08:00",
@@ -408,7 +412,9 @@
       "topics": [
         "applied"
       ],
-      "id": "10f18f66946585"
+      "id": "10f18f66946585",
+      "cover": "https://wimg.huodongxing.com/logo/202612/9891475672611/536190802856616_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/9891475672611"
     },
     {
       "title": "Hong Kong International AI Media Conference",
@@ -490,7 +496,7 @@
       "host": "海燕OPC社区",
       "fee": "Free",
       "sourceUrl": "https://aieventnow.com/e/9f1b2438cf/",
-      "url": "https://aieventnow.com/e/9f1b2438cf/",
+      "url": "https://www.huodongxing.com/event/1891899279600",
       "cover": "https://aieventnow.com/covers/d5c2fd743bc2.jpg",
       "coverSource": "https://aieventnow.com/e/9f1b2438cf/",
       "start": "2026-12-20T14:30:00+08:00",
@@ -510,7 +516,7 @@
       "ref": "aen-bc731eb949",
       "host": "Kelly",
       "sourceUrl": "https://aieventnow.com/e/bc731eb949/",
-      "url": "https://aieventnow.com/e/bc731eb949/",
+      "url": "https://www.huodongxing.com/event/4891192384400",
       "cover": "https://aieventnow.com/covers/8cf3bdc65543.jpg",
       "coverSource": "https://aieventnow.com/e/bc731eb949/",
       "start": "2026-12-20T14:30:00+08:00",
@@ -952,7 +958,7 @@
       "host": "AI营销获客源头厂商",
       "fee": "Free",
       "sourceUrl": "https://aieventnow.com/e/38d012adf7/",
-      "url": "https://aieventnow.com/e/38d012adf7/",
+      "url": "https://www.huodongxing.com/event/4891279047911",
       "cover": "https://aieventnow.com/covers/dacdf3ff4986.jpg",
       "coverSource": "https://aieventnow.com/e/38d012adf7/",
       "start": "2026-12-22T13:30:00+08:00",
@@ -1077,7 +1083,7 @@
       "host": "深圳福汇创新发展有限公司、粤港澳大湾区国际人才驿站（河套）",
       "fee": "Free",
       "sourceUrl": "https://aieventnow.com/e/b62f5432ab/",
-      "url": "https://aieventnow.com/e/b62f5432ab/",
+      "url": "https://www.huodongxing.com/event/4892179565200",
       "cover": "https://aieventnow.com/covers/c52f7bec48f0.jpg",
       "coverSource": "https://aieventnow.com/e/b62f5432ab/",
       "start": "2026-12-22T19:00:00+08:00",
@@ -1160,7 +1166,7 @@
       "host": "深圳市易尚云网络科技有限公司",
       "fee": "¥198–415",
       "sourceUrl": "https://aieventnow.com/e/7aa01e1a9b/",
-      "url": "https://aieventnow.com/e/7aa01e1a9b/",
+      "url": "https://www.huodongxing.com/event/5891025435400",
       "cover": "https://aieventnow.com/covers/0a5b31c11d01.jpg",
       "coverSource": "https://aieventnow.com/e/7aa01e1a9b/",
       "start": "2026-12-23T10:00:00+08:00",
@@ -1343,7 +1349,7 @@
       "host": "AI营销获客源头厂商",
       "fee": "Free",
       "sourceUrl": "https://aieventnow.com/e/d4df08606f/",
-      "url": "https://aieventnow.com/e/d4df08606f/",
+      "url": "https://www.huodongxing.com/event/3891281968011",
       "cover": "https://aieventnow.com/covers/5ef7ec24af05.jpg",
       "coverSource": "https://aieventnow.com/e/d4df08606f/",
       "start": "2026-12-24T13:00:00+08:00",
@@ -1373,7 +1379,9 @@
       "topics": [
         "applied"
       ],
-      "id": "3a974393a9df00"
+      "id": "3a974393a9df00",
+      "cover": "https://wimg.huodongxing.com/logo/202611/1888720140700/636191629158144_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/1888720140700"
     },
     {
       "title": "(Dec 24 | Shenzhen) AI Content Lead-Generation Workshop",
@@ -1431,7 +1439,7 @@
       "host": "大湾区AI产业应用俱乐部、深圳AI创投夜校、百舸争流AI",
       "fee": "¥199–299",
       "sourceUrl": "https://aieventnow.com/e/a7035cf8b4/",
-      "url": "https://aieventnow.com/e/a7035cf8b4/",
+      "url": "https://www.huodongxing.com/event/4891756012600",
       "cover": "https://aieventnow.com/covers/bb3e3830d75c.jpg",
       "coverSource": "https://aieventnow.com/e/a7035cf8b4/",
       "start": "2026-12-24T18:45:00+08:00",
@@ -1452,7 +1460,7 @@
       "host": "深圳市龙岗区数据产业协会、深圳市龙岗区数据集团有限公司",
       "fee": "Free",
       "sourceUrl": "https://aieventnow.com/e/34c279e453/",
-      "url": "https://aieventnow.com/e/34c279e453/",
+      "url": "https://www.huodongxing.com/event/7892167297400",
       "cover": "https://aieventnow.com/covers/c970d79138e3.jpg",
       "coverSource": "https://aieventnow.com/e/34c279e453/",
       "start": "2026-12-24T19:00:00+08:00",
@@ -1518,7 +1526,7 @@
       "host": "黄伟华",
       "fee": "Free",
       "sourceUrl": "https://aieventnow.com/e/a486c18fe6/",
-      "url": "https://aieventnow.com/e/a486c18fe6/",
+      "url": "https://www.huodongxing.com/event/4891750162300",
       "cover": "https://aieventnow.com/covers/001c2fb0ed57.jpg",
       "coverSource": "https://aieventnow.com/e/a486c18fe6/",
       "start": "2026-12-25T13:30:00+08:00",
@@ -1632,7 +1640,7 @@
       "host": "大东时代智库（TD）",
       "fee": "Free",
       "sourceUrl": "https://aieventnow.com/e/6a8c273396/",
-      "url": "https://aieventnow.com/e/6a8c273396/",
+      "url": "https://www.huodongxing.com/event/2891880770800",
       "cover": "https://aieventnow.com/covers/8c25c6d7a12d.jpg",
       "coverSource": "https://aieventnow.com/e/6a8c273396/",
       "start": "2026-12-25T14:00:00+08:00",
@@ -1876,7 +1884,7 @@
       "host": "AI营销获客源头厂商",
       "fee": "Free",
       "sourceUrl": "https://aieventnow.com/e/f860ff8a63/",
-      "url": "https://aieventnow.com/e/f860ff8a63/",
+      "url": "https://www.huodongxing.com/event/5891282169300",
       "cover": "https://aieventnow.com/covers/8961c4b2859a.jpg",
       "coverSource": "https://aieventnow.com/e/f860ff8a63/",
       "start": "2026-12-26T13:30:00+08:00",
@@ -2111,7 +2119,9 @@
       "topics": [
         "applied"
       ],
-      "id": "5fdc5fddc0a06e"
+      "id": "5fdc5fddc0a06e",
+      "cover": "https://wimg.huodongxing.com/logo/202612/6889705746400/416178511823086_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/6889705746400"
     },
     {
       "title": "Yukun Robotics Full-Generation Project National Promotion Conference | AI + Photovoltaic Full-Generation Launch",
@@ -2191,7 +2201,7 @@
       "host": "Physical AI Founders",
       "fee": "¥258",
       "sourceUrl": "https://aieventnow.com/e/7abc750948/",
-      "url": "https://aieventnow.com/e/7abc750948/",
+      "url": "https://www.huodongxing.com/event/2891440852800",
       "cover": "https://aieventnow.com/covers/0529825327a0.jpg",
       "coverSource": "https://aieventnow.com/e/7abc750948/",
       "start": "2026-12-29T19:30:00+08:00",
@@ -2315,7 +2325,9 @@
       "topics": [
         "applied"
       ],
-      "id": "ba35b913180dbd"
+      "id": "ba35b913180dbd",
+      "cover": "https://wimg.huodongxing.com/logo/202611/4887708049111/686164640476936_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/4887708049111"
     },
     {
       "title": "Interview Practice with AI · Hong Kong",
@@ -2797,7 +2809,9 @@
       "topics": [
         "applied"
       ],
-      "id": "2d03427407bdd4"
+      "id": "2d03427407bdd4",
+      "cover": "https://wimg.huodongxing.com/logo/202611/5888579033800/496188778225214_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/5888579033800"
     },
     {
       "title": "Fairy Lake Innovation Competition · Shenzhen Final",
@@ -2862,7 +2876,9 @@
       "topics": [
         "applied"
       ],
-      "id": "8a6878f675ba35"
+      "id": "8a6878f675ba35",
+      "cover": "https://wimg.huodongxing.com/logo/202611/3887834909900/356165569339717_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/3887834909900"
     },
     {
       "title": "AI Agent Industry Acceleration Forum",
@@ -2939,7 +2955,7 @@
       "host": "OPC同行社",
       "fee": "Free",
       "sourceUrl": "https://aieventnow.com/e/63b94fa6d6/",
-      "url": "https://aieventnow.com/e/63b94fa6d6/",
+      "url": "https://www.huodongxing.com/event/7892150709011",
       "cover": "https://aieventnow.com/covers/77401dd7cfaf.jpg",
       "coverSource": "https://aieventnow.com/e/63b94fa6d6/",
       "start": "2027-01-11T17:00:00+08:00",
@@ -2991,7 +3007,9 @@
       "topics": [
         "applied"
       ],
-      "id": "4a1eedc88416ee"
+      "id": "4a1eedc88416ee",
+      "cover": "https://wimg.huodongxing.com/logo/202612/5889892924700/106179822790372_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/5889892924700"
     },
     {
       "title": "Will AI Supercharge or Supersede Operations Research? OR/MS at an Inflection Point",
@@ -3090,7 +3108,9 @@
       "topics": [
         "applied"
       ],
-      "id": "83bfdfad7dc14f"
+      "id": "83bfdfad7dc14f",
+      "cover": "https://wimg.huodongxing.com/logo/202611/8885525454600/366149495292222_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/8885525454600"
     },
     {
       "title": "AI Agents for TikTok Cross-Border E-commerce — One-Day Workshop",
@@ -3512,8 +3532,8 @@
         "applied"
       ],
       "id": "6c3cb38b9da4ac",
-      "cover": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196414792%2F239812797439%2F1%2Foriginal.20261023-020222?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f009d0df03cdd5da9b17c93449b39438",
-      "coverSource": "https://www.eventbrite.com/e/ai-2030-summit-hong-kong-2027-tickets-1257641101389",
+      "cover": "https://images.lumacdn.com/uploads/v5/84b631a4-fd16-4b20-a299-4740adff5487.png",
+      "coverSource": "https://luma.com/2xcixrxw",
       "summary": "The organizer reviews registrations."
     },
     {
