@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-19T15:04:36+08:00",
+  "updated": "2026-12-19T15:08:42+08:00",
   "sources": {
     "hkust": {
-      "checked": "2026-12-19T15:04:36+08:00",
+      "checked": "2026-12-19T15:08:42+08:00",
       "ok": true
     },
     "hkstp": {
-      "checked": "2026-12-19T15:04:36+08:00",
+      "checked": "2026-12-19T15:08:42+08:00",
       "ok": true
     },
     "yat-sz": {
-      "checked": "2026-12-19T15:04:36+08:00",
+      "checked": "2026-12-19T15:08:42+08:00",
       "ok": true
     },
     "yat-hk": {
-      "checked": "2026-12-19T15:04:36+08:00",
+      "checked": "2026-12-19T15:08:42+08:00",
       "ok": true
     },
     "assistant": {
-      "checked": "2026-12-19T15:04:36+08:00",
+      "checked": "2026-12-19T15:08:42+08:00",
       "ok": true
     },
     "gm": {
-      "checked": "2026-12-19T15:04:36+08:00",
+      "checked": "2026-12-19T15:08:42+08:00",
       "ok": true
     }
   },
@@ -1873,7 +1873,9 @@
       "topics": [
         "applied"
       ],
-      "id": "59b9fe5d24399f"
+      "id": "59b9fe5d24399f",
+      "cover": "https://wimg.huodongxing.com/logo/202612/6889918940500/286190754516462_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/6889918940500"
     },
     {
       "title": "AI in Engineering Workshop",
@@ -2131,7 +2133,9 @@
       "topics": [
         "applied"
       ],
-      "id": "bbeebf4001043d"
+      "id": "bbeebf4001043d",
+      "cover": "https://wimg.huodongxing.com/logo/202611/1887546683400/376180760795865_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/1887546683400"
     },
     {
       "title": "The 5th Greater Bay Area Big Data and Artificial Intelligence Forum",
@@ -2195,7 +2199,9 @@
       "topics": [
         "applied"
       ],
-      "id": "eee317fd6affbf"
+      "id": "eee317fd6affbf",
+      "cover": "https://wimg.huodongxing.com/logo/202611/7888579460800/426172399548225_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/7888579460800"
     },
     {
       "title": "Understudio (OPC/Startup) Build an AI-Native Company: Hands-on Workshop Series",
@@ -2297,7 +2303,9 @@
       "topics": [
         "applied"
       ],
-      "id": "a667d4ceca2e48"
+      "id": "a667d4ceca2e48",
+      "cover": "https://wimg.huodongxing.com/logo/202611/5886959655600/296184699270155_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/5886959655600"
     },
     {
       "title": "Build Your AI Assistant: Practical Tips for Efficient Work That Everyone Needs",
@@ -2370,7 +2378,9 @@
         "robotics",
         "applied"
       ],
-      "id": "988666c9488924"
+      "id": "988666c9488924",
+      "cover": "https://wimg.huodongxing.com/logo/202612/9890758567000/136185823630590_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/9890758567000"
     },
     {
       "title": "InnoX Youth Innovation Launch Camp — Winter 2027",
@@ -2480,7 +2490,9 @@
       "topics": [
         "applied"
       ],
-      "id": "81c491cfae9342"
+      "id": "81c491cfae9342",
+      "cover": "https://wimg.huodongxing.com/logo/202612/1890995883311/126187474910135_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/1890995883311"
     },
     {
       "title": "FAIR plus · Fair of AI and Robotics",
