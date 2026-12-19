@@ -97,6 +97,64 @@ def classify(s):
     return next((name for name, pattern in TYPES if re.search(pattern, s, re.I)), "Meetup")
 
 
+# Use the agenda as evidence when available. Generic "AI hardware" covers
+# many products, so the infrastructure tag needs a specific chip/compute cue.
+TOPIC_PATTERNS = {
+    "research": re.compile(
+        r"\b(?:ai research|ml research|research seminar|research workshop|research papers?|"
+        r"academic (?:talks?|workshop|and industry)|interpretability|machine learning theory|"
+        r"artificial intelligence research|world models?|foundation models?|deep learning|"
+        r"reinforcement learning|neural networks?|research symposium|generative model(?:l?ing|s)?|"
+        r"llm training|model evaluation|learning theory|scientific machine learning|operations research|"
+        r"artificial general intelligence|ai4science|computer vision research)\b|"
+        r"学术|學術|科研|前沿研究|模型评测|模型評測|世界模型|强化学习|強化學習|深度学习|深度學習|神经网络|神經網絡|人工智[能慧]研究|机器学习理论|機器學習理論", re.I),
+    "robotics": re.compile(
+        r"\b(?:robot(?:s|ics|ic|icists?)?|embodied (?:ai|intelligence|agents?)|humanoids?|"
+        r"autonomous driving|autonomous vehicles?|physical ai|robot arm|drones?)\b|"
+        r"机器人|機器人|机械臂|機械臂|具身智能|具身智慧|自动驾驶|自動駕駛|无人机|無人機", re.I),
+    "applied": re.compile(
+        r"\b(?:applied ai|ai applications?|applications? of ai|hands.on|workshops?|hackathons?|"
+        r"deploy(?:ment|ing)|implementation|in practice|engineering|production|operations|"
+        r"healthcare|finance|marketing|manufacturing|supply chain|consumer|devices?|"
+        r"wearables?|industry (?:applications?|sessions?)|startups?|business|coding|"
+        r"ai agents?|automation|ai tools?|ai hardware|digital transformation|commercialization)\b|"
+        r"应用|應用|实战|實戰|实践|實踐|落地|實作|创业|創業|电商|電商|产业化|產業化|商业化|商業化", re.I),
+    "chips": re.compile(
+        r"\b(?:microchips?|chips?(?:ets?)?|semiconductors?|gpus?|npus?|tpus?|asics?|"
+        r"accelerator chips?|ai accelerators?|microcontrollers?|processors?|compute clusters?|"
+        r"data[\s-]?cent(?:er|re)s?|high.performance computing|ai infrastructure|computing power|"
+        r"ai compute|cloud infrastructure|server racks?|on.device ai|embedded systems)\b|"
+        r"芯片|晶片|晶圆|晶圓|半导体|半導體|数据中心|數據中心|資料中心|算力|智算|处理器|處理器|服务器集群|伺服器叢集", re.I),
+}
+# For listings where the headline alone misses the programme's focus.
+REVIEWED = {
+    "3mvk09": ["research", "robotics"],
+    "29rr74": ["research"],
+    "cg4mhl": ["robotics", "applied"],
+    "99nmyy": ["research", "robotics"],
+    "1whaq6": ["robotics", "applied"],
+    "r0ptmf": ["robotics", "applied"],
+    "7ei1xj": ["robotics", "applied"],
+}
+
+
+def topics_for(item, feed):
+    if item.get("ref") in REVIEWED:
+        return REVIEWED[item["ref"]]
+    if item.get("topics") and isinstance(item["topics"], list):
+        cached = [key for key in TOPIC_PATTERNS if key in item["topics"]]
+        if cached:
+            return cached
+    names = " ".join(text(item.get(k)) for k in ("title", "titleZh"))
+    content = names + " " + text(item.get("summary")) + " " + text(item.get("agenda"))
+    matched = {key for key, pattern in TOPIC_PATTERNS.items() if pattern.search(content)}
+    if feed == "hkust" or re.search(r"AI research|optimization, statistics|language production|大模型研究", names, re.I):
+        matched.add("research")
+    if feed == "hkstp":
+        matched.add("applied")
+    return [k for k in TOPIC_PATTERNS if k in matched] or ["applied"]
+
+
 def price(s):
     if s in ("免费", "免費", "Free", "免费（审核入场）"):
         return "Free"
@@ -126,7 +184,7 @@ def yats(city):
             continue
         if not venue or not link(a.get("link")) or urlsplit(a["link"]).hostname != "yatslist.com":
             continue
-        if a.get("id") in ("5cemtb", "4xygdx", "9bikya", "9fd6i0"):  # Reviewed duplicates and unrelated listings
+        if a.get("id") in ("5cemtb", "4xygdx", "9bikya", "9fd6i0", "7ya42d"):  # Reviewed duplicates and unrelated listings
             continue
         key = text(a.get("id"))
         title, kind, desc = NOTES.get(key, (title, classify(raw), ""))
@@ -148,7 +206,7 @@ def yats(city):
             end = "2026-12-20T17:30:00+08:00"
         rows.append(dict(title=title, titleZh=zh, venue=venue, venueZh=text(a.get("venue")), host=text(a.get("organizer_en") or a.get("organizer")),
                          start=start, end=end, type=kind, city=city, summary=desc, fee=price(text(a.get("fee"))), feeZh=text(a.get("fee")),
-                         sourceUrl=a["link"], url=link(a.get("url")), ref=key))
+                         agenda=text(a.get("summary_en") or a.get("summary")), sourceUrl=a["link"], url=link(a.get("url")), ref=key))
     return rows
 
 
@@ -173,7 +231,7 @@ def assistant():
             desc = "Meet other researchers to discuss interpretability, model evaluation and open problems in AI. Café details are shared after approval."
         else:
             desc = ""
-        rows.append(dict(title=title, city="sz", start=start, end=end, type=kind, venue=e.get("location"), summary=desc,
+        rows.append(dict(title=title, city="sz", start=start, end=end, type=kind, venue=e.get("location"), summary=desc, agenda=e.get("description"),
                          sourceUrl="https://shenzhenassistant.com/events", url=e["url"]))
     return rows
 
@@ -221,7 +279,7 @@ def normalize(item, feed, now):
         return
     if len(start) > 10 and not end and start <= now.isoformat():
         return
-    e.update(start=start, end=end or None, feed=feed)
+    e.update(start=start, end=end or None, feed=feed, topics=topics_for(item, feed))
     identity = (e.get("ref") or e.get("url") or e.get("sourceUrl")) + "|" + start[:10]
     e["id"] = sha256(identity.encode()).hexdigest()[:14]
     return e
@@ -297,6 +355,13 @@ def refresh(now, path=FILE, providers=None):
     final = combine(rows)
     if not final or not any(e["feed"] != "organizer" for e in final):
         raise RuntimeError("No usable feed results. Retaining the existing publication.")
+    if providers is None:
+        try:
+            import photos
+            photos.enrich(final, old.get("events", []))
+            print(f"{sum(bool(e.get('cover')) for e in final)} matching event covers")
+        except Exception as exc:
+            logging.warning("Cover lookup unavailable (%s). Topic photos will be used.", type(exc).__name__)
     record = dict(updated=now.isoformat(), sources=status, events=final)
     tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf8")

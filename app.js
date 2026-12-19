@@ -42,7 +42,7 @@ const fee = e => !e.fee?'': e.fee==='Free'?t('Free','免费'):e.fee==='See optio
 const sourceName = id => ({'yat-hk':"Yat’s List (yatslist.com)",'yat-sz':"Yat’s List (yatslist.com)",hkstp:'HKSTP',hkust:'HKUST CSE',assistant:'Shenzhen Assistant',gm:'GMAsia',organizer:t('Event organizer','主办方')})[id];
 const sourcePages = {'yat-sz':'https://yatslist.com/szevents/','yat-hk':'https://yatslist.com/hkevents/',assistant:'https://shenzhenassistant.com/events',gm:'https://gmasia.ai/events/hong-kong',hkstp:'https://aiforall.hkstp.org/',hkust:'https://cse.hkust.edu.hk/pg/seminars/'};
 const saved = new Set(get('saved',[]));
-const base = () => ({city:'all',date:'all',type:'all',price:'all',q:'',day:'',month:dateKey().slice(0,7),limit:12});
+const base = () => ({city:'all',date:'all',topics:[],price:'all',q:'',day:'',month:dateKey().slice(0,7),limit:12});
 const state = {page:'discover',view:get('view','grid'),...base()};
 const fmt = (d,spec) => new Intl.DateTimeFormat(zh?'zh-CN':'en-US',{timeZone:'UTC',...spec}).format(new Date(asDay(d)+'T00:00:00Z'));
 const dayText = d => fmt(d,{month:'short',day:'numeric'});
@@ -71,7 +71,7 @@ function toast(message){
   flashTimer=setTimeout(()=>$('toast').classList.remove('on'),2400);
 }
 function navigation(){
-  const num=data.events.filter(e=>!over(e)&&saved.has(e.id)).length;
+  const num=data.events.filter(e=>!over(e)&&asDay(e.start)>=dateKey()&&saved.has(e.id)).length;
   $('nav').innerHTML=[['discover','discover',t('Discover','发现')],['calendar','calendar',t('Calendar','日历')],['saved','bookmark',t('Saved','收藏')]]
     .map(([key,sym,name])=>`<button data-page="${key}" ${key===state.page?'aria-current="page"':''}>${icon(sym)}${name}${key==='saved'&&num?`<b>${num}</b>`:''}</button>`).join('');
   const fresh=asDay(data.updated)===dateKey();
@@ -94,30 +94,74 @@ function select(key,sym,options){
   const current=options.find(o=>o[0]===state[key])||options[0];
   return `<label class="select ${state[key]==='all'?'':'chosen'}">${icon(sym)}<span>${esc(current[1])}</span>${icon('down')}<select id="filter-${key}" aria-label="${options[0][1]}" data-filter="${key}">${options.map(([value,txt])=>`<option value="${esc(value)}" ${current[0]===value?'selected':''}>${esc(txt)}</option>`).join('')}</select></label>`;
 }
+const topicLabels = {research:['AI Research','AI 研究'], robotics:['Robotics','机器人'], applied:['Applied AI','AI 应用'], chips:['Chips & Data Centers','芯片与数据中心']};
+const topicName = key => t(...topicLabels[key]);
+function topicsFor(e){
+  if(Array.isArray(e.topics)&&e.topics.some(k=>Object.hasOwn(topicLabels,k)))return e.topics.filter(k=>Object.hasOwn(topicLabels,k));
+  // Support a cached feed from before the first scheduled run of the new version.
+  const text=[e.title,e.titleZh,e.summary].join(' '), topics=[];
+  if(/academi|ai research|optimization|research seminar|language production|机器学习|学术|研究论坛/i.test(text)||e.feed==='hkust')topics.push('research');
+  if(/robot|embodied|机器人|機器人|具身/i.test(text))topics.push('robotics');
+  if(/chip|semiconductor|data cent|computing power|芯片|数据中心|算力/i.test(text))topics.push('chips');
+  if(!topics.length||/industry|engineering|workshop|commercial|hands.on|business|应用|應用/i.test(text))topics.push('applied');
+  return topics;
+}
+function topicSelector(){
+  const count=state.topics.length;
+  return `<details id="topics">
+    <summary class="select ${count?'chosen':''}">${icon('category')}<span id="topicText">${t('Topics','主题')}${count?' · '+count:''}</span>${icon('down')}</summary>
+    <div class="topicOptions">
+      <p>${t('Match any selected topic','匹配任一所选主题')}</p>
+      ${Object.keys(topicLabels).map(k=>`<label><input type="checkbox" data-topic="${k}" ${state.topics.includes(k)?'checked':''}><span>${esc(topicName(k))}</span></label>`).join('')}
+      <div><button data-topicclear>${t('Clear','清空')}</button><button data-topicdone>${t('Done','完成')}</button></div>
+    </div>
+  </details>`;
+}
+function closeTopics(){
+  const pick=$('topics');
+  if(pick?.open){pick.open=false;pick.querySelector('summary').focus({preventScroll:true});}
+}
+function updateTopics(){
+  state.topics=Array.from($('topics').querySelectorAll('input:checked'),input=>input.dataset.topic);
+  $('topicText').textContent=t('Topics','主题')+(state.topics.length?' · '+state.topics.length:'');
+  $('topics').querySelector('summary').classList.toggle('chosen',!!state.topics.length);
+  state.limit=12;
+  output();
+}
+function matchesWindow(start, range, today=dateKey()){
+  if(start<today)return false;
+  switch(range){
+    case 'today':return start===today;
+    case 'tomorrow':return start===shift(today,1);
+    case 'weekend':{
+      const mondayOffset=(new Date(today).getUTCDay()+6)%7;
+      return start>=shift(today,5-mondayOffset) && start<=shift(today,6-mondayOffset);
+    }
+    case 'week':return start<shift(today,7);
+    case 'month':return start<shift(today,30);
+    default:return true;
+  }
+}
+function matchesCalendar(start,month,day){
+  return day ? start===day : start.slice(0,7)===month;
+}
+
 function controls(){
   $('cities').innerHTML=['all','sz','hk'].map(key=>`<button data-city="${key}" aria-pressed="${state.city===key}">${icon(key)}${cityName(key)}</button>`).join('');
   const ds=[['all',t('All dates','全部日期')],['today',t('Today','今天')],['tomorrow',t('Tomorrow','明天')],['weekend',t('This weekend','本周末')],['week',t('Next 7 days','未来7天')],['month',t('Next 30 days','未来30天')]];
-  const ts=[['all',t('Event type','活动类型')],...Object.keys(types).filter(k=>data.events.some(e=>e.type===k&&!over(e))).map(k=>[k,typeName(k)])];
   const ps=[['all',t('Any price','全部票价')],['free',t('Free','免费')],['paid',t('Paid','付费')]];
-  $('filters').innerHTML=(state.page==='calendar'?'':select('date','calendar',ds))+select('type','category',ts)+select('price','ticket',ps);
+  $('filters').innerHTML=(state.page==='calendar'?'':select('date','calendar',ds))+topicSelector()+select('price','ticket',ps);
   $('view').innerHTML=['grid','list'].map(k=>`<button data-view="${k}" aria-pressed="${state.view===k}" aria-label="${k==='grid'?t('Grid view','网格视图'):t('List view','列表视图')}">${icon(k)}</button>`).join('');
   $('search').value=state.q;
 }
 function filtersApply(e) {
   if (over(e) || (state.page==='saved' && !saved.has(e.id))) return false;
-  if (state.city!=='all' && state.city!==e.city || state.type!=='all' && state.type!==e.type) return false;
+  if (state.city!=='all' && state.city!==e.city || state.topics.length && !topicsFor(e).some(key=>state.topics.includes(key))) return false;
   if (state.price==='free' && e.fee!=='Free' || state.price==='paid' && (!e.fee || ['Free','See options'].includes(e.fee) || /(?:^|[¥$ ])0(?:\D|$)/.test(e.fee))) return false;
-  const d=dateKey(), start=asDay(e.start), end=lastDay(e);
-  const dow=(new Date(d).getUTCDay()+6)%7;
-  let a=d,b='9999-12-31';
-  if (state.date==='tomorrow') a=b=shift(d,1);
-  if (state.date==='today') b=d;
-  if (state.date==='weekend') {a=shift(d,Math.max(0,5-dow));b=shift(d,6-dow);}
-  if (state.date==='week') b=shift(d,6);
-  if (state.date==='month') b=shift(d,29);
-  if(start>b || end<a) return false;
+  // Local dates in the feed are already normalized to UTC+8.
+  if(!matchesWindow(asDay(e.start),state.date)) return false;
   if (state.q.trim()){
-    const hay=[e.title,e.titleZh,e.venue,e.venueZh,e.host,e.type,e.summary,cityName(e.city),e.city==='hk'?'Hong Kong 香港':'Shenzhen 深圳',typeName(e.type)].join(' ').toLowerCase();
+    const hay=[e.title,e.titleZh,e.venue,e.venueZh,e.host,e.type,e.summary,...topicsFor(e).flatMap(k=>topicLabels[k]),cityName(e.city),e.city==='hk'?'Hong Kong 香港':'Shenzhen 深圳',typeName(e.type)].join(' ').toLowerCase();
     return state.q.trim().toLowerCase().split(/\s+/).every(word=>hay.includes(word));
   }
   return true;
@@ -132,35 +176,119 @@ function calendar(events){
   cal+=weekdays.map(w=>`<span>${w}</span>`).join('')+'<div class="blank"></div>'.repeat(n);
   let day=first;
   for(;day<next;day=shift(day,1)){
-    const on=day<dateKey()?[]:events.filter(e=>asDay(e.start)<=day&&lastDay(e)>=day);
+    const on=day<dateKey()?[]:events.filter(e=>asDay(e.start)===day);
     const dots=['sz','hk'].map(c=>on.some(e=>e.city===c)?`<i class="${c}"></i>`:'').join('');
     cal+=`<button class="${day===dateKey()?'now':''}" aria-label="${dayText(day)} · ${on.length} ${t('events','场')}" data-day="${day}" aria-pressed="${state.day===day}" ${day<dateKey()?'disabled':''}>${Number(day.slice(8))}<small>${dots}${on.length||''}</small></button>`;
   }
   cal+='<div class="blank"></div>'.repeat((7-new Date(next).getUTCDay())%7)+'</div>';
   $('calendar').innerHTML=cal;
-  return events.filter(e=>state.day ? asDay(e.start)<=state.day && lastDay(e)>=state.day : asDay(e.start)<next && lastDay(e)>=first);
+  return events.filter(e=>matchesCalendar(asDay(e.start),state.month,state.day));
 }
+const photoCredits = [
+  [
+    "Annie Spratt",
+    "https://unsplash.com/photos/group-of-people-using-laptop-computer-QckxruozjRg"
+  ],
+  [
+    "Shamin Haky",
+    "https://unsplash.com/photos/two-men-working-on-computers-in-an-office-RIk-i9rXPao"
+  ],
+  [
+    "Chris Ried",
+    "https://unsplash.com/photos/a-computer-screen-with-a-bunch-of-code-on-it-ieic5Tq8YMk"
+  ],
+  [
+    "ThisisEngineering",
+    "https://unsplash.com/photos/scientist-using-laptop-in-laboratory-8yS04veb1TQ"
+  ],
+  [
+    "Natalia Dziubek",
+    "https://unsplash.com/photos/a-man-and-a-woman-standing-in-front-of-a-robot-ehPAxjAtw8Q"
+  ],
+  [
+    "Lucas Vasques",
+    "https://unsplash.com/photos/man-sight-on-white-microscope-9vnACvX2748"
+  ],
+  [
+    "Franck V.",
+    "https://unsplash.com/photos/white-robot-wallpaper-JjGXjESMxOY"
+  ],
+  [
+    "Simon Kadula",
+    "https://unsplash.com/photos/a-factory-filled-with-lots-of-orange-machines-8gr6bObQLOI"
+  ],
+  [
+    "ZHENYU LUO",
+    "https://unsplash.com/photos/white-robotic-arm-in-display-showroom-kE0JmtbvXxM"
+  ],
+  [
+    "İsmail Enes Ayhan",
+    "https://unsplash.com/photos/server-room-aisle-with-metal-equipment-racks-lVZjvw-u9V8"
+  ],
+  [
+    "Laura Ockel",
+    "https://unsplash.com/photos/silicon-wafer-with-iridescent-microchip-grid-qOx9KsvpqcM"
+  ],
+  [
+    "Alexandre Debiève",
+    "https://unsplash.com/photos/macro-photography-of-black-circuit-board-FO7JIlwjOtU"
+  ],
+  [
+    "Jingtao",
+    "https://unsplash.com/photos/crowd-at-a-concert-with-bright-stage-lights-hRwq6SvX0PE"
+  ],
+  [
+    "Marwen Larafa",
+    "https://unsplash.com/photos/audience-members-seated-in-a-conference-hall-watching-a-presentation-3ZAtXAQ81IU"
+  ],
+  [
+    "Sanket Mishra",
+    "https://unsplash.com/photos/man-filming-with-professional-camera-and-gimbal-CmVzIG42B8M"
+  ]
+];
 function coverIndex(e,recent=[]){
-  const title=e.title.toLowerCase();
-  const explicit={'45w87n':0,'4xpjt7':1,'drmudu':8,'3mvk09':2,'cjb5qw':9,'bvglgj':4,'deqe0s':17,'d5v0ih':3,'r0ptmf':14};
-  if(e.ref in explicit) return explicit[e.ref];
-  const genre={Conference:[8,5,0,16,15],Workshop:[3,4,7,12,9],Talk:[0,13,8,15,11],Expo:[14,8,5,16],Performance:[5,8,17],Hackathon:[12,3,9,15],Meetup:[10,3,16,7,11]};
-  let choices=genre[e.type]||[0,11,15,7];
-  if(/robot|embodied/.test(title)) choices=[2,14,6,9];
-  else if(/coffee|café|cowork/.test(title)) choices=[10,3,16];
-  else if(/chip|semiconductor|hardware/.test(title)) choices=[9,14,2,6];
-  else if(/video|film|animation|creator|media/.test(title)) choices=[17,1,4,11];
-  else if(/code|coding|software|programming/.test(title)) choices=[12,3,15,9];
-  else if(/agent|research|optimization|model|intelligence/.test(title)) choices=[13,0,15,6,4];
-  const clean=choices.filter(k=>!recent.slice(-5).includes(k));
-  return clean.length?clean[0]:choices[parseInt(e.id.slice(-3),16)%choices.length];
+  const topics=topicsFor(e);
+  const base=topics.includes('robotics')?6:topics.includes('chips')?9:topics.includes('research')?3:0;
+  const n=parseInt(e.id.slice(-3),16)%3;
+  const choices=Array.from({length:3},(_,k)=>base+(k+n)%3);
+  if(base===6&&topics.includes('research'))choices.unshift(4);
+  if(base===0&&/concert|performance|live music|音乐会/i.test(e.title))return 12;
+  if(base===0&&/cinema|filmmaking|video|drama|media production|entertainment|短剧|电影/i.test(e.title))choices.unshift(14);
+  if(base===0&&/summit|conference|forum|expo|大会|峰会|论坛/i.test(e.title))choices.unshift(13);
+  if(base===0&&/hardware|embedded|circuit|硬件/i.test(e.title))choices.unshift(11);
+  if(base===9&&/data cent|数据中心/i.test(e.title))choices.unshift(9);
+  if(base===0&&/code|coding|software|programming/i.test(e.title))choices.unshift(2);
+  if(base===0&&/coffee|meetup|gathering/i.test(e.title))choices.unshift(0);
+  return choices.find(k=>!recent.slice(-2).includes(k))??choices[0];
 }
-function art(n,inner=''){
-  const x=[.6,50,99.4][n%3],y=[1,50,99][Math.floor(n%9/3)];
-  return `<div class="art" aria-hidden="true"><div class="poster ${n>8?'b':''}" style="--x:${x}%;--y:${y}%"></div>${inner}</div>`;
+const failedImages=new Set();
+const postCover=e=>e.cover?.startsWith('https://')&&validLink(e.cover)&&validLink(e.coverSource)&&!failedImages.has(e.cover);
+function art(e,n,inner=''){
+  // The first sheet holds applied, research and cultural photos.
+  // The second holds robotics and infrastructure.
+  const sheetB=n>=6 && n<12;
+  const x=[.5,50,99.5][n%3], y=n<3||n>=6&&n<9 ? .6 : n<6 ? 50 : 99.4;
+  const post=postCover(e)?`<img class="eventCover" loading="${inner?'lazy':'eager'}" decoding="async" referrerpolicy="no-referrer" src="${esc(e.cover)}" alt="">`:'';
+  return `<div class="art" aria-hidden="true"><div class="poster ${sheetB?'b':''}" style="--x:${x}%;--y:${y}%"></div>${post}${inner}</div>`;
 }
+function photoCredit(e,n){
+  if(postCover(e))return external(e.coverSource,t('Image from event listing','活动页面图片'));
+  const [name,url]=photoCredits[n];
+  return t('Illustrative photo by ','配图摄影 ')+external(url,name)+' · '+external('https://unsplash.com/license','Unsplash');
+}
+document.addEventListener('load',ev=>{
+  if(ev.target.classList?.contains('eventCover'))ev.target.classList.add('loaded');
+},true);
+document.addEventListener('error',ev=>{
+  const img=ev.target;
+  if(!img.classList?.contains('eventCover'))return;
+  failedImages.add(img.getAttribute('src'));
+  img.remove();
+  if($('photoCredit')&&selected)$('photoCredit').innerHTML=photoCredit(selected.event,selected.n);
+},true);
 function meta(e){
-  return `<div class="meta"><span class="city ${e.city}">${cityName(e.city)}</span><span class="genre">${esc(typeName(e.type))}</span><span class="price ${e.fee==='Free'?'free':''}">${esc(fee(e))}</span></div>`;
+  const tags=topicsFor(e).map(k=>`<span class="genre">${esc(topicName(k))}</span>`).join('');
+  return `<div class="meta"><span class="city ${e.city}">${cityName(e.city)}</span>${tags}${fee(e)?`<span class="price ${e.fee==='Free'?'free':''}">${esc(fee(e))}</span>`:''}</div>`;
 }
 function saveButton(e,detail=false){
   const active=saved.has(e.id);
@@ -169,7 +297,7 @@ function saveButton(e,detail=false){
 }
 function card(e,cover){
   const date=`<div class="date"><b>${fmt(e.start,{month:'short'})}</b><strong>${Number(e.start.slice(8,10))}</strong></div>`;
-  return `<article class="card">${art(cover,date)}<div class="body">${meta(e)}<h3>${esc(label(e))}</h3>
+  return `<article class="card">${art(e,cover,date)}<div class="body">${meta(e)}<h3>${esc(label(e))}</h3>
     <div class="time">${icon('clock')}${started(e)?t('In progress · ','进行中 · '):''}${stamp(e)}</div>
     <div class="place">${icon('pin')}<span>${esc(venue(e))}</span></div></div>
     <button class="open" data-id="${e.id}" data-cover="${cover}" aria-haspopup="dialog" aria-label="${esc(label(e)+' · '+dayText(e.start)+' · '+cityName(e.city))}"></button>${saveButton(e)}</article>`;
@@ -177,8 +305,8 @@ function card(e,cover){
 function output(){
   let events=data.events.filter(filtersApply);
   const cal=state.page==='calendar',bookmarks=state.page==='saved';
-  const filtered=state.q.trim()||state.city!=='all'||state.type!=='all'||state.date!=='all'||state.price!=='all'||state.day;
-  $('notice').innerHTML=filtered?`<span>${t('Times shown in UTC+8','时间为 UTC+8')}</span><button class="reset" data-reset>${icon('x')}${t('Clear filters','清除筛选')}</button>`:'';
+  const filtered=state.q.trim()||state.city!=='all'||state.topics.length||state.date!=='all'||state.price!=='all'||state.day;
+  $('notice').innerHTML=filtered?`<span>${t('By start date · UTC+8','按开始日期 · UTC+8')}</span><button class="reset" data-reset>${icon('x')}${t('Clear filters','清除筛选')}</button>`:'';
   if(cal) events=calendar(events);
   else $('calendar').innerHTML='';
   // Show upcoming starts first. Events in progress are available under Today and in Calendar.
@@ -209,12 +337,13 @@ function details(e,n){
   const link=e.sourceUrl || e.url;
   const backup=data.sources[e.feed]?.ok===false;
   const item=(sym,txt)=>`<div class="info">${icon(sym)}<span>${esc(txt)}</span></div>`;
-  show(art(n)+`<div class="detail">${meta(e)}<h2 id="detailTitle">${esc(label(e))}</h2>
+  show(art(e,n)+`<div class="detail">${meta(e)}<h2 id="detailTitle">${esc(label(e))}</h2>
     ${item('calendar',stamp(e,true))}${item('pin',venue(e)+' · '+cityName(e.city))}${e.host?item('people',e.host):''}
     ${e.summary?`<p>${esc(e.summary)}</p>`:''}
     ${!zh&&e.titleZh&&e.titleZh!==e.title?`<p class="hint">${esc(e.titleZh)}</p>`:''}
     ${zh&&e.feeZh?`<p class="hint">${esc(e.feeZh)}</p>`:''}
     <div class="source">${t('Source','来源')} · ${external(link,sourceName(e.feed))}${backup?' · '+t('Cached listing','缓存数据'):''}</div>
+    <div id="photoCredit" class="source">${photoCredit(e,n)}</div>
     <div class="actions">
     ${external(e.url||link,e.url&&e.sourceUrl?t('Registration','报名信息'):t('Event website','活动官网'),'action primary')}
     <button class="action" data-ics>${icon('add')}${t('Add to calendar','添加到日历')}</button>${saveButton(e,true)}</div>
@@ -230,8 +359,8 @@ function sources(){
   show(`<div class="detail"><h2 id="detailTitle">${t('Sources & updates','来源与更新')}</h2>
     <p>${t('The daily check is scheduled for 08:47 local time (UTC+8). These are the last successful checks for each source.','每日计划于当地时间 08:47（UTC+8）更新。下方显示各来源上次成功获取数据的时间。')}</p>
     ${list}
-    <p class="hint">${t('Includes selected organizer announcements. A feed outage may leave listings up to seven days old. Discover shows upcoming starts. Choose Today to include events in progress.','另收录部分主办方公告。部分来源中断时最多保留七天的缓存。选择今天可查看进行中的活动。')}</p>
-    <p class="hint">${t('Cover images are illustrations. Bookmarks are stored only in this browser.','封面为示意图。收藏仅保存在当前浏览器。')}</p></div>`);
+    <p class="hint">${t('Includes selected organizer announcements. A feed outage may leave listings up to seven days old. Dates refer to when an event starts in Shenzhen or Hong Kong. Today includes sessions that began earlier today and are still running.','另收录部分主办方公告。部分来源中断时最多保留七天的缓存。日期按活动的当地开始日计算。今天包含今天开始且尚未结束的活动。')}</p>
+    <p class="hint">${t('Covers come from event listings when available. Other photos illustrate the topic. Bookmarks stay in this browser.','优先使用活动页面的封面，其余图片仅为主题配图。收藏仅保存在当前浏览器。')}</p><p class="hint">${t('Harbour photo by ','海港照片摄影 ')}${external('https://unsplash.com/photos/hong-kong-skyline-and-victoria-harbour-o6k0ZH1eOwg','Lok Yiu Cheung')} · ${external('https://unsplash.com/license','Unsplash')}</p></div>`);
 }
 // Fold iCalendar lines by UTF-8 octet count without splitting multibyte characters.
 function calendarFile(e) {
@@ -272,6 +401,7 @@ function reset(){
   render();
 }
 document.addEventListener('click',ev=>{
+  if($('topics')?.open&&!ev.target.closest('#topics'))$('topics').open=false;
   const el=ev.target.closest('button, #home');
   if(ev.target===$('modal')&&!ev.target.closest('.detail')){
     const r=$('modal').getBoundingClientRect();
@@ -287,6 +417,11 @@ document.addEventListener('click',ev=>{
   else if(el.id==='fresh'||'info' in a)sources();
   else if('close' in a)$('modal').close();
   else if('reset' in a)reset();
+  else if('topicdone' in a)closeTopics();
+  else if('topicclear' in a){
+    $('topics').querySelectorAll('input').forEach(el=>el.checked=false);
+    updateTopics();
+  }
   else if(a.city){state.city=a.city;state.limit=12;controls();output();}
   else if(a.view){state.view=a.view;put('view',state.view);controls();output();}
   else if(a.save){const e=data.events.find(e=>e.id===a.save)||selected?.event;if(e)save(e);}
@@ -304,11 +439,13 @@ document.addEventListener('click',ev=>{
   }
 });
 $('filters').addEventListener('change',ev=>{
+  if(ev.target.dataset.topic){updateTopics();return;}
   const k=ev.target.dataset.filter;
   if(k){state[k]=ev.target.value;state.limit=12;controls();output();$('filter-'+k).focus({preventScroll:true});}
 });
 $('search').addEventListener('input',ev=>{state.q=ev.target.value;state.limit=12;if(data)output();});
 document.addEventListener('keydown',ev=>{
+  if(ev.key==='Escape')closeTopics();
   if(ev.key==='/'&&!ev.ctrlKey&&!ev.metaKey&&!$('modal').open&&document.activeElement!==$('search')){ev.preventDefault();$('search').focus();}
 });
 async function loadData(){

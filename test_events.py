@@ -1,12 +1,15 @@
 """Offline tests for the daily update. Run with python -m unittest."""
 from datetime import datetime, timedelta
 import json
+import shutil
+import subprocess
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import Mock, patch
 
 import academic
+import photos
 import refresh
 
 
@@ -58,6 +61,72 @@ class ListingTests(unittest.TestCase):
         self.assertEqual((listing["type"], listing["start"], listing["fee"]),
                          ("Workshop", "2027-01-15", "Free"))
         self.assertEqual(listing["sourceUrl"], item["link"])
+
+
+class TopicAndCoverTests(unittest.TestCase):
+    def test_multiple_topics_in_either_language(self):
+        event = dict(EVENT, title="AI Research Seminar on Robotics", agenda="GPU clusters in data centres")
+        self.assertEqual(refresh.normalize(event, "test", NOW)["topics"], ["research", "robotics", "chips"])
+        event = dict(EVENT, title="具身智能和人工智能研究", agenda="应用与芯片")
+        record = refresh.normalize(event, "test", NOW)
+        self.assertEqual(record["topics"], ["research", "robotics", "applied", "chips"])
+        self.assertNotIn("agenda", record)
+        self.assertEqual(refresh.normalize(record, "test", NOW)["topics"], record["topics"])
+
+    def test_covers_match_post_and_media_host(self):
+        for post in ["http://luma.com/demo", "https://luma.com.evil.example/demo",
+                     "https://luma.com/demo?token=private", "https://example.com/demo"]:
+            self.assertIsNone(photos._post(post))
+        for url in ["https://images.lumacdn.com/avatar.jpg", "https://example.com/uploads/abc.jpg",
+                    "https://images.lumacdn.com/uploads/demo.jpg?signature=private"]:
+            self.assertIsNone(photos._media(url, "luma.com"))
+        cached = dict(coverSource=EVENT["url"], cover="https://images.lumacdn.com/uploads/demo.jpg")
+        rows = [EVENT.copy(), dict(EVENT, url="https://p.eda.cn/e-123")]
+        with patch.object(photos, "_page", side_effect=TimeoutError) as fetch:
+            photos.enrich(rows, [cached])
+        fetch.assert_called_once_with(rows[1]["url"])
+        self.assertEqual(rows[0]["cover"], cached["cover"])
+        self.assertNotIn("cover", rows[1])
+
+    @unittest.skipUnless(shutil.which("node"), "Node.js required to exercise browser filters")
+    def test_browser_filters_start_dates_and_topics(self):
+        # Run the real client code with a fixed clock and no network or browser.
+        script = """
+        const assert = require('node:assert/strict');
+        const source = require('node:fs').readFileSync('app.js', 'utf8');
+        const checks = `
+            Date.now = () => Date.parse('2026-12-18T16:01:00Z');
+            assert.equal(dateKey(), '2026-12-19');
+            const summit = {start:'2026-12-18',end:'2026-12-19'};
+            const course = {start:'2026-12-11',end:'2027-01-10'};
+            const sat = {start:'2026-12-19T13:00:00+08:00',end:'2026-12-20',topics:['research','robotics']};
+            for(const key of ['all','today','tomorrow','weekend','week','month','today','all']) {
+                state.date=key;
+                assert.equal(filtersApply(summit),false,key);
+                assert.equal(filtersApply(course),false,key);
+                assert.equal(filtersApply(sat),key!=='tomorrow',key);
+            }
+            assert.equal(matchesCalendar('2026-12-11','2027-01',''), false);
+            assert.equal(matchesCalendar('2026-12-18','2026-12','2026-12-19'), false);
+            assert.equal(matchesWindow('2026-12-19','weekend','2026-12-20'),false);
+            assert.equal(matchesWindow('2026-12-20','weekend','2026-12-20'),true);
+            assert.equal(matchesWindow('2026-12-25','week'),true);
+            assert.equal(matchesWindow('2026-12-26','week'),false);
+            assert.equal(matchesWindow('2027-01-17','month'),true);
+            assert.equal(matchesWindow('2027-01-18','month'),false);
+            for(const key of ['robotics','research','chips','applied']){
+                state.topics=[key];
+                assert.equal(filtersApply(sat),sat.topics.includes(key));
+            }
+            state.topics=['chips','research'];
+            assert.equal(filtersApply(sat),true);
+        `;
+        const stub = {addEventListener(){},getElementById(){return this;}};
+        require('node:vm').runInNewContext(source + checks, {
+            assert, document:stub, window:{}, setInterval(){}, fetch:()=>new Promise(()=>{})
+        });
+        """
+        subprocess.run(["node", "-e", script], cwd=Path(__file__).parent, check=True)
 
 
 class PublicationTests(unittest.TestCase):

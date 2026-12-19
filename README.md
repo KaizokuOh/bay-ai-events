@@ -34,7 +34,10 @@ If one source fails, unexpired entries from that feed are retained for up to sev
 - [Yat’s List (yatslist.com)](https://yatslist.com/) supplies city listings, translations and organizer links. Each of its event detail views credits the corresponding listing. Use Registration for the organizer's registration page when available.
 - [Shenzhen Assistant](https://shenzhenassistant.com/events), [GMAsia](https://gmasia.ai/feeds/), [HKSTP](https://aiforall.hkstp.org/) and [HKUST CSE](https://cse.hkust.edu.hk/pg/seminars/) add developer, conference, workshop and research events.
 - Additional organizer announcements in curated.json expire automatically. These are manually selected and may need review if dates change. To add one, follow an existing example. Date-only multi-day events use an inclusive final day.
-- Discovery is based on public listings and keywords. Coverage, classification and admission details can be incomplete. Verify with the organizer. Cover images are original AI illustrations and do not represent actual venues, attendees or speakers. Some listings are available in only one language.
+- Discovery is based on public listings and keywords. Coverage, classification and admission details can be incomplete. Verify with the organizer. Some listings are available in only one language.
+- The date controls and calendar use the local start date. A conference spanning multiple days appears on its first date only. Today includes sessions that began today and are still in progress. The default Discover view shows upcoming starts.
+- Each listing can carry several topics. Choose any combination of AI Research, Robotics, Applied AI and Chips & Data Centers to see events matching at least one selected topic. The refresh checks English and Chinese titles and descriptions, with reviewed overrides in refresh.py.
+- When a supported listing provides a cover, the browser requests it directly from the source's image host without a referrer. The cover may be an organizer's poster. If the cover is missing or cannot load, the site uses a local illustrative photograph and credits the photographer in the event details. The [harbour photograph](https://unsplash.com/photos/hong-kong-skyline-and-victoria-harbour-o6k0ZH1eOwg) is by Lok Yiu Cheung. The bundled photographs use the [Unsplash License](https://unsplash.com/license). The daily refresh does not generate images.
 - Saved events are local to the current browser and device. Individual calendar downloads are snapshots. The web font DM Sans is bundled under the license in OFL.txt.
 
 ## Local maintenance
@@ -48,6 +51,6 @@ python refresh.py
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Visit http://127.0.0.1:8000/. Opening index.html directly from disk can block JSON loading. The separate Bayline.html preview has all initial data and assets embedded and works offline.
+Visit http://127.0.0.1:8000/. Opening index.html directly from disk can block JSON loading.
 
 See [Pages setup](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) and [GitHub schedules](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule).
