@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-19T22:01:57+08:00",
+  "updated": "2026-12-20T07:08:42+08:00",
   "topicVersion": 4,
   "sources": {
     "hkust": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true
     },
     "hkstp": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true
     },
     "yat-sz": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true
     },
     "yat-hk": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true
     },
     "assistant": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true
     },
     "gm": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true
     },
     "hkust-calendar": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true,
       "label": "HKUST University Event Calendar",
       "page": "https://calendar.hkust.edu.hk/events/new"
     },
     "cuhk-cse": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true,
       "label": "CUHK Computer Science & Engineering",
       "page": "https://www.cse.cuhk.edu.hk/all-events/"
     },
     "hku-cs": {
-      "checked": "2026-12-19T21:30:37+08:00",
-      "ok": false,
+      "checked": "2026-12-20T07:08:42+08:00",
+      "ok": true,
       "label": "HKU Computer Science",
       "page": "https://www.cs.hku.hk/events/"
     },
@@ -57,128 +57,128 @@
       "page": "https://sds.cuhk.edu.cn/en/taxonomy/term/298"
     },
     "slai": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true,
       "label": "Shenzhen Loop Area Institute",
       "page": "https://www.slai.edu.cn/zh-hans/taxonomy/term/184"
     },
     "sustech": {
-      "checked": "2026-12-19T21:30:37+08:00",
-      "ok": false,
+      "checked": "2026-12-20T07:08:42+08:00",
+      "ok": true,
       "label": "Southern University of Science and Technology",
       "page": "https://www.sustech.edu.cn/en/events.html"
     },
     "astri": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true,
       "label": "Hong Kong ASTRI",
       "page": "https://www.astri.org/en/news/events"
     },
     "eventbrite-hk": {
       "checked": "2026-12-19T22:01:57+08:00",
-      "ok": true,
+      "ok": false,
       "label": "Eventbrite · Hong Kong",
       "page": "https://www.eventbrite.hk/d/hong-kong-sar--hong-kong/artificial-intelligence/"
     },
     "luma-hk": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true,
       "label": "Luma · Hong Kong AI and tech",
       "page": "https://luma.com/discover/hongkong/ai"
     },
     "luma-sz": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true,
       "label": "Luma · Shenzhen builders and robotics",
       "page": "https://luma.com/siah"
     },
     "luma-community": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true,
       "label": "Luma · AI communities and startups",
       "page": "https://luma.com/startupshk"
     },
     "aen-sz": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true,
       "label": "AIEventNow · Shenzhen",
       "page": "https://aieventnow.com/city/shenzhen/"
     },
     "aen-hk": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true,
       "label": "AIEventNow · Hong Kong",
       "page": "https://aieventnow.com/city/hongkong/"
     },
     "lianpu": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true,
       "label": "Lianpu · Shenzhen AI",
       "page": "https://lianpu.com/topics/shenzhen-ai"
     },
     "szmeetups": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true,
       "label": "SZMeetups · Tech & Startups",
       "page": "https://szmeetups.com/meetups/tech-and-startups"
     },
     "polyu-comp": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true,
       "label": "PolyU Computing",
       "page": "https://www.polyu.edu.hk/comp/news-and-events/research-seminars-and-conferences/"
     },
     "polyu-eee": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true,
       "label": "PolyU Electrical & Electronic Engineering",
       "page": "https://www.polyu.edu.hk/eee/news-and-events/events/"
     },
     "polyu-ise": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true,
       "label": "PolyU Industrial & Systems Engineering",
       "page": "https://www.polyu.edu.hk/ise/news-and-events/event-listing/"
     },
     "cityu-cs": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true,
       "label": "CityUHK Computer Science",
       "page": "https://www.cs.cityu.edu.hk/en/events/cs-seminars/recent-cs-colloquiums"
     },
     "cityu-ds": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true,
       "label": "CityUHK Data Science",
       "page": "https://www.ds.cityu.edu.hk/en/news-event/seminars/seminar-schedule"
     },
     "hku-lawtech": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true,
       "label": "HKU Law Tech",
       "page": "https://www.lawtech.hku.hk/event/"
     },
     "wqai": {
-      "checked": "2026-12-19T22:01:57+08:00",
+      "checked": "2026-12-20T07:08:42+08:00",
       "ok": true,
       "label": "GBA AI Calendar",
       "page": "https://wqai.ltd/calendar/"
     },
     "waytoagi": {
-      "checked": "2026-12-19T21:30:37+08:00",
-      "ok": false,
+      "checked": "2026-12-20T07:08:42+08:00",
+      "ok": true,
       "label": "WaytoAGI Events",
       "page": "https://events.waytoagi.com/events"
     },
     "sustech-stat": {
-      "checked": "2026-12-19T21:30:37+08:00",
-      "ok": false,
+      "checked": "2026-12-20T07:08:42+08:00",
+      "ok": true,
       "label": "SUSTech Statistics · Invited talks",
       "page": "https://stat-ds.sustech.edu.cn/portal/list/seminar"
     },
     "sustech-colloquium": {
-      "checked": "2026-12-19T21:30:37+08:00",
-      "ok": false,
+      "checked": "2026-12-20T07:08:42+08:00",
+      "ok": true,
       "label": "SUSTech Statistics · Colloquia",
       "page": "https://stat-ds.sustech.edu.cn/portal/list/ssScience"
     }
@@ -792,6 +792,24 @@
       ]
     },
     {
+      "title": "AI for Business Day · From Enterprise Deployment to Everyday Operations",
+      "titleZh": "人工智能商業應用日 — 從企業應用到日常運作",
+      "city": "hk",
+      "type": "Workshop",
+      "venue": "Inno Space, 1/F, HKPC Building, 78 Tat Chee Avenue, Kowloon",
+      "host": "HKPC Academy",
+      "fee": "Free",
+      "summary": "A practical event for SMEs on deploying AI agents, data-driven decisions, generative-engine optimization and workflow automation across business functions.",
+      "url": "https://www.hkpcacademy.org/f0001412-itib-business-empowerment-ai-for-business-day-from-enterprise-deployment-to-everyday-experiences/",
+      "start": "2026-12-21T14:30:00+08:00",
+      "end": "2026-12-21T17:00:00+08:00",
+      "feed": "organizer",
+      "topics": [
+        "agents"
+      ],
+      "id": "4a2699d65d822d"
+    },
+    {
       "title": "Sci-Tech China: AI & Robotics Roadshow",
       "titleZh": "2026年“科创中国”创新创业投资大会人工智能和机器人专场路演",
       "venue": "Nanshan District, Shenzhen (exact address after registration)",
@@ -1138,6 +1156,31 @@
     },
     {
       "city": "sz",
+      "title": "WorkBuddy实战课 | 搭建可落地的实用AI系统",
+      "titleZh": "WorkBuddy实战课 | 搭建可落地的实用AI系统",
+      "venue": "深圳·南山区·前海深港青年梦工场（北区M栋1楼思高科技）",
+      "type": "Workshop",
+      "ref": "aen-31fa49ed18",
+      "host": "三哥前海AI企业家生态圈",
+      "fee": "¥99",
+      "sourceUrl": "https://aieventnow.com/e/31fa49ed18/",
+      "url": "https://www.huodongxing.com/event/7892311208500",
+      "cover": "https://aieventnow.com/covers/4dd890d4d740.jpg",
+      "coverSource": "https://aieventnow.com/e/31fa49ed18/",
+      "start": "2026-12-22T13:00:00+08:00",
+      "end": "2026-12-22T17:00:00+08:00",
+      "feed": "aen-sz",
+      "topics": [
+        "agents"
+      ],
+      "id": "ee1d0ef7bd44dd",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
+    },
+    {
+      "city": "sz",
       "title": "Applied AI · Practical Deployment Seminar",
       "titleZh": "AI应用落地实战分享会",
       "venue": "深圳·龙岗区·天安云谷（坂田天安云谷二期4栋3203）",
@@ -1365,6 +1408,31 @@
       "id": "6bc2e9f7a69d58"
     },
     {
+      "city": "sz",
+      "title": "思高科技|AI营销员工实战课",
+      "titleZh": "思高科技|AI营销员工实战课",
+      "venue": "深圳·南山区·前海深港青年梦工场北区M栋（1楼思高科技）",
+      "type": "Workshop",
+      "ref": "aen-fffbbf4336",
+      "host": "三哥前海AI企业家生态圈",
+      "fee": "¥99",
+      "sourceUrl": "https://aieventnow.com/e/fffbbf4336/",
+      "url": "https://www.huodongxing.com/event/6892312459200",
+      "cover": "https://aieventnow.com/covers/9950905485a8.jpg",
+      "coverSource": "https://aieventnow.com/e/fffbbf4336/",
+      "start": "2026-12-23T09:00:00+08:00",
+      "end": "2026-12-23T18:00:00+08:00",
+      "feed": "aen-sz",
+      "topics": [
+        "other"
+      ],
+      "id": "601c23917d97db",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
+    },
+    {
       "title": "AI Transformation Hands-on Workshop for Outbound Companies",
       "titleZh": "出海企业AI转型实战工作坊",
       "venue": "Shenzhen (exact venue after registration)",
@@ -1423,7 +1491,6 @@
       "type": "Talk",
       "host": "SUSTech Department of Statistics and Data Science",
       "venue": "Room 209, Business School Building, SUSTech, Nanshan",
-      "summary": "Wenxin Zhou of the University of Illinois Chicago discusses how dependent data affects stochastic gradient descent.",
       "url": "https://stat-ds.sustech.edu.cn/portal/page/seminar/id/337",
       "start": "2026-12-23T11:00:00+08:00",
       "end": "2026-12-23T12:00:00+08:00",
@@ -1431,7 +1498,8 @@
       "topics": [
         "ml"
       ],
-      "id": "8671345955ddc7"
+      "id": "8671345955ddc7",
+      "summary": "Wenxin Zhou of the University of Illinois Chicago discusses how dependent data affects stochastic gradient descent."
     },
     {
       "title": "AI x TikTok Latin America operations summit",
@@ -2482,6 +2550,31 @@
       "coverSource": "https://aieventnow.com/e/8a8ae69e1d/"
     },
     {
+      "city": "sz",
+      "title": "普通人轻资产 AI 创业沙龙",
+      "titleZh": "普通人轻资产 AI 创业沙龙",
+      "venue": "深圳·宝安区·一方天地互联网产业园（固戍二路，一方天地互联网产业园A栋726）",
+      "type": "Meetup",
+      "ref": "aen-9a906b94e8",
+      "host": "超凡AI",
+      "fee": "¥69",
+      "sourceUrl": "https://aieventnow.com/e/9a906b94e8/",
+      "url": "https://www.huodongxing.com/event/3892298505800",
+      "cover": "https://aieventnow.com/covers/b63212f0e712.jpg",
+      "coverSource": "https://aieventnow.com/e/9a906b94e8/",
+      "start": "2026-12-26T14:00:00+08:00",
+      "end": "2026-12-26T16:30:00+08:00",
+      "feed": "aen-sz",
+      "topics": [
+        "other"
+      ],
+      "id": "f7dbdbac68352b",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
+    },
+    {
       "title": "CES 2027 Preview · AI Hardware Landmark",
       "titleZh": "2027CES前瞻-AI硬件Landmark深圳站",
       "city": "sz",
@@ -3138,7 +3231,7 @@
       "host": "世界人工智能与物联网创新联盟（WAIA）",
       "fee": "¥199",
       "sourceUrl": "https://aieventnow.com/e/3f5563340e/",
-      "url": "https://aieventnow.com/e/3f5563340e/",
+      "url": "https://www.huodongxing.com/event/1892139113400",
       "cover": "https://aieventnow.com/covers/c6616167f0cc.jpg",
       "coverSource": "https://aieventnow.com/e/3f5563340e/",
       "start": "2027-01-06T14:00:00+08:00",
@@ -3268,7 +3361,7 @@
       "host": "北京曼顿培训网",
       "fee": "¥4380",
       "sourceUrl": "https://aieventnow.com/e/f6db083ef1/",
-      "url": "https://aieventnow.com/e/f6db083ef1/",
+      "url": "https://www.huodongxing.com/event/5891566425500",
       "cover": "https://aieventnow.com/covers/554bbb9d9885.jpg",
       "coverSource": "https://aieventnow.com/e/f6db083ef1/",
       "start": "2027-01-08",
@@ -3312,7 +3405,7 @@
       "host": "曼顿培训网",
       "fee": "¥4980",
       "sourceUrl": "https://aieventnow.com/e/5b8fbd0cfe/",
-      "url": "https://aieventnow.com/e/5b8fbd0cfe/",
+      "url": "https://www.huodongxing.com/event/5891595526400",
       "start": "2027-01-08",
       "end": "2027-01-09",
       "feed": "aen-sz",
@@ -3323,7 +3416,9 @@
       "languages": [
         "cmn"
       ],
-      "languageInferred": true
+      "languageInferred": true,
+      "cover": "https://wimg.huodongxing.com/logo/202612/5891595526400/716191635850640_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/5891595526400"
     },
     {
       "title": "AI Bootcamp: Codex-Driven Amazon Operations (Shenzhen)",
@@ -3511,7 +3606,7 @@
       "host": "TT123、C牛出海、混沌大湾区 HUNDUN",
       "fee": "¥199",
       "sourceUrl": "https://aieventnow.com/e/6b16183963/",
-      "url": "https://aieventnow.com/e/6b16183963/",
+      "url": "https://www.huodongxing.com/event/7890587326300",
       "cover": "https://aieventnow.com/covers/347620d75a23.jpg",
       "coverSource": "https://aieventnow.com/e/6b16183963/",
       "start": "2027-01-09T09:00:00+08:00",
@@ -3877,6 +3972,22 @@
       "languageInferred": true
     },
     {
+      "title": "Weirding AI · The Model as Medium",
+      "city": "hk",
+      "type": "Workshop",
+      "venue": "Innovation Zone, LG/F, University Library, CUHK",
+      "host": "CUHK Research Institute for the Humanities",
+      "summary": "A hands-on, no-code workshop treating language models as a creative medium; participants should bring a laptop.",
+      "url": "https://rih.cuhk.edu.hk/news-and-events/weirding-ai-halim-madi/",
+      "start": "2027-01-11T15:00:00+08:00",
+      "end": "2027-01-11T17:00:00+08:00",
+      "feed": "organizer",
+      "topics": [
+        "llms"
+      ],
+      "id": "d4e78bb209250f"
+    },
+    {
       "city": "hk",
       "title": "AI for E-Commerce · From Store Setup to Product Listings",
       "titleZh": "2026年OPC同行社｜從零搭建到商品上架，把 AI 真正用進電商流程",
@@ -4038,6 +4149,22 @@
       "languages": [
         "yue"
       ]
+    },
+    {
+      "title": "How to Make a Baby · AI Computer-Theatre Performance",
+      "city": "hk",
+      "type": "Performance",
+      "venue": "VR Zone, LG/F, University Library, CUHK",
+      "host": "CUHK Research Institute for the Humanities",
+      "summary": "Halim Madi performs a 20-minute work of interactive computer theatre followed by conversation; audience input helps shape the piece.",
+      "url": "https://rih.cuhk.edu.hk/news-and-events/weirding-ai-halim-madi/",
+      "start": "2027-01-12T15:30:00+08:00",
+      "end": "2027-01-12T17:00:00+08:00",
+      "feed": "organizer",
+      "topics": [
+        "other"
+      ],
+      "id": "d20cf2fbab82c0"
     },
     {
       "title": "Building a Personal Brand Without an Editor: A Cantonese Short Video in 20 Minutes with AI Skills",
@@ -4902,8 +5029,8 @@
         "other"
       ],
       "id": "6c3cb38b9da4ac",
-      "cover": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196414792%2F239812797439%2F1%2Foriginal.20261023-020222?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f009d0df03cdd5da9b17c93449b39438",
-      "coverSource": "https://www.eventbrite.com/e/ai-2030-summit-hong-kong-2027-tickets-1257641101389",
+      "cover": "https://images.lumacdn.com/uploads/v5/84b631a4-fd16-4b20-a299-4740adff5487.png",
+      "coverSource": "https://luma.com/2xcixrxw",
       "summary": "The organizer reviews registrations."
     },
     {
@@ -4987,6 +5114,42 @@
       "languages": [
         "en"
       ]
+    },
+    {
+      "title": "Vibe Coding Workshop · January 26",
+      "titleZh": "免費 · Vibe Coding Workshop",
+      "city": "hk",
+      "type": "Workshop",
+      "venue": "1/F, HKPC Building, 78 Tat Chee Avenue, Kowloon Tong",
+      "host": "Feva Works IT Education Centre",
+      "fee": "Free",
+      "summary": "A practical introduction to building and refining applications with natural-language instructions and AI coding tools.",
+      "url": "https://www.eventbrite.hk/e/-vibe-coding-workshop-tickets-2006909025921",
+      "start": "2027-01-26T19:15:00+08:00",
+      "end": "2027-01-26T22:00:00+08:00",
+      "feed": "organizer",
+      "topics": [
+        "agents"
+      ],
+      "id": "6b341fac7a7811",
+      "cover": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1185234097%2F182288185266%2F1%2Foriginal.20260522-173943?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b35249c21d175bbca569f9f91a92f3df",
+      "coverSource": "https://www.eventbrite.hk/e/-vibe-coding-workshop-tickets-2006909025921"
+    },
+    {
+      "title": "The Evidence of the Small · Digital Historical Forensics in Wartime Chinese Visual Culture",
+      "city": "hk",
+      "type": "Talk",
+      "venue": "Digital Scholarship Lab, G/F, University Library, CUHK",
+      "host": "CUHK Research Institute for the Humanities",
+      "summary": "Lin Du explains how computer vision and close visual reading can trace reused photographs and reconstruct lost wartime exhibitions.",
+      "url": "https://rih.cuhk.edu.hk/news-and-events/27jan2027_dulin/",
+      "start": "2027-01-27T16:00:00+08:00",
+      "end": "2027-01-27T17:30:00+08:00",
+      "feed": "organizer",
+      "topics": [
+        "vision"
+      ],
+      "id": "0e8f1be6cc5f39"
     },
     {
       "title": "2027 Insights at the Speed of AI",
