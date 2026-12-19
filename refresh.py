@@ -11,6 +11,7 @@ import directory_sources, hk_sources, industry_sources, luma_sources, sz_sources
 from pathlib import Path
 import re
 import time
+from urllib.error import HTTPError
 from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 
@@ -82,8 +83,8 @@ def fetch(url, *, attempts=3, timeout=18):
                 if len(raw) > 12_000_000:
                     raise ValueError("Unexpectedly large feed")
                 return raw if raw.startswith(b"%PDF-") else raw.decode("utf-8-sig")
-        except OSError:
-            if attempt + 1 == attempts:
+        except OSError as exc:
+            if attempt + 1 == attempts or (isinstance(exc, HTTPError) and exc.code not in (408, 500, 502, 503, 504)):
                 raise
             time.sleep(2**attempt)
 
@@ -377,8 +378,11 @@ def crawl(fetcher, today):
         with lock:
             if len(requested) >= 42:
                 raise ValueError("Calendar request limit")
+            # A single connection error on the index would lose the entire
+            # source. Retry it once, keeping individual detail calls bounded.
+            attempts = 1 if requested else 2
             requested.add(url)
-        return fetch(url, attempts=1, timeout=13)
+        return fetch(url, attempts=attempts, timeout=13)
     return fetcher(read, today)
 
 

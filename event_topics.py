@@ -3,7 +3,7 @@ import re
 import unicodedata
 
 # Bump this when topic rules change so an outage cannot revive old labels.
-TOPIC_VERSION = 3
+TOPIC_VERSION = 4
 # Short keys are shared with the topic picker. Others is exclusive.
 TOPIC_PATTERNS = {
     "llms": re.compile(
@@ -13,8 +13,8 @@ TOPIC_PATTERNS = {
         r"语言模型|語言模型|(?<!视觉)(?<!視覺)大模型|自然语[言音]|自然語[言音]|提示词|提示詞|文本生成|对话模型|聊天机器人|聊天機器人", re.I),
     "agents": re.compile(
         r"(?<![a-z])(?:agents?|agentic|multi[ -]?agent|mcp|copilot|codex|openclaw|workbuddy|"
-        r"claude code|cursor|vibe[ -]?coding|ai coding|coding assistants?|tool[ -]use)(?![a-z])|"
-        r"智能体|智能體|智能代理|智能助[手理]|AI\s*(?:助[手理]|编程|編程|工作流|数字员工|數字員工)|自主代理|多代理", re.I),
+        r"claude code|cursor|vibe[ -]?coding|ai coding|(?:ai|coding) assistants?|ai automation workflows?|tool[ -]use)(?![a-z])|"
+        r"智能体|智能體|智能代理|智能助[手理]|AI\s*(?:助[手理]|编程|編程|(?:自[动動]化)?工作流|数字员工|數字員工)|自主代理|多代理", re.I),
     "vision": re.compile(
         r"computer vision|machine vision|visual (?:recognition|perception|generation|understanding)|"
         r"vision[ -]language|image (?:analysis|generation|recognition|segmentation|processing|synthesis)|"

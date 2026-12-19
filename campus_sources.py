@@ -77,16 +77,17 @@ def _poster(data, key):
     if key == "cityu-cs":
         header = header.removeprefix("COMPUTER SCIENCE COLLOQUIUM").strip()
     title = " ".join(re.split(r"\n\s*\n", header, maxsplit=1)[0].split())
-    return title, header
+    return title, header, page
 
 
 def _detail(data, key, expected_day, listed_title, url):
     if key in ("polyu-comp", "cityu-cs"):
-        title, body = _poster(data, key)
+        title, body, announcement = _poster(data, key)
     else:
         doc = BeautifulSoup(data, "html.parser")
         title = _text(doc.select_one("h1"))
         body = _text(doc.select_one("main"))
+        announcement = body
     if not title or not body:
         raise ValueError("Missing seminar details")
     def slug(text):
@@ -109,6 +110,11 @@ def _detail(data, key, expected_day, listed_title, url):
     host = CALENDARS[key][0]
     event = dict(title=" ".join(title.split()), url=url, start=start, end=end, city="hk",
                  type="Talk", venue=venue[1] + ", " + host.split()[0], host=host)
+    # Use the original abstract for language estimates, separate from the
+    # poster header used to verify time and room. Never publish the raw copy.
+    abstract = re.split(r"\babstract\b", announcement, maxsplit=1, flags=re.I)
+    if len(abstract) == 2:
+        event.update(announcementTitle=title, announcementBody=abstract[1][:3200])
     language = re.search(r"\bLanguage\s*:?\s*(English|Mandarin|Cantonese|Putonghua)\b", body, re.I)
     if language:
         event["language"] = language[1]
@@ -164,7 +170,8 @@ def lawtech(fetch, today):
             continue
         start, end = _times(day, info.split(date_tag[1], 1)[1][:45])
         rows[url] = dict(title=title, start=start, end=end, host="HKU Law Tech",
-                         type="Talk", city="hk", venue=venue, url=url)
+                         type="Talk", city="hk", venue=venue, url=url,
+                         announcementTitle=title, announcementBody=info[:3200])
     return list(rows.values())
 
 

@@ -19,6 +19,28 @@ EVENT = dict(title="AI meetup", city="sz", type="Meetup", start="2027-01-15",
 
 
 class ListingTests(unittest.TestCase):
+    def test_calendar_retries_index_without_multiplying_detail_requests(self):
+        def listing(read, day):
+            return read('https://example.org/index'), read('https://example.org/talk')
+
+        with patch.object(refresh, "fetch", return_value="data") as request:
+            refresh.crawl(listing, NOW.date())
+            self.assertEqual([call.kwargs["attempts"] for call in request.call_args_list], [2, 1])
+
+        response = Mock()
+        response.read.return_value = b"calendar"
+        ok = Mock()
+        ok.__enter__ = Mock(return_value=response)
+        ok.__exit__ = Mock(return_value=False)
+        with patch.object(refresh.time, "sleep"), patch.object(refresh, "urlopen", side_effect=[TimeoutError(), ok]) as request:
+            self.assertEqual(refresh.fetch("https://example.org", attempts=2), "calendar")
+            self.assertEqual(request.call_count, 2)
+        refused = refresh.HTTPError("https://example.org", 403, "Forbidden", {}, None)
+        with patch.object(refresh, "urlopen", side_effect=refused) as request:
+            with self.assertRaises(refresh.HTTPError):
+                refresh.fetch("https://example.org", attempts=2)
+            self.assertEqual(request.call_count, 1)
+
     def test_explicit_event_languages_survive_cache(self):
         for fields, labels in [
             (dict(languages=["en-US", "zh-HK", "English"]), ["en", "zh"]),
@@ -128,6 +150,8 @@ class TopicAndCoverTests(unittest.TestCase):
     def test_bilingual_fields_and_exclusive_others(self):
         for name, expected in [
             ("LLM-powered AI agents", ["llms", "agents"]),
+            ("Build your own AI assistant", ["agents"]),
+            ("短视频AI自动化工作流线下课", ["agents"]),
             ("大语言模型与智能体", ["llms", "agents"]),
             ("機器視覺與具身智能", ["vision", "embodied"]),
             ("AI4Science: virtual cells and drug discovery", ["science"]),

@@ -26,6 +26,19 @@ Date: 8 Jan 2027 (Friday) Time: 9:30am – 10:00am Venue: AE-040 Poster: Click h
 
 
 class CampusTests(unittest.TestCase):
+    def test_original_abstract_supports_estimate_and_is_not_republished(self):
+        from datetime import datetime
+        import refresh
+        abstract = " We will show how to generate a video of a scene and explain how our method improves its consistency."
+        with patch.object(campus, "PdfReader") as reader:
+            reader.return_value.pages = [Mock(extract_text=Mock(return_value=POSTER + abstract))]
+            row, = campus.SOURCES["polyu-comp"][2](Mock(side_effect=[POLY, b"%PDF-1.5"]), DAY)
+        card = refresh.normalize(row, "polyu-comp", datetime(2026, 12, 19, tzinfo=refresh.HKT))
+        self.assertTrue(card["languageInferred"])
+        self.assertEqual(card["languages"], ["en"])
+        self.assertNotIn("announcementBody", card)
+        self.assertNotIn("announcementTitle", card)
+
     def test_official_poster(self):
         fetch = Mock(side_effect=[POLY, b"%PDF-1.5"])
         with patch.object(campus, "PdfReader") as reader:
