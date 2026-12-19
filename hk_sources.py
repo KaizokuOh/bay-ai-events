@@ -7,6 +7,7 @@ import logging
 import re
 from urllib.parse import urljoin, urlsplit
 
+from event_topics import topics_for
 from bs4 import BeautifulSoup
 
 from academic import AI, HKT, SKIP, _date, _text, _times
@@ -43,13 +44,7 @@ def _page_url(base, href, prefix):
 
 
 def _event(title, venue, start, end, url, host, kind="Talk"):
-    topics = ["research"]
-    if re.search(r"robot|embodied|autonomous", title, re.I):
-        topics.append("robotics")
-    if re.search(r"\b(?:chips?|semiconductor|GPUs?|NPUs?|AI accelerator architecture|data cent(?:er|re)s?)\b", title, re.I):
-        topics.append("chips")
-    if kind == "Workshop" or re.search(r"applications?|healthcare|medicine|pathology|deployment|business|finance|supply chain", title, re.I):
-        topics.append("applied")
+    topics = topics_for({"title": title})
     return dict(title=title, city="hk", venue=venue, start=start, end=end, url=url,
                 host=host, type=kind, topics=topics)
 

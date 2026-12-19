@@ -1,57 +1,1220 @@
 [
   {
     "title": "COSAI 2026 · Optimization, Statistics & AI",
-    "city": "hk", "venue": "Room TU107, Core T, Hong Kong Polytechnic University",
-    "host": "Hong Kong Polytechnic University", "type": "Workshop",
-    "start": "2026-12-21T15:00:00+08:00", "end": "2026-12-23T17:10:00+08:00",
+    "city": "hk",
+    "venue": "Room TU107, Core T, Hong Kong Polytechnic University",
+    "host": "Hong Kong Polytechnic University",
+    "type": "Workshop",
+    "start": "2026-12-21T15:00:00+08:00",
+    "end": "2026-12-23T17:10:00+08:00",
     "summary": "Research workshop on optimization and statistics, including generative modelling and efficient LLM training. Registration starts on the 21st, with talks on the 22nd and 23rd.",
     "url": "https://events.polyu.edu.hk/cosai/home"
   },
   {
     "title": "Language Production in the Age of Multilingualism and Generative AI",
-    "city": "hk", "venue": "LI-3505, City University of Hong Kong, Kowloon Tong",
-    "host": "CityU Department of Linguistics and Translation", "type": "Workshop",
-    "start": "2027-01-06T08:30:00+08:00", "end": "2027-01-08T14:15:00+08:00",
+    "city": "hk",
+    "venue": "LI-3505, City University of Hong Kong, Kowloon Tong",
+    "host": "CityU Department of Linguistics and Translation",
+    "type": "Workshop",
+    "start": "2027-01-06T08:30:00+08:00",
+    "end": "2027-01-08T14:15:00+08:00",
     "summary": "The International Workshop on Language Production brings together researchers studying how people and language models produce language.",
     "url": "https://lt.cityu.edu.hk/iwolp2027/details.html"
   },
   {
     "title": "AI in Engineering Workshop",
-    "city": "hk", "venue": "Room FJ303, Hong Kong Polytechnic University",
-    "host": "PolyU MILES Alumni Association", "type": "Workshop",
-    "start": "2027-01-09T09:00:00+08:00", "end": "2027-01-09T13:00:00+08:00", "fee": "Free",
+    "city": "hk",
+    "venue": "Room FJ303, Hong Kong Polytechnic University",
+    "host": "PolyU MILES Alumni Association",
+    "type": "Workshop",
+    "start": "2027-01-09T09:00:00+08:00",
+    "end": "2027-01-09T13:00:00+08:00",
+    "fee": "Free",
     "summary": "Explore machine vision and retrieval-augmented generation in engineering. The registration deadline is 4 January.",
     "url": "https://www.polyu.edu.hk/ise/about-ise/alumni/milesaa/activities_index/activities_upcoming/upcoming/ai-in-engineering-workshop/"
   },
   {
     "title": "Will AI Supercharge or Supersede Operations Research?",
-    "languages": ["en"],
-    "city": "hk", "venue": "Room 5583, HKUST", "host": "HKUST IEDA & ISOM", "type": "Talk",
-    "start": "2027-01-12T10:30:00+08:00", "end": "2027-01-12T11:30:00+08:00",
+    "languages": [
+      "en"
+    ],
+    "city": "hk",
+    "venue": "Room 5583, HKUST",
+    "host": "HKUST IEDA & ISOM",
+    "type": "Talk",
+    "start": "2027-01-12T10:30:00+08:00",
+    "end": "2027-01-12T11:30:00+08:00",
     "summary": "A joint research seminar with Tinglong Dai on AI and supply chain planning. Check university access requirements before attending.",
     "url": "https://calendar.hkust.edu.hk/events/department-industrial-engineering-decision-analytics-joint-iedaisom-seminar-will-ai?organizer_landing=14424"
   },
   {
     "title": "Semiconductor Asia AI Summit",
-    "city": "hk", "venue": "Grand Hall, 1/F, Building 12W, Hong Kong Science Park",
-    "host": "HKUST Office of Knowledge Transfer", "type": "Conference",
-    "start": "2027-01-21T09:30:00+08:00", "end": "2027-01-21T17:30:00+08:00",
+    "city": "hk",
+    "venue": "Grand Hall, 1/F, Building 12W, Hong Kong Science Park",
+    "host": "HKUST Office of Knowledge Transfer",
+    "type": "Conference",
+    "start": "2027-01-21T09:30:00+08:00",
+    "end": "2027-01-21T17:30:00+08:00",
     "summary": "A summit on chip design and semiconductor technology for AI hardware.",
     "url": "https://okt.hkust.edu.hk/saais-event"
   },
   {
     "title": "FAIR plus · Fair of AI and Robotics",
-    "city": "sz", "venue": "Hall 1, Shenzhen Convention & Exhibition Center, Futian",
-    "type": "Expo", "start": "2027-04-21", "end": "2027-04-23",
+    "city": "sz",
+    "venue": "Hall 1, Shenzhen Convention & Exhibition Center, Futian",
+    "type": "Expo",
+    "start": "2027-04-21",
+    "end": "2027-04-23",
     "summary": "Exhibitions and technical forums on robotics hardware, perception and embodied AI.",
     "url": "https://fairplus.cn/en/about-fairplus/"
   },
   {
     "title": "AGIC Shenzhen · AI and Robotics Expo",
-    "city": "sz", "venue": "Shenzhen World Exhibition & Convention Center, Bao’an",
-    "host": "Shenzhen Artificial Intelligence Industry Association and partners", "type": "Expo",
-    "start": "2027-09-01", "end": "2027-09-03",
+    "city": "sz",
+    "venue": "Shenzhen World Exhibition & Convention Center, Bao’an",
+    "host": "Shenzhen Artificial Intelligence Industry Association and partners",
+    "type": "Expo",
+    "start": "2027-09-01",
+    "end": "2027-09-03",
     "summary": "An industry exhibition covering AI agents, intelligent hardware and embodied robotics.",
     "url": "https://www.agicexpo.com/AIHTML/AGICIntro"
+  },
+  {
+    "title": "WorkBuddy × FDE · Building AI Agents for Clients",
+    "titleZh": "WorkBuddy × FDE 交付增长实战营（12月）",
+    "city": "sz",
+    "type": "Workshop",
+    "start": "2026-12-20T14:00:00+08:00",
+    "end": "2026-12-20T18:00:00+08:00",
+    "venue": "Building 9, 3A, Shenzhen Bay Eco-Technology Park",
+    "venueZh": "深圳湾生态科技园9栋3A",
+    "topics": [
+      "agents"
+    ],
+    "summary": "Bring a laptop to build and demonstrate an agent for a client workflow. The organizer lists ten seats and provides a sample case.",
+    "url": "https://www.huodongxing.com/event/2891178391700",
+    "languages": [
+      "cmn"
+    ],
+    "languageInferred": true,
+    "host": "大湾区AI产业应用俱乐部",
+    "fee": "¥99–299",
+    "ref": "aen-2708a2b47c",
+    "sourceUrl": "https://aieventnow.com/e/2708a2b47c/"
+  },
+  {
+    "title": "AI-Powered Security on AWS · From Startups to Enterprises",
+    "city": "hk",
+    "type": "Talk",
+    "start": "2026-12-22T15:00:00+08:00",
+    "end": "2026-12-22T17:00:00+08:00",
+    "venue": "AWS Office, 20/F, Tower 535, 535 Jaffe Road, Causeway Bay",
+    "host": "Amazon Web Services",
+    "topics": [
+      "other"
+    ],
+    "summary": "A demonstration of how cloud teams use AI to detect and respond to threats. AWS requests a business email for registration.",
+    "url": "https://pages.awscloud.com/aws-security-ai-ecommerce-enterprise.html"
+  },
+  {
+    "title": "SGD with Dependent Data: Optimal Estimation, Regret, and Inference",
+    "city": "sz",
+    "type": "Talk",
+    "topics": [
+      "ml"
+    ],
+    "start": "2026-12-23T11:00:00+08:00",
+    "end": "2026-12-23T12:00:00+08:00",
+    "host": "SUSTech Department of Statistics and Data Science",
+    "venue": "Room 209, Business School Building, SUSTech, Nanshan",
+    "summary": "Wenxin Zhou of the University of Illinois Chicago discusses how dependent data affects stochastic gradient descent.",
+    "url": "https://stat-ds.sustech.edu.cn/portal/page/seminar.html?id=337"
+  },
+  {
+    "title": "Community Care Forum · AI Devices for Older Adults",
+    "titleZh": "2026老幼共融服务创新论坛",
+    "city": "sz",
+    "type": "Conference",
+    "start": "2026-12-23T14:30:00+08:00",
+    "end": "2026-12-23T16:30:00+08:00",
+    "venue": "2F, Qianhai International Convention Center",
+    "venueZh": "前海国际会议中心2楼",
+    "topics": [
+      "other"
+    ],
+    "summary": "Sessions cover assistive AI devices for home care and a neighborhood platform for matching residents with support.",
+    "url": "https://www.huodongxing.com/event/9891328661100",
+    "languages": [
+      "cmn"
+    ],
+    "languageInferred": true,
+    "fee": "Free",
+    "ref": "aen-5d7a59a7e1",
+    "sourceUrl": "https://aieventnow.com/e/5d7a59a7e1/"
+  },
+  {
+    "title": "Greater Bay Area AI Industry Exchange and Association Annual Meeting",
+    "titleZh": "2026粤港澳大湾区人工智能赋能实体经济交流会暨第二届会员大会第五次会议",
+    "city": "sz",
+    "type": "Conference",
+    "topics": [
+      "other"
+    ],
+    "start": "2026-12-25",
+    "host": "深圳市人工智能产业协会",
+    "venue": "Hall B, Yanzihu International Convention and Exhibition Center, Pingshan",
+    "venueZh": "深圳坪山燕子湖国际会展中心B馆",
+    "languages": [
+      "cmn"
+    ],
+    "languageInferred": true,
+    "summary": "An industry exchange on deploying AI across sectors. The association is also holding its members’ meeting. Check attendance arrangements with the host.",
+    "url": "https://www.szaicx.com/xhhd/27967.html"
+  },
+  {
+    "title": "AI Animation and Short Drama Workshop",
+    "titleZh": "AI漫剧、短剧创作者扶持计划",
+    "city": "sz",
+    "type": "Workshop",
+    "start": "2026-12-25T14:00:00+08:00",
+    "end": "2026-12-28T17:00:00+08:00",
+    "venue": "Shenzhen · Address after registration",
+    "venueZh": "深圳，报名后提供详细地址",
+    "topics": [
+      "vision"
+    ],
+    "summary": "Create an animated short from the script and storyboard through image generation, video editing and dubbing. The organizer supplies computers and tool credits.",
+    "url": "https://www.huodongxing.com/event/7891458926300",
+    "languages": [
+      "cmn"
+    ],
+    "languageInferred": true,
+    "host": "威威",
+    "fee": "¥99",
+    "ref": "aen-baf9b37d7f",
+    "sourceUrl": "https://aieventnow.com/e/baf9b37d7f/"
+  },
+  {
+    "title": "Baidu Apollo · Autonomous Driving Site Visit",
+    "titleZh": "名企走访｜百度无人驾驶 从产品到市场，行业生态如何慢慢建立",
+    "city": "sz",
+    "type": "Meetup",
+    "start": "2026-12-26T08:00:00+08:00",
+    "end": "2026-12-26T17:00:00+08:00",
+    "venue": "Baidu Building",
+    "venueZh": "百度大厦",
+    "topics": [
+      "embodied"
+    ],
+    "summary": "Visit Baidu’s autonomous driving team and try Apollo Go. The ticket page lists 08:00, but the agenda lists check-in at 14:00. Confirm arrival time with the organizer.",
+    "url": "https://www.huodongxing.com/event/3890493704611",
+    "languages": [
+      "cmn"
+    ],
+    "languageInferred": true,
+    "host": "首席探索官",
+    "fee": "See options",
+    "ref": "aen-1f4516b752",
+    "sourceUrl": "https://aieventnow.com/e/1f4516b752/"
+  },
+  {
+    "title": "WaytoAGI Video Battle · Shenzhen",
+    "titleZh": "AI 切磋大会｜VIDEO BATTLE 模型竞技场 · 深圳",
+    "city": "sz",
+    "type": "Workshop",
+    "start": "2026-12-27T13:30:00+08:00",
+    "end": "2026-12-27T18:00:00+08:00",
+    "venue": "5F, Qianhai Yidu Tower, National Cultural Export Base",
+    "venueZh": "前海颐都大厦5楼国家对外文化贸易基地（出海中心）",
+    "topics": [
+      "vision"
+    ],
+    "summary": "Spend three hours making a short film with code or a video model, then watch the screenings. Bring a phone or laptop to create, or join as a viewer.",
+    "url": "https://events.waytoagi.com/events/e_bd3edfc0e4",
+    "languages": [
+      "cmn"
+    ],
+    "languageInferred": true,
+    "host": "WaytoAGI",
+    "ref": "forum-e_bd3edfc0e4"
+  },
+  {
+    "title": "CES 2027 Preview · AI Hardware Landmark",
+    "titleZh": "2027CES前瞻-AI硬件Landmark深圳站",
+    "city": "sz",
+    "type": "Meetup",
+    "start": "2026-12-27T13:30:00+08:00",
+    "end": "2026-12-27T18:30:00+08:00",
+    "venue": "Shenzhen · Address after registration",
+    "venueZh": "深圳，报名后提供详细地址",
+    "topics": [
+      "embodied"
+    ],
+    "summary": "Founders and product teams review demos of AI glasses and robots before CES. Attendance requires approval.",
+    "url": "https://www.huodongxing.com/event/9891740173700",
+    "languages": [
+      "cmn"
+    ],
+    "languageInferred": true,
+    "host": "DuoDuoLand × ChainInsight",
+    "fee": "See options",
+    "ref": "aen-f889312002",
+    "sourceUrl": "https://aieventnow.com/e/f889312002/"
+  },
+  {
+    "title": "Cifnews 2027 · AI for Cross-Border Commerce",
+    "titleZh": "2027雨果大会·跨境老板朋友们的年度聚会",
+    "city": "sz",
+    "type": "Conference",
+    "start": "2026-12-30T10:00:00+08:00",
+    "end": "2026-12-30T21:00:00+08:00",
+    "venue": "Qianhai International Convention Center",
+    "venueZh": "前海国际会议中心",
+    "topics": [
+      "other"
+    ],
+    "summary": "For founders, partners and core executives. Sellers discuss AI for product design and operations across Amazon, TikTok and independent stores. The conference ends at 17:00, followed by a dinner that requires approval.",
+    "url": "https://www.huodongxing.com/event/4883097041200",
+    "languages": [
+      "cmn"
+    ],
+    "languageInferred": true,
+    "host": "雨果跨境",
+    "fee": "Free",
+    "ref": "aen-926be76764",
+    "sourceUrl": "https://aieventnow.com/e/926be76764/"
+  },
+  {
+    "title": "Vibe Coding Workshop",
+    "city": "hk",
+    "type": "Workshop",
+    "start": "2027-01-06T19:00:00+08:00",
+    "end": "2027-01-06T22:00:00+08:00",
+    "venue": "1/F, HKPC Building, 78 Tat Chee Avenue, Kowloon Tong",
+    "host": "Feva Works IT Education Centre",
+    "topics": [
+      "llms",
+      "agents"
+    ],
+    "summary": "K.S. Lee demonstrates how to build and refine an app by describing its features in natural language.",
+    "url": "https://www.eventbrite.hk/e/-vibe-coding-workshop-tickets-2005359054916",
+    "titleZh": "免費 · Vibe Coding Workshop",
+    "fee": "Free"
+  },
+  {
+    "title": "Hong Kong Cyber Trust & Future Readiness Seminar 2027",
+    "city": "hk",
+    "type": "Conference",
+    "start": "2027-01-07T09:30:00+08:00",
+    "end": "2027-01-07T17:00:00+08:00",
+    "venue": "Rooms S222–S225, 2/F, Hong Kong Convention and Exhibition Centre, Wan Chai",
+    "host": "HKCERT",
+    "topics": [
+      "other"
+    ],
+    "languages": [
+      "yue"
+    ],
+    "fee": "Free",
+    "summary": "Enterprise seminar on AI security, resilience and fraud prevention. Cantonese with English terminology. Registration closes at noon on 5 January.",
+    "url": "https://www.hkcert.org/event/hong-kong-cyber-trust-and-future-readiness-seminar-2027"
+  },
+  {
+    "title": "From Idea to Deck · Create with Canva & AI",
+    "city": "hk",
+    "type": "Workshop",
+    "host": "HKPC Academy",
+    "venue": "HKPC Building, 78 Tat Chee Avenue, Kowloon",
+    "start": "2027-01-07T14:00:00+08:00",
+    "end": "2027-01-07T17:30:00+08:00",
+    "fee": "HK$1,500",
+    "topics": [
+      "llms"
+    ],
+    "summary": "Use prompt engineering to produce presentation materials and check HR documents. The class includes English handouts.",
+    "url": "https://www.hkpcacademy.org/en/10018744-17-from-idea-to-deck-create-with-canva-ai/",
+    "languages": [
+      "yue"
+    ]
+  },
+  {
+    "title": "AOM 2027 · Advanced Optical Methods Workshop",
+    "titleZh": "第九届先进光学方法研讨会",
+    "city": "sz",
+    "type": "Workshop",
+    "topics": [
+      "science",
+      "vision"
+    ],
+    "start": "2027-01-08",
+    "end": "2027-01-12",
+    "venue": "Shenzhen Dengxilu International Hotel, 12 Baotian 1st Road, Bao’an",
+    "host": "Shenzhen University",
+    "fee": "From ¥1,900",
+    "summary": "A dedicated session covers AI methods in optics and computational imaging. Regular registration costs ¥1,900 for students and ¥3,000 for other attendees.",
+    "url": "https://bpg.szu.edu.cn/info/1070/1888.htm"
+  },
+  {
+    "title": "HKUST Engineering Symposium and STEM Carnival · AI in Education and Robotics",
+    "city": "hk",
+    "type": "Conference",
+    "start": "2027-01-08T09:30:00+08:00",
+    "end": "2027-01-09T16:00:00+08:00",
+    "venue": "Lecture Theater B and campus activities, HKUST, Clear Water Bay",
+    "host": "HKUST Academy for Bright Future Young Engineers",
+    "topics": [
+      "embodied"
+    ],
+    "summary": "The 8 January symposium includes a panel on AI in STEM education at 11:40. The 9 January carnival features robot dogs and soccer robots. Some workshops require school registration.",
+    "url": "https://10a-abfye.hkust.edu.hk/10a-symposium",
+    "languages": [
+      "en",
+      "yue"
+    ],
+    "sourceUrl": "https://calendar.hkust.edu.hk/events/academy-bright-future-young-engineers-10-year-anniversary-symposium-empowering-youth-next"
+  },
+  {
+    "title": "From Publications to Real-Time Science · Reconstructing the Research Paradigm in the AI Era",
+    "city": "hk",
+    "type": "Talk",
+    "start": "2027-01-08T10:00:00+08:00",
+    "end": "2027-01-08T11:00:00+08:00",
+    "venue": "CLL, 10/F, Jockey Club Tower, Centennial Campus, HKU",
+    "host": "HKU Department of Geography",
+    "topics": [
+      "science"
+    ],
+    "summary": "Yu Xiong discusses how generative AI can help scientists form hypotheses, design experiments and validate results. This hybrid seminar has an in-person option.",
+    "url": "https://geog.hku.hk/post/s20270108"
+  },
+  {
+    "title": "To Be or Not To Be in Control? AI, Ethics and the Future of Talent",
+    "city": "hk",
+    "type": "Conference",
+    "start": "2027-01-08T14:30:00+08:00",
+    "end": "2027-01-08T17:30:00+08:00",
+    "venue": "Auditorium, 4/F, Sun Hung Kai Centre, 30 Harbour Road, Wan Chai",
+    "host": "Our Hong Kong Foundation and CUHK Centre for Bioethics",
+    "topics": [
+      "other"
+    ],
+    "summary": "A public forum on AI governance and human decision-making in healthcare, education and technology.",
+    "url": "https://web1.ourhkfoundation.org.hk/en/events/%E8%AA%B0%E5%9C%A8%E6%8E%8C%E6%8E%A7ai%EF%BC%9F%E2%80%94%E2%80%94ai%E5%80%AB%E7%90%86%E3%80%81%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E6%89%8D",
+    "languages": [
+      "en"
+    ],
+    "sourceUrl": "https://bioethics.med.cuhk.edu.hk/en/events/to-be-or-not-to-be-in-control-ai-ethics-and-the-future-of-talent"
+  },
+  {
+    "title": "AI Filmmaking for Beginners · Cohort 3",
+    "titleZh": "“AIGC影视创作”零基础实战班（第三期）",
+    "city": "sz",
+    "type": "Workshop",
+    "start": "2027-01-09",
+    "end": "2027-01-17",
+    "venue": "Xili Campus, Shenzhen Polytechnic University",
+    "venueZh": "深圳职业技术大学西丽校区",
+    "topics": [
+      "vision",
+      "agents"
+    ],
+    "summary": "Four class days over two weekends, January 9–10 and 16–17. Compare video models and build a WorkBuddy agent to help make a short film. Apply by January 5. The organizer will confirm the class on January 6.",
+    "url": "https://jpxy.szpu.edu.cn/info/1012/1839.htm",
+    "languages": [
+      "cmn"
+    ],
+    "languageInferred": true,
+    "host": "Shenzhen Polytechnic University",
+    "fee": "¥2900"
+  },
+  {
+    "title": "Competency in Business AI & Certified AI Manager Programme",
+    "city": "hk",
+    "type": "Workshop",
+    "start": "2027-01-09T09:00:00+08:00",
+    "end": "2027-01-09T17:00:00+08:00",
+    "venue": "HKPC Building, 78 Tat Chee Avenue, Kowloon",
+    "host": "HKPC Academy",
+    "languages": [
+      "yue"
+    ],
+    "topics": [
+      "other"
+    ],
+    "fee": "HK$3,800",
+    "summary": "First session of a three-part programme on AI governance and implementation. The other two sessions run from 14:00 to 17:00 on 16 and 23 January.",
+    "url": "https://www.hkpcacademy.org/en/10020228-02-competency-in-business-ai-certified-ai-manager-programme/"
+  },
+  {
+    "title": "10 Years of Meetups · Exploring MuleSoft’s AI Innovations",
+    "city": "hk",
+    "type": "Meetup",
+    "start": "2027-01-09T15:00:00+08:00",
+    "end": "2027-01-09T16:30:00+08:00",
+    "venue": "JOJO, 2/F, David House, 37–39 Lockhart Road, Wan Chai",
+    "host": "MuleSoft Hong Kong",
+    "topics": [
+      "agents"
+    ],
+    "summary": "Developers discuss Model Context Protocol and Agent Fabric. The organizer lists 12:30 to 14:00 India time, which is 15:00 to 16:30 in Hong Kong. Hybrid attendance is available.",
+    "url": "https://meetups.mulesoft.com/events/details/mulesoft-hong-kong-presents-10-years-of-meetups-exploring-mulesofts-ai-innovations/"
+  },
+  {
+    "title": "Embodied AI Lab Design for Educators",
+    "titleZh": "具身智能综合实训场景设计及教学师资能力提升研修班",
+    "city": "sz",
+    "type": "Workshop",
+    "start": "2027-01-10",
+    "end": "2027-01-16",
+    "venue": "Shenzhen Polytechnic University",
+    "venueZh": "深圳职业技术大学",
+    "topics": [
+      "embodied"
+    ],
+    "summary": "College instructors design training scenarios in RoboEase and deploy them on humanoid robots. Confirm enrollment with the university because the notice gives an inconsistent application deadline.",
+    "url": "https://www.szpu.edu.cn/info/1391/24064.htm",
+    "languages": [
+      "cmn"
+    ],
+    "languageInferred": true,
+    "host": "Shenzhen Polytechnic University",
+    "fee": "¥3850"
+  },
+  {
+    "title": "Digital–Physical World Conference · AI and XR Cinema",
+    "titleZh": "第十届数实世界大会暨全球元宇宙大会—虚拟现实电影XR科技季",
+    "city": "sz",
+    "type": "Conference",
+    "start": "2027-01-12T08:00:00+08:00",
+    "end": "2027-01-13T18:00:00+08:00",
+    "venue": "Shenzhen · Address after registration",
+    "venueZh": "深圳，报名后提供详细地址",
+    "topics": [
+      "vision",
+      "embodied"
+    ],
+    "summary": "The program covers AI for 3D content generation, physical simulation and real-world tasks, alongside an XR cinema track.",
+    "url": "https://www.huodongxing.com/event/7882818554400",
+    "languages": [
+      "cmn"
+    ],
+    "languageInferred": true,
+    "host": "众视Tech",
+    "fee": "¥188–1800",
+    "ref": "aen-97b6d69d5c",
+    "sourceUrl": "https://aieventnow.com/e/97b6d69d5c/"
+  },
+  {
+    "title": "AI Investment Decisions · ROI and Scale-or-Stop Decisions",
+    "city": "hk",
+    "type": "Workshop",
+    "start": "2027-01-12T09:30:00+08:00",
+    "end": "2027-01-12T12:30:00+08:00",
+    "venue": "Chamber Theatre, 22/F, United Centre, Admiralty",
+    "host": "Hong Kong General Chamber of Commerce",
+    "topics": [
+      "other"
+    ],
+    "summary": "Participants assess an AI investment case and decide whether to expand, redesign or stop the project. Non-members pay HK$1,100.",
+    "url": "https://www.chamber.org.hk/en/academy/W270112TD/ai-investment-decisions-roi-and-scale-or-stop-decisions",
+    "languages": [
+      "yue"
+    ],
+    "fee": "From HK$900"
+  },
+  {
+    "title": "AI for Financial Services · Risk Management and Compliance",
+    "city": "hk",
+    "type": "Workshop",
+    "start": "2027-01-12T14:30:00+08:00",
+    "end": "2027-01-12T17:30:00+08:00",
+    "venue": "1/F, HKPC Building, 78 Tat Chee Avenue, Kowloon Tong",
+    "host": "HKPC Academy",
+    "topics": [
+      "agents",
+      "ml"
+    ],
+    "summary": "Build a compliance workflow and a risk assessment model. Bring a laptop. The organizer confirms places by email.",
+    "url": "https://www.hkpcacademy.org/f0001425-itib-business-empowerment-ai-for-financial-services-risk-management/",
+    "languages": [
+      "yue"
+    ],
+    "titleZh": "金融服務AI應用：風險管理與合規實務"
+  },
+  {
+    "title": "Bringing Embodied AI Humanoid Robots to Retail and Logistics",
+    "city": "hk",
+    "type": "Workshop",
+    "start": "2027-01-14T14:00:00+08:00",
+    "end": "2027-01-14T18:00:00+08:00",
+    "venue": "Theatre 2, 1/F, HKPC Building, 78 Tat Chee Avenue, Kowloon Tong",
+    "host": "HKPC and AgiBot",
+    "topics": [
+      "embodied"
+    ],
+    "summary": "Watch humanoid robots handle retail and warehouse tasks, try the equipment and tour the Embodied AI International Applications Hub.",
+    "url": "https://campaigns.hkpc.org/en-hk/rsvp-embodied-ai-humanoid-robots-in-retail-and-logistics",
+    "languages": [
+      "yue",
+      "cmn"
+    ],
+    "fee": "Free"
+  },
+  {
+    "title": "ICIGP 2027 · Image and Graphics Processing",
+    "titleZh": "第十届图像与图形处理国际会议",
+    "city": "sz",
+    "type": "Conference",
+    "topics": [
+      "vision"
+    ],
+    "languages": [
+      "en"
+    ],
+    "start": "2027-01-15",
+    "end": "2027-01-17",
+    "venue": "Shenzhen University",
+    "venueZh": "深圳大学",
+    "host": "Shenzhen University and IEEE",
+    "summary": "Research on image processing, graphics and computer vision. Presentations are in English.",
+    "url": "https://www.icigp.org/"
+  },
+  {
+    "title": "Artificial Intelligence, Power & Competition Law",
+    "city": "hk",
+    "type": "Talk",
+    "start": "2027-01-15T18:30:00+08:00",
+    "end": "2027-01-15T19:30:00+08:00",
+    "venue": "Academic Conference Room, 11/F, Cheng Yu Tung Tower, HKU",
+    "host": "HKU Faculty of Law",
+    "topics": [
+      "other"
+    ],
+    "summary": "Ariel Ezrachi examines AI platforms, competition and the influence of AI agents on consumer decisions.",
+    "url": "https://www.law.hku.hk/events/artificial-intelligence-power-competition-law/"
+  },
+  {
+    "title": "MeckUP AI & Robotics · Train the Trainer",
+    "city": "hk",
+    "type": "Workshop",
+    "start": "2027-01-16",
+    "host": "CETIC Foundation and HKU Engineering",
+    "venue": "The University of Hong Kong",
+    "topics": [
+      "llms",
+      "embodied"
+    ],
+    "summary": "For teachers and school principals. Train a language model and test it with Python, then explore classroom robotics projects. Contact the organizer for room and time.",
+    "url": "https://meckup.org/compete/events/meckup-ai-robotics-train-the-trainer-programme-2027/"
+  },
+  {
+    "title": "PROCORE Workshop · Advancing Ovarian Cancer Care",
+    "city": "hk",
+    "type": "Workshop",
+    "start": "2027-01-16T08:30:00+08:00",
+    "end": "2027-01-17T17:30:00+08:00",
+    "host": "The University of Hong Kong",
+    "fee": "Free",
+    "venue": "CBA, G/F, Chow Yei Ching Building, HKU Main Campus",
+    "topics": [
+      "science",
+      "vision",
+      "ml"
+    ],
+    "summary": "The second day covers AI for medical imaging, federated learning and vision-language models for clinical teams.",
+    "url": "https://hkumed0007.github.io/Procore-workshop-2027/"
+  },
+  {
+    "title": "Simayue FDE Bootcamp · January Session",
+    "titleZh": "司马阅FDE实战营：把企业AI落地做成一门长期事业 | 企业AI落地人才计划（深圳站）",
+    "city": "sz",
+    "type": "Workshop",
+    "start": "2027-01-16T09:00:00+08:00",
+    "end": "2027-01-17T18:00:00+08:00",
+    "venue": "Shenzhen · Address after registration",
+    "venueZh": "深圳，报名后提供详细地址",
+    "topics": [
+      "other"
+    ],
+    "summary": "Two days of in-person work on defining a client problem, building an AI prototype and handing it over. Two online preparatory classes precede the workshop.",
+    "url": "https://www.huodongxing.com/event/8889721200011",
+    "languages": [
+      "cmn"
+    ],
+    "languageInferred": true,
+    "host": "贝叶斯AI学院",
+    "fee": "See options",
+    "ref": "aen-4f5850a9a8",
+    "sourceUrl": "https://aieventnow.com/e/4f5850a9a8/"
+  },
+  {
+    "title": "EngSeeds · AI and Object Recognition for Marine Vehicles",
+    "city": "hk",
+    "type": "Workshop",
+    "start": "2027-01-16T09:00:00+08:00",
+    "end": "2027-01-16T17:00:00+08:00",
+    "venue": "Hong Kong Polytechnic University, Hung Hom",
+    "host": "Hong Kong Polytechnic University",
+    "topics": [
+      "vision",
+      "embodied"
+    ],
+    "summary": "For secondary school students in the marine vehicle design programme. The workshop covers object recognition and vessel control, with a break from 13:00 to 14:00.",
+    "url": "https://hkie.org.hk/tc/teachers-students-zone/engseeds/upcoming-events/",
+    "titleZh": "工程Seeds · 人工智能自學習技術及物件目標識別工作室",
+    "languages": [
+      "zh"
+    ]
+  },
+  {
+    "title": "AI Beyond Chatbots · From Large Language Models to World Models and Embodied Intelligence",
+    "city": "hk",
+    "type": "Talk",
+    "start": "2027-01-16T15:00:00+08:00",
+    "end": "2027-01-16T17:00:00+08:00",
+    "venue": "Inno Theatre, HKPC Building, 78 Tat Chee Avenue, Kowloon Tong",
+    "host": "Hong Kong Federation of Youth Groups",
+    "topics": [
+      "llms",
+      "embodied"
+    ],
+    "summary": "Dennis Ong explains world models and physical AI. Students and members of the public can register by 12 January.",
+    "url": "https://ce.hkfyg.org.hk/2026/12/10/talk-2024-2/",
+    "languages": [
+      "yue"
+    ],
+    "fee": "Free",
+    "titleZh": "聊天機械人之後的人工智能：從大型語言模型到世界模型與具身智能"
+  },
+  {
+    "title": "AI and Information Security I · Safe Prompting at Work",
+    "city": "hk",
+    "type": "Workshop",
+    "start": "2027-01-18T14:30:00+08:00",
+    "end": "2027-01-18T16:00:00+08:00",
+    "venue": "Theatre 2, 1/F, HKPC Building, 78 Tat Chee Avenue, Kowloon Tong",
+    "host": "HKPC Academy",
+    "topics": [
+      "llms"
+    ],
+    "summary": "Practise writing prompts and deciding which information to remove before using generative AI at work. Admission requires email confirmation.",
+    "url": "https://www.hkpcacademy.org/f0001434-itib-business-empowerment-ai-%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8-%E4%B8%80-%E7%94%A8-ai-%E6%8F%90%E5%8D%87%E6%95%88%E7%8E%87%EF%BC%8C%E5%90%8C%E6%99%82%E4%B8%8D%E8%B8%A9%E9%9B%B7/",
+    "languages": [
+      "yue"
+    ],
+    "fee": "Free",
+    "titleZh": "AI + 資訊安全（一）用 AI 提升效率，同時不踩雷"
+  },
+  {
+    "title": "AI and Information Security II · Build Your First AI Assistant",
+    "city": "hk",
+    "type": "Workshop",
+    "start": "2027-01-18T16:00:00+08:00",
+    "end": "2027-01-18T17:30:00+08:00",
+    "venue": "Theatre 2, 1/F, HKPC Building, 78 Tat Chee Avenue, Kowloon Tong",
+    "host": "HKPC Academy",
+    "topics": [
+      "llms",
+      "agents"
+    ],
+    "summary": "Design an assistant for a recurring task and test whether it follows team rules and the required output format. Admission requires email confirmation.",
+    "url": "https://www.hkpcacademy.org/f0001435-itib-business-empowerment-ai-%E8%B3%87%E8%A8%8A%E5%AE%89%E5%85%A8-%E4%BA%8C-%E7%94%B1%E3%80%8C%E7%94%A8-ai%E3%80%8D%E5%88%B0%E3%80%8C%E7%AE%A1-ai%E3%80%8D%EF%BC%8C%E6%89%93%E9%80%A0/",
+    "languages": [
+      "yue"
+    ],
+    "fee": "Free",
+    "titleZh": "AI + 資訊安全（二）由「用 AI」到「管 AI」，打造你的第一個 AI 助理"
+  },
+  {
+    "title": "AI Agents for Business Automation",
+    "city": "hk",
+    "type": "Workshop",
+    "start": "2027-01-19T09:30:00+08:00",
+    "end": "2027-01-19T13:00:00+08:00",
+    "venue": "1/F, HKPC Building, 78 Tat Chee Avenue, Kowloon Tong",
+    "host": "HKPC Academy",
+    "topics": [
+      "agents"
+    ],
+    "summary": "Hands-on examples include customer service, invoices and sales leads. The organizer confirms places by email.",
+    "url": "https://www.hkpcacademy.org/f0001426-itib-business-empowerment-ai-agents-for-business-automation/",
+    "languages": [
+      "yue"
+    ],
+    "titleZh": "AI Agent企業應用與自動化實戰"
+  },
+  {
+    "title": "Making Sense of Modern AI",
+    "city": "hk",
+    "type": "Talk",
+    "start": "2027-01-19T18:00:00+08:00",
+    "end": "2027-01-19T19:15:00+08:00",
+    "venue": "Miller Theater, Asia Society Hong Kong Center, 9 Justice Drive, Admiralty",
+    "host": "Asia Society Hong Kong",
+    "topics": [
+      "other"
+    ],
+    "summary": "Michal Kosinski and David Line discuss what current AI systems can do and why users may trust them too much. Check-in starts at 17:45. Non-members pay HK$150.",
+    "url": "https://asiasocietyhk.glueup.com/en/event/making-sense-of-modern-ai-202931/",
+    "fee": "From HK$100"
+  },
+  {
+    "title": "Generative AI Intensive · Business Workflows",
+    "city": "hk",
+    "type": "Workshop",
+    "host": "HKPC Academy",
+    "venue": "HKPC Building, 78 Tat Chee Avenue, Kowloon",
+    "start": "2027-01-19T19:00:00+08:00",
+    "end": "2027-01-19T22:00:00+08:00",
+    "fee": "HK$4,500",
+    "topics": [
+      "llms"
+    ],
+    "summary": "First of four evening classes on January 19, 22, 26 and 29. Use Poe to compare language models, explore context windows and develop workplace applications.",
+    "url": "https://www.hkpcacademy.org/generative-ai-intensive-master-ai-powered-solutions-for-real-business-impact-and-smart-operations-7/",
+    "languages": [
+      "yue"
+    ]
+  },
+  {
+    "title": "AI and Data Science Winter Workshop 2027",
+    "city": "hk",
+    "type": "Workshop",
+    "start": "2027-01-25T09:00:00+08:00",
+    "end": "2027-01-29T17:00:00+08:00",
+    "venue": "HKU Main Campus, Pok Fu Lam",
+    "host": "HKU Institute of Transport Studies",
+    "topics": [
+      "llms",
+      "ml"
+    ],
+    "summary": "Five days of machine learning, optimization, forecasting and supervised group projects. Register by 11 January. The HKU student rate is HK$7,800.",
+    "url": "https://www.institute-of-transport-studies.hku.hk/post/hku-its-ai%E4%B8%8E%E6%95%B0%E6%8D%AE%E7%A7%91%E5%AD%A6%E5%86%AC%E5%AD%A3%E5%B7%A5%E4%BD%9C%E5%9D%8A-ai-and-data-science-winter-workshop",
+    "languages": [
+      "en"
+    ],
+    "titleZh": "AI与数据科学冬季工作坊",
+    "fee": "HK$11,800",
+    "sourceUrl": "https://hkuems1.hku.hk/hkuems/ec_hdetail.aspx?guest=Y&ueid=110596"
+  },
+  {
+    "title": "The Human Margin Leadership Lab · Leading with Better Judgment in the AI Age",
+    "city": "hk",
+    "type": "Workshop",
+    "start": "2027-01-26T14:30:00+08:00",
+    "end": "2027-01-26T17:30:00+08:00",
+    "venue": "Chamber Theatre, 22/F, United Centre, Admiralty",
+    "host": "Hong Kong General Chamber of Commerce",
+    "topics": [
+      "other"
+    ],
+    "summary": "A workshop on accountability for decisions made with AI. Early booking rates apply before 31 December. Regular admission is HK$900 for members or HK$1,100 for others.",
+    "url": "https://www.chamber.org.hk/en/academy/W270126TD/the-human-margin-leadership-lab-leading-with-better-judgment-in-the-ai-age",
+    "languages": [
+      "yue"
+    ],
+    "fee": "From HK$800"
+  },
+  {
+    "title": "Hong Kong Techathon+ · 11th Edition Finale",
+    "city": "hk",
+    "type": "Hackathon",
+    "start": "2027-01-28",
+    "end": "2027-01-31",
+    "venue": "Hong Kong Science Park, Sha Tin",
+    "host": "HKSTP and partner universities",
+    "topics": [
+      "embodied",
+      "science",
+      "chips"
+    ],
+    "summary": "AI tracks include health, sustainability, smart cities, robotics and microelectronics. Only shortlisted teams attend the finale. Local teams must submit their pitch by 23:59 on 11 January.",
+    "url": "https://hktechathon.com/en/site/join"
+  },
+  {
+    "title": "Institutional Intelligence Summit · Hong Kong",
+    "city": "hk",
+    "type": "Conference",
+    "start": "2027-02-01T11:00:00+08:00",
+    "end": "2027-02-01T17:00:00+08:00",
+    "venue": "Wan Chai, address shared with approved guests",
+    "host": "BackersStage and Luvon Labs",
+    "topics": [
+      "agents"
+    ],
+    "summary": "Founders pitch projects at the intersection of AI and Web3, including agents that manage digital payments. Applications require organizer approval.",
+    "url": "https://www.eventbrite.com/e/institutional-intelligence-summit-hong-kong-during-consensus-week-tickets-2005660948889",
+    "fee": "Free"
+  },
+  {
+    "title": "Agentic Finance Hong Kong",
+    "city": "hk",
+    "type": "Conference",
+    "start": "2027-02-01T16:00:00+08:00",
+    "end": "2027-02-01T20:00:00+08:00",
+    "venue": "Hong Kong, venue shared with registered guests",
+    "host": "More & More",
+    "topics": [
+      "agents"
+    ],
+    "summary": "An invitation-only summit on financial AI agents followed by a founders and funders dinner. Prospective attendees can apply to the organizer.",
+    "url": "https://agentic-finance.live/events/2027/hong-kong/"
+  },
+  {
+    "title": "AI Foundations for Finance Professionals",
+    "city": "hk",
+    "type": "Workshop",
+    "start": "2027-02-24T14:30:00+08:00",
+    "end": "2027-02-24T17:30:00+08:00",
+    "venue": "HKPC Building, 78 Tat Chee Avenue, Kowloon Tong",
+    "host": "HKPC Academy",
+    "topics": [
+      "llms",
+      "ml"
+    ],
+    "summary": "Practise using language models to analyse financial statements and prepare summaries. The early rate is HK$1,350 for payment before 12 February.",
+    "url": "https://www.hkpcacademy.org/10020281-02-ai-foundations-for-finance-professionals/",
+    "languages": [
+      "yue"
+    ],
+    "fee": "HK$1,500"
+  },
+  {
+    "title": "ICMLC 2027 · Machine Learning and Computing",
+    "titleZh": "第十九届机器学习与计算国际会议",
+    "city": "sz",
+    "type": "Conference",
+    "topics": [
+      "ml"
+    ],
+    "languages": [
+      "en"
+    ],
+    "start": "2027-02-26",
+    "end": "2027-03-01",
+    "venue": "Shenzhen Loop Area Institute",
+    "venueZh": "深圳河套学院",
+    "host": "CUHK-Shenzhen and Shenzhen Loop Area Institute",
+    "summary": "The research programme covers neural networks, adaptive systems, support vector machines and biostatistics.",
+    "url": "https://www.icmlc.org/"
+  },
+  {
+    "title": "Professional Scrum Product Owner · AI Essentials",
+    "city": "hk",
+    "type": "Workshop",
+    "host": "HKPC Academy",
+    "venue": "HKPC Building, 78 Tat Chee Avenue, Kowloon",
+    "start": "2027-02-27T09:00:00+08:00",
+    "end": "2027-02-27T17:00:00+08:00",
+    "fee": "HK$6,420",
+    "topics": [
+      "other"
+    ],
+    "summary": "Explore how product teams can use AI for discovery and decision-making. Instruction is in Cantonese with English terminology. An early booking rate is available.",
+    "url": "https://www.hkpcacademy.org/en/professional-scrum-product-owner-ai-essentials-pspo-ai-essentials-8/",
+    "languages": [
+      "yue"
+    ]
+  },
+  {
+    "title": "Mobile Video Production with AI for Commercial and Social Media Use",
+    "city": "hk",
+    "type": "Workshop",
+    "start": "2027-03-02T09:30:00+08:00",
+    "end": "2027-03-02T16:30:00+08:00",
+    "venue": "1/F, HKPC Building, 78 Tat Chee Avenue, Kowloon",
+    "host": "HKPC Academy",
+    "languages": [
+      "yue"
+    ],
+    "topics": [
+      "vision",
+      "llms",
+      "agents"
+    ],
+    "fee": "HK$3,200",
+    "summary": "Two-day certificate workshop on LLM-assisted scripts, video generation and automated editing. The second session is on 9 March at the same time. Bring a tablet and smartphone. Subject to minimum enrolment.",
+    "url": "https://www.hkpcacademy.org/certificate-in-mobile-video-production-with-ai-for-commercial-and-social-media-use-4/"
+  },
+  {
+    "title": "Executive Programme in AI Strategy & Leadership Transformation",
+    "city": "hk",
+    "type": "Workshop",
+    "start": "2027-03-02T14:00:00+08:00",
+    "end": "2027-03-03T18:00:00+08:00",
+    "venue": "HKPC Building, 78 Tat Chee Avenue, Kowloon Tong",
+    "host": "HKPC Academy",
+    "topics": [
+      "llms",
+      "agents"
+    ],
+    "summary": "The two afternoon sessions cover agent workflows and retrieval-augmented generation. Participants can also book individual modules. The full early rate is HK$10,800 through 31 January.",
+    "url": "https://www.hkpcacademy.org/en/executive-programme-in-ai-strategy-leadership-transformation-2/",
+    "languages": [
+      "en",
+      "yue"
+    ],
+    "fee": "HK$12,000"
+  },
+  {
+    "title": "Generative AI for Business Optimisation",
+    "city": "hk",
+    "type": "Workshop",
+    "start": "2027-03-05T09:30:00+08:00",
+    "end": "2027-03-05T17:00:00+08:00",
+    "venue": "HKPC Building, 78 Tat Chee Avenue, Kowloon",
+    "host": "HKPC Academy",
+    "languages": [
+      "yue"
+    ],
+    "topics": [
+      "llms"
+    ],
+    "fee": "From HK$2,700",
+    "summary": "Build a no-code chatbot, automate routine work and examine privacy risks. Group discounts are available. English terms and handouts supplement the Cantonese instruction.",
+    "url": "https://www.hkpcacademy.org/en/10020615-01-generative-ai-for-business-optimisation/"
+  },
+  {
+    "title": "From Idea to Deck · Create with Canva & AI",
+    "city": "hk",
+    "type": "Workshop",
+    "start": "2027-03-05T14:00:00+08:00",
+    "end": "2027-03-05T17:30:00+08:00",
+    "venue": "HKPC Building, 78 Tat Chee Avenue, Kowloon",
+    "host": "HKPC Academy",
+    "languages": [
+      "yue"
+    ],
+    "topics": [
+      "llms"
+    ],
+    "fee": "From HK$1,350",
+    "summary": "Use generative AI to prepare HR materials, check policy wording and design presentations. English handouts are provided. Subject to minimum enrolment.",
+    "url": "https://www.hkpcacademy.org/from-idea-to-deck-create-with-canva-ai/"
+  },
+  {
+    "title": "21CLHK 2027 · 21st Century Learning Conference",
+    "city": "hk",
+    "type": "Conference",
+    "start": "2027-03-12",
+    "end": "2027-03-13",
+    "venue": "Hong Kong Convention and Exhibition Centre, Wan Chai",
+    "host": "21st Century Learning International",
+    "topics": [
+      "other"
+    ],
+    "summary": "The main education conference includes an AI and educational technology track alongside sessions on school leadership and learning design.",
+    "url": "https://www.21clconf.org/"
+  },
+  {
+    "title": "ITES Shenzhen 2027 · Industrial Robotics and Machine Vision",
+    "titleZh": "第28届深圳国际工业制造技术及设备展览会",
+    "city": "sz",
+    "type": "Expo",
+    "start": "2027-03-24",
+    "end": "2027-03-27",
+    "venue": "Shenzhen World Exhibition & Convention Center, Bao’an",
+    "venueZh": "深圳国际会展中心（宝安）",
+    "host": "ITES",
+    "topics": [
+      "embodied",
+      "vision"
+    ],
+    "summary": "The industrial automation section features robot manipulation, machine vision and AI inspection systems for precision manufacturing.",
+    "url": "https://www.iteschina.com/zh-cn/about",
+    "sourceUrl": "https://www.iteschina.com/zh-cn/exhibitions/3"
+  },
+  {
+    "title": "AIDC 2027 · AI Computing Industry Conference and Exhibition",
+    "titleZh": "第五届 AI 算力产业大会暨展览会",
+    "city": "sz",
+    "type": "Expo",
+    "start": "2027-04-09",
+    "end": "2027-04-11",
+    "venue": "Halls 2–4, Shenzhen Convention & Exhibition Center, Futian",
+    "venueZh": "深圳会展中心（福田）2、3、4号馆",
+    "topics": [
+      "chips"
+    ],
+    "summary": "Infrastructure for AI training and deployment, including computing clusters, servers, storage and liquid cooling.",
+    "url": "https://www.web3.com.cn/intro.html"
+  },
+  {
+    "title": "InnoEX 2027 · AI and Robotics",
+    "titleZh": "香港國際創科展 2027",
+    "city": "hk",
+    "type": "Expo",
+    "start": "2027-04-13T09:30:00+08:00",
+    "end": "2027-04-16T17:00:00+08:00",
+    "venue": "Halls 3B–3E, Hong Kong Convention and Exhibition Centre, Wan Chai",
+    "host": "Innovation, Technology and Industry Bureau and HKTDC",
+    "topics": [
+      "embodied"
+    ],
+    "summary": "The physical fair showcases AI, robotics and advanced mobility. Halls close at 18:30 on the first three days and at 17:00 on the final day.",
+    "url": "https://www.hktdc.com/event/innoex/en",
+    "sourceUrl": "https://www.digitalpolicy.gov.hk/en/our_work/digital_infrastructure/industry_development/industry_support/event_calendar/event_detail.html?id=10350121"
+  },
+  {
+    "title": "APDIT 2027 · Asia Pacific Workshop on Data Science and Information Theory",
+    "city": "sz",
+    "type": "Workshop",
+    "topics": [
+      "ml",
+      "llms"
+    ],
+    "languages": [
+      "en"
+    ],
+    "start": "2027-04-16",
+    "end": "2027-04-19",
+    "venue": "Kingkey Palace Hotel, Dameisha, Yantian",
+    "host": "APDIT Organizing Committee",
+    "summary": "Information theory for machine learning, including the theoretical foundations of large language models.",
+    "url": "https://2027.apdit.org/"
+  },
+  {
+    "title": "EECR 2027 · Electrical Engineering, Control and Robotics",
+    "titleZh": "第十三届电气工程、控制和机器人技术国际会议",
+    "city": "sz",
+    "type": "Conference",
+    "topics": [
+      "embodied"
+    ],
+    "start": "2027-04-23",
+    "end": "2027-04-25",
+    "host": "Harbin Institute of Technology, Shenzhen",
+    "venue": "Genpla Hotel Shenzhen Nanshan, Tanglang",
+    "venueZh": "深圳地铁塘朗城君璞酒店",
+    "url": "https://www.eecr.org/"
+  },
+  {
+    "title": "ISoIRS 2027 · Intelligent Robotic Systems and Embodied Intelligence",
+    "city": "sz",
+    "type": "Conference",
+    "topics": [
+      "embodied"
+    ],
+    "start": "2027-04-23",
+    "end": "2027-04-25",
+    "venue": "Building 2, UESTC Shenzhen Institute for Advanced Study, Longhua",
+    "venueZh": "电子科技大学（深圳）高等研究院2号楼",
+    "summary": "The symposium includes the second EIWM workshop on world models for embodied intelligence.",
+    "url": "https://www.isoirs.org/"
+  },
+  {
+    "title": "Mastering AI Communication · Prompt Engineering",
+    "city": "hk",
+    "type": "Workshop",
+    "start": "2027-04-26T14:00:00+08:00",
+    "end": "2027-04-26T17:30:00+08:00",
+    "venue": "HKPC Building, 78 Tat Chee Avenue, Kowloon",
+    "host": "HKPC Academy",
+    "languages": [
+      "yue"
+    ],
+    "topics": [
+      "llms"
+    ],
+    "fee": "From HK$1,350",
+    "summary": "Beginner workshop on writing and adapting prompts for multilingual business tasks. English handouts are provided. Subject to minimum enrolment.",
+    "url": "https://www.hkpcacademy.org/en/mastering-ai-communication-prompt-engineering/"
+  },
+  {
+    "title": "RobCE 2027 · Robotics and Control Engineering",
+    "city": "sz",
+    "type": "Conference",
+    "topics": [
+      "embodied"
+    ],
+    "languages": [
+      "en"
+    ],
+    "start": "2027-05-20",
+    "end": "2027-05-23",
+    "venue": "SUSTech, 1088 Xueyuan Avenue, Nanshan",
+    "venueZh": "南山区学苑大道1088号南方科技大学",
+    "host": "SUSTech and Southeast University",
+    "url": "https://www.robce.org/"
+  },
+  {
+    "title": "Building a No-Code AI Business Assistant",
+    "city": "hk",
+    "type": "Workshop",
+    "host": "HKPC Academy",
+    "venue": "HKPC Building, 78 Tat Chee Avenue, Kowloon",
+    "start": "2027-05-27T14:00:00+08:00",
+    "end": "2027-05-27T17:30:00+08:00",
+    "fee": "HK$1,500",
+    "topics": [
+      "agents"
+    ],
+    "summary": "Build an assistant for a business workflow without writing code. Discounts are available.",
+    "url": "https://www.hkpcacademy.org/en/build-your-ai-business-assistant-no-code-for-ai-automation/",
+    "languages": [
+      "yue"
+    ]
+  },
+  {
+    "title": "South China International Industry Fair 2027 · Robotics and Machine Vision",
+    "titleZh": "2027 华南国际工业博览会 · 机器人与自动化、机器视觉及工业应用",
+    "city": "sz",
+    "type": "Expo",
+    "start": "2027-06-16",
+    "end": "2027-06-18",
+    "venue": "Shenzhen World Exhibition & Convention Center, Bao’an",
+    "venueZh": "深圳国际会展中心（宝安）",
+    "topics": [
+      "embodied",
+      "vision"
+    ],
+    "summary": "The fair includes dedicated exhibitions on industrial machine vision, robotics and automation.",
+    "url": "https://sciif.com/"
+  },
+  {
+    "title": "CIOE 2027 · Optical Interconnects for AI Computing",
+    "titleZh": "第28届中国国际光电博览会",
+    "city": "sz",
+    "type": "Expo",
+    "start": "2027-09-08",
+    "end": "2027-09-10",
+    "venue": "Shenzhen World Exhibition & Convention Center, Bao’an",
+    "venueZh": "深圳国际会展中心（宝安）",
+    "topics": [
+      "chips"
+    ],
+    "summary": "The optics exhibition covers optical switching, silicon photonics and high-speed interconnects for AI clusters. Held alongside IICIE and ELEXCON.",
+    "url": "https://www.cioe.cn/about.html",
+    "sourceUrl": "https://cioe.cn/ThreeEvents.html"
+  },
+  {
+    "title": "IICIE 2027 · Integrated Circuit Innovation Expo",
+    "titleZh": "2027 国际集成电路创新博览会",
+    "city": "sz",
+    "type": "Expo",
+    "start": "2027-09-08",
+    "end": "2027-09-10",
+    "venue": "Shenzhen World Exhibition & Convention Center, Bao’an",
+    "venueZh": "深圳国际会展中心（宝安）",
+    "topics": [
+      "chips"
+    ],
+    "summary": "The integrated circuit exhibition covers AI chips, wafer manufacturing and advanced packaging. Held alongside CIOE and ELEXCON.",
+    "url": "https://www.iicieexpo.com/ThreeEvents.html"
+  },
+  {
+    "title": "WESEMiBAY 2027 · Semiconductor Expo",
+    "titleZh": "2027 湾区半导体产业生态博览会（湾芯展）",
+    "city": "sz",
+    "type": "Expo",
+    "start": "2027-10-13T09:00:00+08:00",
+    "end": "2027-10-15T17:00:00+08:00",
+    "venue": "Shenzhen Convention & Exhibition Center, Futian",
+    "venueZh": "深圳会展中心（福田）",
+    "topics": [
+      "chips"
+    ],
+    "summary": "The AI computing section covers chip architectures, AI servers, data centers and liquid cooling. Open daily from 09:00 to 17:00.",
+    "url": "https://www.wesemibay.com/about?tab=intro"
   }
 ]

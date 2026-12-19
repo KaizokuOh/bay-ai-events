@@ -97,7 +97,7 @@ function navigation(){
   $('glass').innerHTML=icon('search');
   $('search').placeholder=t('look for AI events','搜索 AI 活动');
   $('search').ariaLabel=$('search').placeholder;
-  if($('contactRole'))$('contactRole').textContent=t('BioAI PhD Student @ CUHK-SZ','香港中文大学（深圳）生物人工智能博士生');
+  if($('contactRole'))$('contactRole').textContent=t('AI PhD Student @ CUHK-SZ','香港中文大学（深圳）人工智能博士生');
   $('foot').innerHTML=`<span>${t('All times are local (UTC+8).','所有时间均为当地时间（UTC+8）。')}</span><button data-info>${icon('info')}${t('Sources','来源')}</button>`;
 }
 function select(key,sym,options,name=options[0][1]){
@@ -127,17 +127,20 @@ function languageText(e){
   if(e.languageNote==='en-talks')return t('English presentations','英语报告');
   return e.languageInferred?t('Likely ','可能为')+names(spoken):names(spoken);
 }
-const topicLabels = {research:['AI Research','AI 研究'], robotics:['Robotics','机器人'], applied:['Applied AI','AI 应用'], chips:['Chips & Data Centers','芯片与数据中心']};
+const topicLabels = {
+  llms:['LLMs & NLP','大语言模型与自然语言处理'],
+  agents:['AI Agents','AI 智能体'],
+  vision:['Computer Vision','计算机视觉'],
+  embodied:['Embodied AI','具身智能'],
+  science:['AI4Science','科学智能'],
+  ml:['ML Theory & Methods','机器学习理论与方法'],
+  chips:['Chips & Data Centers','芯片与数据中心'],
+  other:['Others','其他']
+};
 const topicName = key => t(...topicLabels[key]);
 function topicsFor(e){
-  if(Array.isArray(e.topics)&&e.topics.some(k=>Object.hasOwn(topicLabels,k)))return e.topics.filter(k=>Object.hasOwn(topicLabels,k));
-  // Support a cached feed from before the first scheduled run of the new version.
-  const text=[e.title,e.titleZh,e.summary].join(' '), topics=[];
-  if(/academi|ai research|optimization|research seminar|language production|机器学习|学术|研究论坛/i.test(text)||e.feed==='hkust')topics.push('research');
-  if(/robot|embodied|机器人|機器人|具身/i.test(text))topics.push('robotics');
-  if(/\b(?:microchips?|chip(?:set|let)?s?|semiconductors?|gpus?|tpus?|npus?|asics?|ai accelerators?|data[ -]?cent(?:er|re)s?)\b|芯片|晶片|半导体|半導體|数据中心|數據中心|資料中心|智算中心/i.test([e.title,e.titleZh].join(' ')))topics.push('chips');
-  if(!topics.length||/commercial|hands[ -]on|business|应用|應用/i.test(text))topics.push('applied');
-  return topics;
+  const keys=Array.isArray(e.topics)?e.topics.filter(k=>Object.hasOwn(topicLabels,k)&&k!=='other'):[];
+  return keys.length?keys:['other'];
 }
 function topicSelector(){
   const count=state.topics.length;
@@ -204,7 +207,8 @@ function filtersApply(e) {
   // Local dates in the feed are already normalized to UTC+8.
   if(!matchesWindow(asDay(e.start),state.date)) return false;
   if (state.q.trim()){
-    const hay=[e.title,e.titleZh,e.venue,e.venueZh,e.host,e.type,e.summary,...topicsFor(e).flatMap(k=>topicLabels[k]),cityName(e.city),e.city==='hk'?'Hong Kong 香港':'Shenzhen 深圳',typeName(e.type)].join(' ').toLowerCase();
+    const aliases={embodied:'robotics 机器人 機器人',science:'AI for Science AI4Science',llms:'large language models',ml:'machine learning'};
+    const hay=[e.title,e.titleZh,e.venue,e.venueZh,e.host,e.type,e.summary,...topicsFor(e).flatMap(k=>[...topicLabels[k],aliases[k]]),cityName(e.city),e.city==='hk'?'Hong Kong 香港':'Shenzhen 深圳',typeName(e.type)].join(' ').toLowerCase();
     return state.q.trim().toLowerCase().split(/\s+/).every(word=>hay.includes(word));
   }
   return true;
@@ -291,10 +295,11 @@ const photoCredits = [
 ];
 function coverIndex(e,recent=[]){
   const topics=topicsFor(e);
-  const base=topics.includes('robotics')?6:topics.includes('chips')?9:topics.includes('research')?3:0;
+  const research=topics.includes('science')||topics.includes('ml');
+  const base=topics.includes('embodied')?6:topics.includes('chips')?9:research?3:0;
   const n=parseInt(e.id.slice(-3),16)%3;
   const choices=Array.from({length:3},(_,k)=>base+(k+n)%3);
-  if(base===6&&topics.includes('research'))choices.unshift(4);
+  if(base===6&&research)choices.unshift(4);
   if(base===0&&/concert|performance|live music|音乐会/i.test(e.title))return 12;
   if(base===0&&/cinema|filmmaking|video|drama|media production|entertainment|短剧|电影/i.test(e.title))choices.unshift(14);
   if(base===0&&/summit|conference|forum|expo|大会|峰会|论坛/i.test(e.title))choices.unshift(13);

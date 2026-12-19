@@ -12,12 +12,12 @@ REPO = "bay-ai-events"
 WORKFLOW = ".github/workflows/pages.yml"
 # Publish only the project's files, even when launched in a working directory
 # that also contains local credentials, browser captures or private notes.
-SOURCE_MODULES = ("directory", "hk", "industry", "luma", "sz")
+SOURCE_MODULES = ("campus", "forum", "stat", "directory", "hk", "industry", "luma", "sz")
 FILES = [
     "index.html", "style.css", "app.js", "bayline.svg", "dmsans.woff2", "OFL.txt",
     "harbour.webp", "events-a.webp", "events-b.webp",
     "events.json", "curated.json", "web_events.json",
-    "refresh.py", "academic.py", "languages.py", "photos.py", "event_duplicates.py",
+    "refresh.py", "academic.py", "languages.py", "photos.py", "event_duplicates.py", "event_topics.py",
     "test_events.py", "test_announcement_languages.py", "test_event_duplicates.py",
     *[f"{name}_sources.py" for name in SOURCE_MODULES],
     *[f"test_{name}_sources.py" for name in SOURCE_MODULES],

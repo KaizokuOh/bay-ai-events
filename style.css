@@ -195,12 +195,12 @@ dialog .eventCover{object-fit:contain;background:#eef1f5}
 #topics summary::-webkit-details-marker{display:none}
 #topics[open] summary svg:last-child{transform:rotate(180deg)}
 #topics[open] summary{color:var(--blue);border-color:#9ab9f0}
-.topicOptions{position:absolute;right:0;top:calc(100% + 8px);min-width:265px;border:1px solid var(--line);border-radius:14px;padding:11px 9px 9px;background:#fff;box-shadow:0 8px 28px #102e5920;z-index:6}
+.topicOptions{max-height:min(465px,68dvh);overflow-y:auto;overscroll-behavior:contain;position:absolute;right:0;top:calc(100% + 8px);min-width:285px;border:1px solid var(--line);border-radius:14px;padding:11px 9px 9px;background:#fff;box-shadow:0 8px 28px #102e5920;z-index:6}
 .topicOptions p{font-size:.83rem;color:var(--sub);padding:4px 9px 8px}
 .topicOptions label{display:flex;gap:11px;align-items:center;font-size:.97rem;font-weight:540;padding:10px 9px;border-radius:7px;cursor:pointer}
 .topicOptions label:hover{background:#f0f6ff}
 .topicOptions input{width:17px;height:17px;accent-color:var(--blue);margin:0;cursor:pointer}
-.topicOptions>div{display:flex;justify-content:space-between;align-items:center;padding:9px 2px 0;margin-top:6px;border-top:1px solid var(--line)}
+.topicOptions>div{position:sticky;bottom:-9px;background:white;display:flex;justify-content:space-between;align-items:center;padding:9px 2px 0;margin-top:6px;border-top:1px solid var(--line)}
 .topicOptions button{padding:8px 13px;color:var(--blue);border-radius:8px;font-size:.91rem}
 .topicOptions button[data-topicdone]{background:var(--blue);color:white}
 .topicOptions button:hover{background:#ecf3ff;color:var(--blue)}

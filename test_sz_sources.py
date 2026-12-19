@@ -52,7 +52,7 @@ class ShenzhenResearch(unittest.TestCase):
         handler = SOURCES['slai'][2]
         first, second = handler(pages.__getitem__, date(2026, 12, 8))
         self.assertEqual(first['end'], '2026-12-20T14:00:00+08:00')
-        self.assertIn('robotics', second['topics'])
+        self.assertEqual(second['topics'], ['embodied', 'ml'])
         self.assertEqual(second['titleZh'], '强化学习')
         self.assertEqual(handler(pages.__getitem__, date(2026, 12, 19)), [first])
 

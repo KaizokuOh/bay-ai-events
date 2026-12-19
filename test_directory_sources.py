@@ -72,4 +72,4 @@ class DirectoryTests(unittest.TestCase):
             path.write_text(json.dumps([event, None, dict(event,url="javascript:bad"), dict(event,start="2026-01-01"),
                                         dict(event,title="Online only")]))
             row, = refresh.web_announcements(NOW, path)
-            self.assertEqual(row["topics"], ["research","applied"])
+            self.assertEqual(row["topics"], ["science"])

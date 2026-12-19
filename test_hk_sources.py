@@ -46,7 +46,7 @@ class HKCalendars(unittest.TestCase):
         self.assertEqual(event["end"], "2026-12-21T17:00:00+08:00")
         self.assertIn("Thesis defense", event["title"])
         self.assertEqual(event["languages"], ["English"])
-        self.assertEqual(event["topics"], ["research", "applied"])
+        self.assertEqual(event["topics"], ["science"])
         self.assertEqual(event["url"], hk.HKUST + "/events/ai-talk")
 
     def test_ust_excludes_remote_and_old(self):

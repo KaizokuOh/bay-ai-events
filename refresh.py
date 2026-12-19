@@ -6,6 +6,7 @@ import json
 import logging
 from functools import partial
 import unicodedata
+import campus_sources, forum_sources, stat_sources
 import directory_sources, hk_sources, industry_sources, luma_sources, sz_sources
 from pathlib import Path
 import re
@@ -16,6 +17,7 @@ from urllib.request import Request, urlopen
 from academic import AI, HKT, hkstp, hkust
 import languages
 from event_duplicates import alias_signatures
+from event_topics import TOPIC_VERSION, TOPIC_PATTERNS, topics_for
 
 ROOT = Path(__file__).resolve().parent
 FILE = ROOT / "events.json"
@@ -67,7 +69,8 @@ NOTES = {
 
 
 EXTRA_SOURCES = (hk_sources.SOURCES | sz_sources.SOURCES | directory_sources.SOURCES
-                 | luma_sources.SOURCES | industry_sources.SOURCES)
+                 | luma_sources.SOURCES | industry_sources.SOURCES
+                 | campus_sources.SOURCES | forum_sources.SOURCES | stat_sources.SOURCES)
 
 
 def fetch(url, *, attempts=3, timeout=18):
@@ -78,7 +81,7 @@ def fetch(url, *, attempts=3, timeout=18):
                 raw = r.read(12_000_001)
                 if len(raw) > 12_000_000:
                     raise ValueError("Unexpectedly large feed")
-                return raw.decode("utf-8-sig")
+                return raw if raw.startswith(b"%PDF-") else raw.decode("utf-8-sig")
         except OSError:
             if attempt + 1 == attempts:
                 raise
@@ -115,89 +118,6 @@ def match(s):
 
 def classify(s):
     return next((name for name, pattern in TYPES if re.search(pattern, s, re.I)), "Meetup")
-
-
-# Bump this when topic rules change so an outage cannot revive old labels.
-TOPIC_VERSION = 2
-TOPIC_PATTERNS = {
-    "research": re.compile(
-        r"\b(?:ai research|ml research|research seminar|research workshop|research papers?|"
-        r"academic (?:talks?|workshop|and industry)|interpretability|machine learning theory|"
-        r"artificial intelligence research|world models?|foundation models?|deep learning|"
-        r"reinforcement learning|neural networks?|research symposium|generative model(?:l?ing|s)?|"
-        r"llm training|model evaluation|learning theory|scientific machine learning|operations research|"
-        r"artificial general intelligence|ai4science|computer vision research)\b|"
-        r"学术|學術|科研|前沿研究|模型评测|模型評測|世界模型|强化学习|強化學習|深度学习|深度學習|神经网络|神經網絡|人工智[能慧]研究|机器学习理论|機器學習理論", re.I),
-    "robotics": re.compile(
-        r"\b(?:robot(?:s|ics|ic|icists?)?|embodied (?:ai|intelligence|agents?)|humanoids?|"
-        r"autonomous driving|autonomous vehicles?|physical ai|robot arm|drones?)\b|"
-        r"机器人|機器人|机械臂|機械臂|具身智能|具身智慧|自动驾驶|自動駕駛|无人机|無人機", re.I),
-    "applied": re.compile(
-        r"\b(?:applied ai|ai applications?|applications? of ai|hands[ -]on|hackathons?|on[ -]device ai|embedded machine learning|"
-        r"deploy(?:ment|ing)|implementation|in practice|production deployment|operational ai|"
-        r"healthcare|finance|marketing|manufacturing|supply chain|consumer products?|"
-        r"wearables?|industry (?:applications?|sessions?)|startups?|business|coding|"
-        r"ai agents?|automation|ai tools?|ai hardware|digital transformation|commercialization)\b|"
-        r"应用|應用|实战|實戰|实践|實踐|落地|實作|创业|創業|电商|電商|产业化|產業化|商业化|商業化", re.I),
-    # In a headline these terms indicate a primary theme. In prose they can
-    # just be a tool, an exhibitor or a single pitch in a longer programme.
-    "chips": re.compile(
-        r"\b(?:microchips?|chip(?:set|let)?s?|semiconductors?|gpus?|npus?|tpus?|asics?|"
-        r"ai accelerators?|microcontrollers?|integrated circuits?|silicon photonics|"
-        r"data[ -]?cent(?:er|re)s?|server farms?|processor architecture)\b|"
-        r"芯片|晶片|晶圆|晶圓|半导体|半導體|集成电路|積體電路|数据中心|數據中心|資料中心|"
-        r"算力中心|智算中心|处理器架构|處理器架構", re.I),
-}
-
-# Descriptions need a specific technical topic or a dedicated session.
-CHIP_PROGRAMME = re.compile(
-    r"\b(?:chip(?:let)?|semiconductor|processor|asic|gpu|npu|tpu|accelerator|integrated circuit)[ -]"
-    r"(?:design|architecture|fabrication|packaging|manufacturing|lithography|verification|programming|clusters?)\b|"
-    r"\bdata[ -]?cent(?:er|re)(?:s? (?:cooling|power|infrastructure|operations|networking|construction|design|efficiency)|"
-    r" liquid cooling)\b|"
-    r"\b(?:track|workshop|session|tutorial|focus(?:es|ed)?) (?:on|dedicated to) (?:ai |the )?"
-    r"(?:chips?|semiconductors?|data[ -]?cent(?:er|re)s?|gpus?|asics?)\b|"
-    r"(?:芯片|晶片|半导体|半導體|处理器|處理器|GPU|NPU|ASIC)(?:设计|設計|架构|架構|制造|製造|封装|封裝|集群|叢集)|"
-    r"(?:数据中心|數據中心|資料中心|智算中心)(?:液冷|散热|散熱|建设|建設|供电|供電|运维|運維)|"
-    r"(?:聚焦|专场|專場|专题|專題)(?:AI|人工智能)?(?:芯片|晶片|半导体|半導體|数据中心|數據中心|資料中心)", re.I)
-
-# For listings where the headline alone misses the programme's focus.
-REVIEWED = {
-    "4y01fl": ["applied", "chips"],
-    "cqz78z": ["robotics", "applied", "chips"],  # AMD GPU architecture and ROCm lab track
-    "3mvk09": ["research", "robotics"],
-    "29rr74": ["research"],
-    "cg4mhl": ["robotics", "applied"],
-    "99nmyy": ["research", "robotics"],
-    "1whaq6": ["robotics", "applied"],
-    "r0ptmf": ["robotics", "applied"],
-    "7ei1xj": ["robotics", "applied"],
-}
-
-
-def topics_for(item, feed):
-    if item.get("ref") in REVIEWED:
-        return REVIEWED[item["ref"]]
-    if item.get("topics") and isinstance(item["topics"], list):
-        cached = [key for key in TOPIC_PATTERNS if key in item["topics"]]
-        if cached:
-            return cached
-    names = " ".join(text(item.get(k)) for k in ("title", "titleZh"))
-    description = " ".join(text(item.get(k)) for k in ("summary", "agenda")).strip()
-    content = names + " " + description
-    matched = {key for key, pattern in TOPIC_PATTERNS.items()
-               if key != "chips" and pattern.search(content)}
-    # Some feeds supply just a short subject list instead of prose.
-    chip = TOPIC_PATTERNS["chips"]
-    subjects = re.split(r"\s*(?:与|與|和|及|&|\band\b)\s*", description, flags=re.I)
-    brief = len(description) <= 45 and len(subjects) <= 2 and not re.search(r"[,，。;；:：、.]", description)
-    if chip.search(names) or CHIP_PROGRAMME.search(description) or (brief and any(chip.fullmatch(s) for s in subjects)):
-        matched.add("chips")
-    if feed == "hkust" or re.search(r"AI research|optimization, statistics|language production|大模型研究", names, re.I):
-        matched.add("research")
-    if feed == "hkstp":
-        matched.add("applied")
-    return [k for k in TOPIC_PATTERNS if k in matched] or ["applied"]
 
 
 def price(s):
@@ -251,12 +171,16 @@ def yats(city):
             continue
         if not venue or not link(a.get("link")) or urlsplit(a["link"]).hostname != "yatslist.com":
             continue
-        if a.get("id") in ("5cemtb", "4xygdx", "9bikya", "9fd6i0", "7ya42d", "9rf5bw", "76rpe3", "x5gyu7", "wk7mq0"):  # Reviewed duplicates and unrelated listings
+        if a.get("id") in ("au3a5f", "5cemtb", "4xygdx", "9bikya", "9fd6i0", "7ya42d", "9rf5bw", "76rpe3", "x5gyu7", "wk7mq0"):  # Reviewed duplicates and unrelated listings
             continue
         title, kind, desc = NOTES.get(key, (title, classify(raw), ""))
         start, end = a["start"], a.get("end")
         if "T00:00:" in start and (not end or "T23:59:" in end or "T00:00:" in end):
             start, end = start[:10], end[:10] if end else None
+        zh_venue = text(a.get("venue"))
+        if key == "29rr74":  # SZCCF announcement https://www.szccf.org.cn/?p=8318
+            venue = "Shenzhen University, Yuehai Campus, 3688 Nanhai Avenue, Nanshan"
+            zh_venue = "深圳大学（粤海校区），南山区南海大道3688号"
         if key == "drmudu":
             venue = "Xingyao Theatre, Tian’an Cloud Park"
         if key == "45w87n":
@@ -275,7 +199,7 @@ def yats(city):
         host = urlsplit(link(a.get("url"))).hostname or ""
         local_ad = (host in {"www.huodongxing.com", "a.wearesellers.com", "p.eda.cn"}
                     or re.fullmatch(r"h5-party-[a-z0-9]+\.hudongba\.com", host))
-        rows.append(dict(title=title, titleZh=zh, venue=venue, venueZh=text(a.get("venue")), host=text(a.get("organizer_en") or a.get("organizer")),
+        rows.append(dict(title=title, titleZh=zh, venue=venue, venueZh=zh_venue, host=text(a.get("organizer_en") or a.get("organizer")),
                          start=start, end=end, type=kind, city=city, summary=desc, fee=price(text(a.get("fee"))), feeZh=text(a.get("fee")),
                          announcementTitle=text(a.get("title")) if local_ad else "",
                          announcementBody=summaries[1] if local_ad else "",
@@ -392,6 +316,10 @@ def signatures(e):
         parts = urlsplit(e["url"])
         path = parts.path.strip("/")
         domain = parts.netloc.replace("lu.ma", "luma.com")
+        if domain in ("szaicx.com", "www.szaicx.com"):
+            domain = "szaicx.com"
+        if domain == "events.waytoagi.com" and (identifier := re.search(r"e_[a-z0-9]+$", path)):
+            path = identifier[0]
         if path and domain not in ("forms.cloud.microsoft", "forms.office.com"):
             if domain.startswith("www.eventbrite.") and re.search(r"-\d+$",path):
                 path = path.rsplit("-",1)[-1]
@@ -418,6 +346,8 @@ def combine(rows):
             first = e.copy()
             out.append(first)
         else:
+            if e.get("topics") and first.get("topics") == ["other"]:
+                first["topics"] = e["topics"]
             if e.get("languages") and (not first.get("languages") or
                     (first.get("languageInferred") and not e.get("languageInferred"))):
                 for key in ("languages", "languageNote", "languageInferred"):

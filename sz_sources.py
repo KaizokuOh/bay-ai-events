@@ -4,6 +4,7 @@ from urllib.parse import urljoin
 import logging
 import re
 
+from event_topics import topics_for
 from bs4 import BeautifulSoup
 from academic import AI, HKT
 
@@ -21,8 +22,6 @@ SKIP = re.compile(
     r"\b(?:cancelled|canceled|postponed|online only|virtual only|webinar|TBD|TBC|TBA)\b|"
     r"延期|取消|线上活动|待定", re.I)
 VIRTUAL = re.compile(r"zoom|webex|online|livestream|virtual|腾讯会议|线上|直播|https?://", re.I)
-ROBOT = re.compile(r"\b(?:robot\w*|physical intelligence|embodied intelligence|autonomous driving)\b|机器人|具身智能", re.I)
-CHIPS = re.compile(r"\b(?:GPUs?|NPUs?|ASICs?|semiconductors?|chips?|data cent(?:er|re)s?)\b|芯片|数据中心", re.I)
 DATE = r"(?:\d{4}-\d{2}-\d{2}\s*星期.|[A-Za-z]{3} \d{1,2}, \d{4}-[A-Za-z]+)"
 RANGE = re.compile(rf"({DATE})\s+(\d{{1,2}}:\d{{2}})\s*[-–—]\s*(?:({DATE})\s+)?(\d{{1,2}}:\d{{2}})")
 CAMPUS = re.compile(
@@ -50,11 +49,7 @@ def _event(title, venue, start, end, url, host, zh='', detail=''):
         kind = 'Workshop'
     elif re.search(r'Conference|Forum|Symposium|论坛|大会', title, re.I):
         kind = 'Conference'
-    topics = ['research']
-    if ROBOT.search(label):
-        topics.append('robotics')
-    if CHIPS.search(label):
-        topics.append('chips')
+    topics = topics_for({"title": title, "titleZh": zh, "agenda": detail})
     return dict(title=title, titleZh=zh, city='sz', type=kind, url=url, host=host,
                 venue=venue, start=start.isoformat(), end=end.isoformat() if end else None,
                 topics=topics)

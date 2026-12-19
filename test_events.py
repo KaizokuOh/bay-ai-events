@@ -45,6 +45,19 @@ class ListingTests(unittest.TestCase):
         self.assertEqual(merged["languages"], original["languages"])
         self.assertEqual(merged["languageNote"], original["languageNote"])
 
+    def test_forum_permalink_duplicates_keep_different_dates(self):
+        for url, alt in [
+            ('https://www.szaicx.com/xhhd/27967.html', 'https://szaicx.com/xhhd/27967.html'),
+            ('https://events.waytoagi.com/events/e_bd3edfc0e4',
+             'https://events.waytoagi.com/events/ai-video-e_bd3edfc0e4'),
+        ]:
+            with self.subTest(url=url):
+                a = dict(EVENT, url=url)
+                b = dict(EVENT, title='Different translation', url=alt, summary='Hands-on workshop')
+                merged, = refresh.combine([a, b])
+                self.assertEqual(merged['summary'], b['summary'])
+                self.assertEqual(len(refresh.combine([a, dict(b, start='2027-01-16')])), 2)
+
     def test_utc_crosses_local_midnight(self):
         self.assertEqual(refresh.local("2027-01-01T17:15:00Z"), "2027-01-02T01:15:00+08:00")
         with self.assertRaises(ValueError):
@@ -84,7 +97,7 @@ class ListingTests(unittest.TestCase):
             row, = refresh.yats("sz")
         self.assertEqual(row["title"], title)
         self.assertEqual(row["type"], refresh.classify(title))
-        self.assertEqual(refresh.topics_for(row, "yat-sz"), ["robotics", "applied", "chips"])
+        self.assertEqual(refresh.topics_for(row, "yat-sz"), ["embodied", "chips"])
         for ref, (name, kind, summary) in refresh.NOTES.items():
             self.assertNotIn(name, refresh.TOPIC_PATTERNS, ref)
             self.assertIn(kind, {k for k, _ in refresh.TYPES} | {"Performance"}, ref)
@@ -105,12 +118,29 @@ class ListingTests(unittest.TestCase):
 class TopicAndCoverTests(unittest.TestCase):
     def test_multiple_topics_in_either_language(self):
         event = dict(EVENT, title="AI Research Seminar on Robotics", agenda="GPU clusters in data centres")
-        self.assertEqual(refresh.normalize(event, "test", NOW)["topics"], ["research", "robotics", "chips"])
+        self.assertEqual(refresh.normalize(event, "test", NOW)["topics"], ["embodied", "ml", "chips"])
         event = dict(EVENT, title="具身智能和人工智能研究", agenda="应用与芯片")
         record = refresh.normalize(event, "test", NOW)
-        self.assertEqual(record["topics"], ["research", "robotics", "applied", "chips"])
+        self.assertEqual(record["topics"], ["embodied", "ml", "chips"])
         self.assertNotIn("agenda", record)
         self.assertEqual(refresh.normalize(record, "test", NOW)["topics"], record["topics"])
+
+    def test_bilingual_fields_and_exclusive_others(self):
+        for name, expected in [
+            ("LLM-powered AI agents", ["llms", "agents"]),
+            ("大语言模型与智能体", ["llms", "agents"]),
+            ("機器視覺與具身智能", ["vision", "embodied"]),
+            ("AI4Science: virtual cells and drug discovery", ["science"]),
+            ("AI 制药与科学智能", ["science"]),
+            ("Reinforcement learning for robotics", ["embodied", "ml"]),
+            ("AI-powered medical imaging and computational pathology", ["vision", "science"]),
+            ("基于深度学习的芯片设计", ["ml", "chips"]),
+            ("AI networking and careers", ["other"]),
+            ("AI strategy", ["other"]),
+        ]:
+            self.assertEqual(refresh.topics_for({"title": name}, "test"), expected, name)
+        self.assertEqual(refresh.topics_for({"title": "Vision", "topics": ["other","vision"]}, "test"), ["vision"])
+        self.assertEqual(refresh.topics_for({"title": "NLP", "topics": ["applied"]}, "test"), ["llms"])
 
     def test_chips_requires_a_primary_topic_or_specific_programme(self):
         for title, agenda in [
@@ -135,10 +165,10 @@ class TopicAndCoverTests(unittest.TestCase):
                 self.assertIn("chips", refresh.topics_for(dict(title=title, agenda=agenda), "test"))
 
     def test_event_format_does_not_add_an_application_tag(self):
-        self.assertEqual(refresh.topics_for({"title": "AI Research Workshop"}, "test"), ["research"])
+        self.assertEqual(refresh.topics_for({"title": "AI Research Workshop"}, "test"), ["ml"])
         self.assertEqual(refresh.topics_for({"title": "AI Research Workshop on Robotics",
                                              "agenda": "Hands-on deployment for manufacturing."}, "test"),
-                         ["research", "robotics", "applied"])
+                         ["embodied", "ml"])
 
     def test_covers_match_post_and_media_host(self):
         for post in ["http://luma.com/demo", "https://luma.com.evil.example/demo",
@@ -176,7 +206,7 @@ class TopicAndCoverTests(unittest.TestCase):
             assert.match(listHeading('2027-01-02'), /2027/);
             const summit = {start:'2026-12-18',end:'2026-12-19'};
             const course = {start:'2026-12-11',end:'2027-01-10'};
-            const sat = {start:'2026-12-19T13:00:00+08:00',end:'2026-12-20',topics:['research','robotics']};
+            const sat = {start:'2026-12-19T13:00:00+08:00',end:'2026-12-20',topics:['ml','embodied']};
             for(const key of ['all','today','tomorrow','weekend','week','month','today','all']) {
                 state.date=key;
                 assert.equal(filtersApply(summit),false,key);
@@ -191,11 +221,11 @@ class TopicAndCoverTests(unittest.TestCase):
             assert.equal(matchesWindow('2026-12-26','week'),false);
             assert.equal(matchesWindow('2027-01-17','month'),true);
             assert.equal(matchesWindow('2027-01-18','month'),false);
-            for(const key of ['robotics','research','chips','applied']){
+            for(const key of ['embodied','ml','chips','other','llms','science','vision','agents']){
                 state.topics=[key];
                 assert.equal(filtersApply(sat),sat.topics.includes(key));
             }
-            state.topics=['chips','research'];
+            state.topics=['chips','ml'];
             assert.equal(filtersApply(sat),true);
             const bilingual={...sat,languages:['en','yue']};
             for(const key of ['en','yue']){
@@ -204,7 +234,7 @@ class TopicAndCoverTests(unittest.TestCase):
                 assert.equal(filtersApply(sat),false);
                 assert.equal(filtersApply({...sat,languages:['cmn']}),false);
                 assert.equal(filtersApply({...sat,languages:['en']}),key==='en');
-                assert.equal(filtersApply({...bilingual,topics:['applied']}),false);
+                assert.equal(filtersApply({...bilingual,topics:['other']}),false);
                 zh=!zh;
                 assert.equal(filtersApply(bilingual),true);
                 assert.equal(languageText(bilingual),zh?'英语和粤语':'English & Cantonese');
