@@ -89,7 +89,9 @@ def fields(item, event_id):
     # A live interpreter makes the event accessible in the second language.
     # Subtitles, slides, or help from staff do not establish this.
     note = item.get("languageNote")
-    if note in {code + "-interpretation" for code in spoken} and len(spoken) > 1:
+    if note == "en-support" and spoken == ["yue"]:
+        details["languageNote"] = note
+    elif note in {code + "-interpretation" for code in spoken} and len(spoken) > 1:
         details["languageNote"] = note
     elif match := INTERPRETATION.search(content):
         target = CODES[(match.group(1) or match.group(2)).lower()]

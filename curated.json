@@ -285,6 +285,28 @@
     "sourceUrl": "https://aieventnow.com/e/926be76764/"
   },
   {
+    "title": "Practical AI with Gemini and NotebookLM · First Session",
+    "titleZh": "AI 實戰課程：掌握 Gemini 應用之道（第二屆首課）",
+    "start": "2027-01-05T19:30:00+08:00",
+    "end": "2027-01-05T21:30:00+08:00",
+    "venue": "HKFYG Building, 21 Pak Fuk Road, North Point",
+    "venueZh": "香港北角百福道21號香港青年協會大廈",
+    "host": "HKFYG Leadership Institute",
+    "topics": [
+      "llms",
+      "agents"
+    ],
+    "fee": "HK$2,150",
+    "languageNote": "en-support",
+    "summary": "First of four Tuesday and Thursday evening classes on prompting, document research and building a Gemini assistant. Check the organizer’s page for early registration discounts.",
+    "url": "https://leadershipinstitute.hkfyg.org.hk/events/ai-gemini/",
+    "city": "hk",
+    "languages": [
+      "yue"
+    ],
+    "type": "Workshop"
+  },
+  {
     "title": "Vibe Coding Workshop",
     "city": "hk",
     "type": "Workshop",
@@ -561,6 +583,26 @@
     "fee": "Free"
   },
   {
+    "title": "Prompt Like a Pro · Microsoft Copilot and AI Agents",
+    "titleZh": "進階 Microsoft Copilot、AI 智能代理與商業內容創作",
+    "start": "2027-01-14T14:30:00+08:00",
+    "end": "2027-01-14T17:30:00+08:00",
+    "venue": "Chamber Theatre, 22/F, United Centre, Admiralty",
+    "host": "Hong Kong General Chamber of Commerce",
+    "topics": [
+      "llms",
+      "agents"
+    ],
+    "fee": "HK$900–1,100",
+    "summary": "Turn source material into a briefing and presentation with Copilot. Bring a laptop with chatbot access. The member fee is HK$900 and non-members pay HK$1,100.",
+    "url": "https://www.chamber.org.hk/en/event-details/W270114TD/prompt-like-a-pro-advanced-microsoft-copilot-ai-agents-and-business-content-creation",
+    "city": "hk",
+    "languages": [
+      "yue"
+    ],
+    "type": "Workshop"
+  },
+  {
     "title": "ICIGP 2027 · Image and Graphics Processing",
     "titleZh": "第十届图像与图形处理国际会议",
     "city": "sz",
@@ -775,6 +817,25 @@
     "languages": [
       "yue"
     ]
+  },
+  {
+    "title": "Practical AI for Healthcare Administration",
+    "titleZh": "醫療健康機構 AI 實戰班",
+    "start": "2027-01-20T14:30:00+08:00",
+    "end": "2027-01-20T17:30:00+08:00",
+    "venue": "1/F, HKPC Building, 78 Tat Chee Avenue, Kowloon Tong",
+    "venueZh": "九龍達之路78號生產力大樓一樓",
+    "host": "HKPC Academy",
+    "topics": [
+      "llms"
+    ],
+    "summary": "Practice drafting appointment reminders, patient information and administrative documents with human review. This workshop covers non-clinical tasks. HKPC confirms places by email.",
+    "url": "https://www.hkpcacademy.org/f0001427-itib-business-empowerment-%E9%86%AB%E7%99%82%E5%81%A5%E5%BA%B7%E6%A9%9F%E6%A7%8B-ai-%E5%AF%A6%E6%88%B0%E7%8F%AD/",
+    "city": "hk",
+    "languages": [
+      "yue"
+    ],
+    "type": "Workshop"
   },
   {
     "title": "AI and Data Science Winter Workshop 2027",

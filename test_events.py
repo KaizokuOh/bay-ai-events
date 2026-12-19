@@ -67,6 +67,14 @@ class ListingTests(unittest.TestCase):
         self.assertEqual(merged["languages"], original["languages"])
         self.assertEqual(merged["languageNote"], original["languageNote"])
 
+    def test_cantonese_with_english_support_keeps_its_qualifier(self):
+        original = dict(EVENT, languages=["yue"], languageNote="en-support")
+        row = refresh.normalize(original, "organizer", NOW)
+        self.assertEqual(row["languages"], ["yue"])
+        self.assertEqual(row["languageNote"], "en-support")
+        self.assertEqual(refresh.normalize(row, "organizer", NOW), row)
+        self.assertNotIn("languageNote", refresh.normalize(dict(original, languages=["en"]), "organizer", NOW))
+
     def test_forum_permalink_duplicates_keep_different_dates(self):
         for url, alt in [
             ('https://www.szaicx.com/xhhd/27967.html', 'https://szaicx.com/xhhd/27967.html'),
