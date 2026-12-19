@@ -33,6 +33,7 @@ NOTES = {
     "drmudu": ("Song of Life: An Interactive AI Concert", "Performance", "A live performance combining music with interactive AI at Tian’an Cloud Park."),
     "45w87n": ("AI Search & Brand Visibility", "Talk", "A closed-door discussion on how AI search engines select sources. Intended for brand and marketing teams."),
     "4xpjt7": ("WorkBuddy: AI Comic Creation Workshop", "Workshop", "Create a character and storyboard a scene with generative AI. Bring your laptop and set up your image and video tools in advance. Limited to 20 participants."),
+    "cqz78z": ["robotics", "applied", "chips"],  # AMD GPU architecture and ROCm lab track
     "3mvk09": ("AIRS 2026: AI & Robotics Conference", "Conference", "Academic and industry speakers discuss artificial intelligence and robotics at CUHK-Shenzhen. Admission is subject to approval."),
     "cjb5qw": ("AI Hardware Co-creation Salon", "Meetup", "Experiment with AI hardware in small groups, try out example projects and show what you build."),
     "d5v0ih": ("Feishu FDE Community Meetup", "Meetup", "An afternoon on AI workflows, hands-on accounts and FDE certification. Admission is subject to review."),
@@ -97,8 +98,8 @@ def classify(s):
     return next((name for name, pattern in TYPES if re.search(pattern, s, re.I)), "Meetup")
 
 
-# Use the agenda as evidence when available. Generic "AI hardware" covers
-# many products, so the infrastructure tag needs a specific chip/compute cue.
+# Bump this when topic rules change so an outage cannot revive old labels.
+TOPIC_VERSION = 2
 TOPIC_PATTERNS = {
     "research": re.compile(
         r"\b(?:ai research|ml research|research seminar|research workshop|research papers?|"
@@ -113,21 +114,37 @@ TOPIC_PATTERNS = {
         r"autonomous driving|autonomous vehicles?|physical ai|robot arm|drones?)\b|"
         r"机器人|機器人|机械臂|機械臂|具身智能|具身智慧|自动驾驶|自動駕駛|无人机|無人機", re.I),
     "applied": re.compile(
-        r"\b(?:applied ai|ai applications?|applications? of ai|hands.on|workshops?|hackathons?|"
-        r"deploy(?:ment|ing)|implementation|in practice|engineering|production|operations|"
-        r"healthcare|finance|marketing|manufacturing|supply chain|consumer|devices?|"
+        r"\b(?:applied ai|ai applications?|applications? of ai|hands[ -]on|hackathons?|on[ -]device ai|embedded machine learning|"
+        r"deploy(?:ment|ing)|implementation|in practice|production deployment|operational ai|"
+        r"healthcare|finance|marketing|manufacturing|supply chain|consumer products?|"
         r"wearables?|industry (?:applications?|sessions?)|startups?|business|coding|"
         r"ai agents?|automation|ai tools?|ai hardware|digital transformation|commercialization)\b|"
         r"应用|應用|实战|實戰|实践|實踐|落地|實作|创业|創業|电商|電商|产业化|產業化|商业化|商業化", re.I),
+    # In a headline these terms indicate a primary theme. In prose they can
+    # just be a tool, an exhibitor or a single pitch in a longer programme.
     "chips": re.compile(
-        r"\b(?:microchips?|chips?(?:ets?)?|semiconductors?|gpus?|npus?|tpus?|asics?|"
-        r"accelerator chips?|ai accelerators?|microcontrollers?|processors?|compute clusters?|"
-        r"data[\s-]?cent(?:er|re)s?|high.performance computing|ai infrastructure|computing power|"
-        r"ai compute|cloud infrastructure|server racks?|on.device ai|embedded systems)\b|"
-        r"芯片|晶片|晶圆|晶圓|半导体|半導體|数据中心|數據中心|資料中心|算力|智算|处理器|處理器|服务器集群|伺服器叢集", re.I),
+        r"\b(?:microchips?|chip(?:set|let)?s?|semiconductors?|gpus?|npus?|tpus?|asics?|"
+        r"ai accelerators?|microcontrollers?|integrated circuits?|silicon photonics|"
+        r"data[ -]?cent(?:er|re)s?|server farms?|processor architecture)\b|"
+        r"芯片|晶片|晶圆|晶圓|半导体|半導體|集成电路|積體電路|数据中心|數據中心|資料中心|"
+        r"算力中心|智算中心|处理器架构|處理器架構", re.I),
 }
+
+# Descriptions need a specific technical topic or a dedicated session.
+CHIP_PROGRAMME = re.compile(
+    r"\b(?:chip(?:let)?|semiconductor|processor|asic|gpu|npu|tpu|accelerator|integrated circuit)[ -]"
+    r"(?:design|architecture|fabrication|packaging|manufacturing|lithography|verification|programming|clusters?)\b|"
+    r"\bdata[ -]?cent(?:er|re)(?:s? (?:cooling|power|infrastructure|operations|networking|construction|design|efficiency)|"
+    r" liquid cooling)\b|"
+    r"\b(?:track|workshop|session|tutorial|focus(?:es|ed)?) (?:on|dedicated to) (?:ai |the )?"
+    r"(?:chips?|semiconductors?|data[ -]?cent(?:er|re)s?|gpus?|asics?)\b|"
+    r"(?:芯片|晶片|半导体|半導體|处理器|處理器|GPU|NPU|ASIC)(?:设计|設計|架构|架構|制造|製造|封装|封裝|集群|叢集)|"
+    r"(?:数据中心|數據中心|資料中心|智算中心)(?:液冷|散热|散熱|建设|建設|供电|供電|运维|運維)|"
+    r"(?:聚焦|专场|專場|专题|專題)(?:AI|人工智能)?(?:芯片|晶片|半导体|半導體|数据中心|數據中心|資料中心)", re.I)
+
 # For listings where the headline alone misses the programme's focus.
 REVIEWED = {
+    "cqz78z": ["robotics", "applied", "chips"],  # AMD GPU architecture and ROCm lab track
     "3mvk09": ["research", "robotics"],
     "29rr74": ["research"],
     "cg4mhl": ["robotics", "applied"],
@@ -146,8 +163,16 @@ def topics_for(item, feed):
         if cached:
             return cached
     names = " ".join(text(item.get(k)) for k in ("title", "titleZh"))
-    content = names + " " + text(item.get("summary")) + " " + text(item.get("agenda"))
-    matched = {key for key, pattern in TOPIC_PATTERNS.items() if pattern.search(content)}
+    description = " ".join(text(item.get(k)) for k in ("summary", "agenda")).strip()
+    content = names + " " + description
+    matched = {key for key, pattern in TOPIC_PATTERNS.items()
+               if key != "chips" and pattern.search(content)}
+    # Some feeds supply just a short subject list instead of prose.
+    chip = TOPIC_PATTERNS["chips"]
+    subjects = re.split(r"\s*(?:与|與|和|及|&|\band\b)\s*", description, flags=re.I)
+    brief = len(description) <= 45 and len(subjects) <= 2 and not re.search(r"[,，。;；:：、.]", description)
+    if chip.search(names) or CHIP_PROGRAMME.search(description) or (brief and any(chip.fullmatch(s) for s in subjects)):
+        matched.add("chips")
     if feed == "hkust" or re.search(r"AI research|optimization, statistics|language production|大模型研究", names, re.I):
         matched.add("research")
     if feed == "hkstp":
@@ -345,7 +370,11 @@ def refresh(now, path=FILE, providers=None):
                 status[name] = {"checked": checked, "ok": False}
                 if checked and datetime.fromisoformat(checked) >= now - timedelta(days=7):
                     for olditem in old.get("events", []):
-                        if olditem.get("feed") == name and (cached := normalize(olditem, name, now)):
+                        if olditem.get("feed") != name:
+                            continue
+                        if old.get("topicVersion") != TOPIC_VERSION:
+                            olditem = dict(olditem, topics=None)
+                        if cached := normalize(olditem, name, now):
                             rows.append(cached)
     if not any(s["ok"] for s in status.values()):
         raise RuntimeError("All feeds failed. Retaining the existing publication.")
@@ -362,7 +391,7 @@ def refresh(now, path=FILE, providers=None):
             print(f"{sum(bool(e.get('cover')) for e in final)} matching event covers")
         except Exception as exc:
             logging.warning("Cover lookup unavailable (%s). Topic photos will be used.", type(exc).__name__)
-    record = dict(updated=now.isoformat(), sources=status, events=final)
+    record = dict(updated=now.isoformat(), topicVersion=TOPIC_VERSION, sources=status, events=final)
     tmp = path.with_suffix(".tmp")
     tmp.write_text(json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf8")
     tmp.replace(path)

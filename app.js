@@ -88,6 +88,7 @@ function navigation(){
   $('glass').innerHTML=icon('search');
   $('search').placeholder=t('Search events, topics, or venues','搜索活动、主题或地点');
   $('search').ariaLabel=$('search').placeholder;
+  if($('contactRole'))$('contactRole').textContent=t('BioAI PhD Student @ CUHK-SZ','香港中文大学（深圳）生物人工智能博士生');
   $('foot').innerHTML=`<span>${t('All times are local (UTC+8).','所有时间均为当地时间（UTC+8）。')} · ${t('Listings include','部分活动来自')} ${external('https://yatslist.com/',"Yat’s List (yatslist.com)")}</span><button data-info>${icon('info')}${t('Sources & updates','来源与更新')}</button>`;
 }
 function select(key,sym,options){
@@ -102,8 +103,8 @@ function topicsFor(e){
   const text=[e.title,e.titleZh,e.summary].join(' '), topics=[];
   if(/academi|ai research|optimization|research seminar|language production|机器学习|学术|研究论坛/i.test(text)||e.feed==='hkust')topics.push('research');
   if(/robot|embodied|机器人|機器人|具身/i.test(text))topics.push('robotics');
-  if(/chip|semiconductor|data cent|computing power|芯片|数据中心|算力/i.test(text))topics.push('chips');
-  if(!topics.length||/industry|engineering|workshop|commercial|hands.on|business|应用|應用/i.test(text))topics.push('applied');
+  if(/\b(?:microchips?|chip(?:set|let)?s?|semiconductors?|gpus?|tpus?|npus?|asics?|ai accelerators?|data[ -]?cent(?:er|re)s?)\b|芯片|晶片|半导体|半導體|数据中心|數據中心|資料中心|智算中心/i.test([e.title,e.titleZh].join(' ')))topics.push('chips');
+  if(!topics.length||/commercial|hands[ -]on|business|应用|應用/i.test(text))topics.push('applied');
   return topics;
 }
 function topicSelector(){
@@ -347,7 +348,7 @@ function details(e,n){
     <div class="actions">
     ${external(e.url||link,e.url&&e.sourceUrl?t('Registration','报名信息'):t('Event website','活动官网'),'action primary')}
     <button class="action" data-ics>${icon('add')}${t('Add to calendar','添加到日历')}</button>${saveButton(e,true)}</div>
-    <p class="hint">${t('Confirm admission, price and venue with the organizer before you go.','请在出发前向主办方确认入场资格、票价和地点。')}</p></div>`);
+    </div>`);
 }
 function sources(){
   selected=null;

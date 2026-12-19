@@ -120,7 +120,12 @@ h3{font-size:1.25rem;line-height:1.28;letter-spacing:-.027em;font-weight:720;mar
 .empty p{color:var(--sub);margin:10px 0 23px}
 .empty button{margin:auto}
 footer{background:#f8fafd;border-top:1px solid #e8ecf2}
-.foot{padding-block:25px;color:var(--sub);font-size:.875rem;flex-wrap:wrap}
+.contact{display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;padding-block:25px 21px;color:var(--sub);font-size:.93rem;font-style:normal;border-bottom:1px solid #e1e7f0}
+.contact strong{display:block;font-size:1.07rem;font-weight:690;letter-spacing:-.02em;color:var(--ink);margin-bottom:2px}
+.contact a{display:inline-flex;gap:8px;align-items:center;font-weight:560;overflow-wrap:anywhere}
+.contact svg{width:18px;height:18px}
+@media(max-width:670px){.contact{flex-direction:column;text-align:center;justify-content:center}}
+.foot{padding-block:19px;color:var(--sub);font-size:.875rem;flex-wrap:wrap}
 .foot button{gap:7px;color:var(--blue)}
 .foot svg{width:17px}
 dialog{border:0;border-radius:21px;color:var(--ink);width:min(565px,94vw);padding:0;max-height:90dvh;overscroll-behavior:contain;box-shadow:0 14px 60px #04184542}

@@ -73,6 +73,34 @@ class TopicAndCoverTests(unittest.TestCase):
         self.assertNotIn("agenda", record)
         self.assertEqual(refresh.normalize(record, "test", NOW)["topics"], record["topics"])
 
+    def test_chips_requires_a_primary_topic_or_specific_programme(self):
+        for title, agenda in [
+            ("EMC² — Embedded Systems, Mobile Communication and Computing",
+             "Topics include embedded systems, sensors, communications and robotics."),
+            ("Robotics Roadshow", "Six pitches include robots, medical-chip systems and a PCB model."),
+            ("AI Hackathon", "Bring a laptop with a GPU for on-device AI."),
+            ("Cloud infrastructure and AI compute", "Computing power, high-performance computing and AI infrastructure."),
+            ("嵌入式系统与移动通信", "移动设备、算力、人工智能应用和机器人"),
+        ]:
+            with self.subTest(title=title):
+                self.assertNotIn("chips", refresh.topics_for(dict(title=title, agenda=agenda), "assistant"))
+        for title, agenda in [
+            ("Semiconductor Asia AI Summit", ""),
+            ("Data Centre Liquid Cooling Expo", ""),
+            ("AI 硬件论坛", "芯片设计与机器人应用"),
+            ("AI hardware forum", "A workshop on GPU architecture and programming."),
+            ("AI infrastructure", "A dedicated track on data centers."),
+            ("AI 算力与數據中心", ""),
+        ]:
+            with self.subTest(title=title):
+                self.assertIn("chips", refresh.topics_for(dict(title=title, agenda=agenda), "test"))
+
+    def test_event_format_does_not_add_an_application_tag(self):
+        self.assertEqual(refresh.topics_for({"title": "AI Research Workshop"}, "test"), ["research"])
+        self.assertEqual(refresh.topics_for({"title": "AI Research Workshop on Robotics",
+                                             "agenda": "Hands-on deployment for manufacturing."}, "test"),
+                         ["research", "robotics", "applied"])
+
     def test_covers_match_post_and_media_host(self):
         for post in ["http://luma.com/demo", "https://luma.com.evil.example/demo",
                      "https://luma.com/demo?token=private", "https://example.com/demo"]:
@@ -146,6 +174,18 @@ class PublicationTests(unittest.TestCase):
                 saved = json.loads(self.path.read_text())
                 self.assertEqual(sorted(e["city"] for e in saved["events"]), cities)
                 self.assertEqual(saved["sources"]["sz"], {"checked": NOW.isoformat(), "ok": False})
+
+    def test_outage_does_not_restore_obsolete_chip_tags(self):
+        record = json.loads(self.path.read_text())
+        record.pop("topicVersion")
+        for item in record["events"]:
+            item.update(title="Embedded Systems and Mobile Computing", topics=["chips"])
+        self.path.write_text(json.dumps(record))
+        with self.assertLogs(level="WARNING"):
+            refresh.refresh(NOW, self.path, {"sz": self.failed, "hk": lambda: [dict(EVENT, city="hk")]})
+        cached = json.loads(self.path.read_text())
+        self.assertEqual(cached["topicVersion"], refresh.TOPIC_VERSION)
+        self.assertTrue(all("chips" not in e["topics"] for e in cached["events"]))
 
     def test_total_outage_preserves_last_publication(self):
         old = self.path.read_bytes()
