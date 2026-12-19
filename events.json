@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-19T20:44:44+08:00",
+  "updated": "2026-12-19T20:46:15+08:00",
   "topicVersion": 2,
   "sources": {
     "hkust": {
-      "checked": "2026-12-19T20:44:44+08:00",
+      "checked": "2026-12-19T20:46:15+08:00",
       "ok": true
     },
     "hkstp": {
-      "checked": "2026-12-19T20:44:44+08:00",
+      "checked": "2026-12-19T20:46:15+08:00",
       "ok": true
     },
     "yat-sz": {
-      "checked": "2026-12-19T20:44:44+08:00",
+      "checked": "2026-12-19T20:46:15+08:00",
       "ok": true
     },
     "yat-hk": {
-      "checked": "2026-12-19T20:44:44+08:00",
+      "checked": "2026-12-19T20:46:15+08:00",
       "ok": true
     },
     "assistant": {
-      "checked": "2026-12-19T20:44:44+08:00",
+      "checked": "2026-12-19T20:46:15+08:00",
       "ok": true
     },
     "gm": {
-      "checked": "2026-12-19T20:44:44+08:00",
+      "checked": "2026-12-19T20:46:15+08:00",
       "ok": true
     },
     "hkust-calendar": {
-      "checked": "2026-12-19T20:44:44+08:00",
+      "checked": "2026-12-19T20:46:15+08:00",
       "ok": true,
       "label": "HKUST University Event Calendar",
       "page": "https://calendar.hkust.edu.hk/events/new"
     },
     "cuhk-cse": {
-      "checked": "2026-12-19T20:44:44+08:00",
+      "checked": "2026-12-19T20:46:15+08:00",
       "ok": true,
       "label": "CUHK Computer Science & Engineering",
       "page": "https://www.cse.cuhk.edu.hk/all-events/"
     },
     "hku-cs": {
-      "checked": "2026-12-19T20:44:44+08:00",
+      "checked": "2026-12-19T20:46:15+08:00",
       "ok": true,
       "label": "HKU Computer Science",
       "page": "https://www.cs.hku.hk/events/"
@@ -57,19 +57,19 @@
       "page": "https://sds.cuhk.edu.cn/en/taxonomy/term/298"
     },
     "slai": {
-      "checked": "2026-12-19T20:44:44+08:00",
+      "checked": "2026-12-19T20:46:15+08:00",
       "ok": true,
       "label": "Shenzhen Loop Area Institute",
       "page": "https://www.slai.edu.cn/zh-hans/taxonomy/term/184"
     },
     "sustech": {
-      "checked": "2026-12-19T20:44:44+08:00",
+      "checked": "2026-12-19T20:46:15+08:00",
       "ok": true,
       "label": "Southern University of Science and Technology",
       "page": "https://www.sustech.edu.cn/en/events.html"
     },
     "astri": {
-      "checked": "2026-12-19T20:44:44+08:00",
+      "checked": "2026-12-19T20:46:15+08:00",
       "ok": true,
       "label": "Hong Kong ASTRI",
       "page": "https://www.astri.org/en/news/events"
@@ -81,43 +81,43 @@
       "page": "https://www.eventbrite.hk/d/hong-kong-sar--hong-kong/artificial-intelligence/"
     },
     "luma-hk": {
-      "checked": "2026-12-19T20:44:44+08:00",
+      "checked": "2026-12-19T20:46:15+08:00",
       "ok": true,
       "label": "Luma · Hong Kong AI and tech",
       "page": "https://luma.com/discover/hongkong/ai"
     },
     "luma-sz": {
-      "checked": "2026-12-19T20:44:44+08:00",
+      "checked": "2026-12-19T20:46:15+08:00",
       "ok": true,
       "label": "Luma · Shenzhen builders and robotics",
       "page": "https://luma.com/siah"
     },
     "luma-community": {
-      "checked": "2026-12-19T20:44:44+08:00",
+      "checked": "2026-12-19T20:46:15+08:00",
       "ok": true,
       "label": "Luma · AI communities and startups",
       "page": "https://luma.com/startupshk"
     },
     "aen-sz": {
-      "checked": "2026-12-19T20:44:44+08:00",
+      "checked": "2026-12-19T20:46:15+08:00",
       "ok": true,
       "label": "AIEventNow · Shenzhen",
       "page": "https://aieventnow.com/city/shenzhen/"
     },
     "aen-hk": {
-      "checked": "2026-12-19T20:44:44+08:00",
+      "checked": "2026-12-19T20:46:15+08:00",
       "ok": true,
       "label": "AIEventNow · Hong Kong",
       "page": "https://aieventnow.com/city/hongkong/"
     },
     "lianpu": {
-      "checked": "2026-12-19T20:44:44+08:00",
+      "checked": "2026-12-19T20:46:15+08:00",
       "ok": true,
       "label": "Lianpu · Shenzhen AI",
       "page": "https://lianpu.com/topics/shenzhen-ai"
     },
     "szmeetups": {
-      "checked": "2026-12-19T20:44:44+08:00",
+      "checked": "2026-12-19T20:46:15+08:00",
       "ok": true,
       "label": "SZMeetups · Tech & Startups",
       "page": "https://szmeetups.com/meetups/tech-and-startups"
@@ -529,26 +529,6 @@
       "id": "7af06a284bb0ab"
     },
     {
-      "title": "Huanlema OPC × Yingqing AI Joint Hands-on Salon: Easy Automated Customer Acquisition with Yingqing AI",
-      "titleZh": "欢乐马OPC × 影擎AI 联合实战沙龙：影擎AI·轻松自动获客实战沙龙",
-      "venue": "Huanlema, 5I, 5/F, Yongjingyuan, Senwei Building, Luohu (Wenjin Station, Line 9, Exit A)",
-      "venueZh": "罗湖森威大厦雍景园5楼5I欢乐马（9号线文锦站A出口）",
-      "host": "Huanlema OPC / Yingqing AI",
-      "type": "Workshop",
-      "city": "sz",
-      "feeZh": "票价见官方页",
-      "ref": "bs6gy3",
-      "sourceUrl": "https://yatslist.com/e/bs6gy3/?ref=agent",
-      "url": "https://yatslist.com/e/bs6gy3/",
-      "start": "2026-12-20T14:30:00+08:00",
-      "end": "2026-12-20T17:00:00+08:00",
-      "feed": "yat-sz",
-      "topics": [
-        "applied"
-      ],
-      "id": "a495c16683c228"
-    },
-    {
       "title": "Shenzhen Hands-On Robot Duck Assembly — Offline Exchange Salon",
       "titleZh": "深圳徒手装小黄鸭-线下交流沙龙",
       "venue": "Shenzhen Science Park",
@@ -611,7 +591,10 @@
       "topics": [
         "research"
       ],
-      "id": "14631d28459b65"
+      "id": "14631d28459b65",
+      "languages": [
+        "en"
+      ]
     },
     {
       "title": "Thesis defense · Reinforcement Learning for Transit Route Network Design",
@@ -627,7 +610,10 @@
       "topics": [
         "research"
       ],
-      "id": "3a74e66e9651c7"
+      "id": "3a74e66e9651c7",
+      "languages": [
+        "en"
+      ]
     },
     {
       "title": "Thesis defense · Towards Unified 3D Scene Understanding and Generation",
@@ -643,7 +629,10 @@
       "topics": [
         "research"
       ],
-      "id": "c8ada1d99f58ea"
+      "id": "c8ada1d99f58ea",
+      "languages": [
+        "en"
+      ]
     },
     {
       "title": "Thesis defense · Generative and Foundation Models for Generalizable and Accessible Computational Pathology",
@@ -660,7 +649,10 @@
         "research",
         "applied"
       ],
-      "id": "5b9625ff3f9c2f"
+      "id": "5b9625ff3f9c2f",
+      "languages": [
+        "en"
+      ]
     },
     {
       "title": "Sci-Tech China: AI & Robotics Roadshow",
@@ -717,7 +709,10 @@
       "topics": [
         "research"
       ],
-      "id": "682df57086249d"
+      "id": "682df57086249d",
+      "languages": [
+        "en"
+      ]
     },
     {
       "title": "AIGC Video Production Christmas Gala",
@@ -740,6 +735,9 @@
         "applied"
       ],
       "id": "663daa00e04a16",
+      "languages": [
+        "yue"
+      ],
       "cover": "https://images.lumacdn.com/uploads/eb/b120a9a0-df75-4d3a-b2cc-06bd86039944.png",
       "coverSource": "https://luma.com/f5lgk9u4"
     },
@@ -919,6 +917,10 @@
         "applied"
       ],
       "id": "f4fd75c69e5b6b",
+      "languages": [
+        "yue"
+      ],
+      "languageNote": "en-support",
       "cover": "https://images.lumacdn.com/uploads/w7/cbce5e18-6be5-4988-8c9c-9554795f9a15.png",
       "coverSource": "https://luma.com/tdk8v932",
       "summary": "The organizer reviews registrations.",
@@ -1071,7 +1073,10 @@
       "topics": [
         "research"
       ],
-      "id": "9f364166d0a98a"
+      "id": "9f364166d0a98a",
+      "languages": [
+        "en"
+      ]
     },
     {
       "city": "sz",
@@ -2303,6 +2308,9 @@
         "applied"
       ],
       "id": "a48a4fefe5c454",
+      "languages": [
+        "en"
+      ],
       "cover": "https://szmeetups.com/r2/m/cf/cf380e961a0abcf195757f8e51d4eaf3a1db271ecfdf2e624d14ae672b86d6b1/orig.jpg",
       "coverSource": "https://szmeetups.com/events/teach-each-other-ai-meetup"
     },
@@ -2396,29 +2404,6 @@
       "coverSource": "https://luma.com/oo1hvfx9"
     },
     {
-      "title": "AI Workplace Survival - January 2027",
-      "titleZh": "AI 職場求生術 - 27年1月",
-      "venue": "Chung Kiu Commercial Building, Mong Kok (floor/room emailed after approval)",
-      "venueZh": "旺角中侨商业大厦（详细楼层报名后电邮）",
-      "host": "Patrick Leung · Rex chan",
-      "type": "Meetup",
-      "city": "hk",
-      "fee": "Free",
-      "feeZh": "免费",
-      "ref": "9la0r0",
-      "sourceUrl": "https://yatslist.com/hkevents/e/9la0r0/?ref=agent",
-      "url": "https://luma.com/66b3k49z",
-      "start": "2027-01-05T19:30:00+08:00",
-      "end": "2027-01-05T21:00:00+08:00",
-      "feed": "yat-hk",
-      "topics": [
-        "applied"
-      ],
-      "id": "0790ca032dfd35",
-      "cover": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/uploads/xl/a0c14bd1-d8ce-494f-bf96-aab2fb516e7d.png",
-      "coverSource": "https://luma.com/66b3k49z"
-    },
-    {
       "title": "Language Production in the Age of Multilingualism and Generative AI",
       "city": "hk",
       "venue": "LI-3505, City University of Hong Kong, Kowloon Tong",
@@ -2471,6 +2456,9 @@
         "applied"
       ],
       "id": "c6e1cdbb67ce46",
+      "languages": [
+        "en"
+      ],
       "cover": "https://aiforall.hkstp.org/assets/img/microsoft-copilot-banner.jpg?v=20261209b",
       "coverSource": "https://aiforall.hkstp.org/Master_Microsoft_copilot.html"
     },
@@ -2550,7 +2538,11 @@
       "topics": [
         "robotics"
       ],
-      "id": "2210677d1713ba"
+      "id": "2210677d1713ba",
+      "languages": [
+        "en"
+      ],
+      "languageNote": "en-talks"
     },
     {
       "city": "sz",
@@ -2986,7 +2978,10 @@
       "topics": [
         "applied"
       ],
-      "id": "48899df12f7399"
+      "id": "48899df12f7399",
+      "languages": [
+        "yue"
+      ]
     },
     {
       "title": "2nd New Leasing, New Economy Conference — Everything Can Be Leased: Empowering Enterprises",
@@ -3027,6 +3022,9 @@
         "research"
       ],
       "id": "31326fbec79d45",
+      "languages": [
+        "en"
+      ],
       "summary": "A joint research seminar with Tinglong Dai on AI and supply chain planning. Check university access requirements before attending."
     },
     {
@@ -3281,6 +3279,9 @@
         "applied"
       ],
       "id": "d36d58c4af3acf",
+      "languages": [
+        "en"
+      ],
       "cover": "https://aiforall.hkstp.org/assets/img/understudio-ai-native-banner.jpg?v=20261209b",
       "coverSource": "https://aiforall.hkstp.org/Understudio_Build_AI_Native_company.html"
     },
@@ -3368,6 +3369,11 @@
         "applied"
       ],
       "id": "a667d4ceca2e48",
+      "languages": [
+        "cmn",
+        "en"
+      ],
+      "languageNote": "en-interpretation",
       "cover": "https://images.lumacdn.com/uploads/wx/8f0d459f-3f6b-45af-ba25-12341be80a97.png",
       "coverSource": "https://luma.com/zpojtwy1"
     },
@@ -3401,6 +3407,9 @@
         "applied"
       ],
       "id": "e33e68069a610d",
+      "languages": [
+        "en"
+      ],
       "cover": "https://aiforall.hkstp.org/assets/img/build-ai-assistant-banner.jpg?v=20261209b",
       "coverSource": "https://aiforall.hkstp.org/Build_your_AI_assistant.html"
     },
@@ -3435,6 +3444,9 @@
         "applied"
       ],
       "id": "fb086001691432",
+      "languages": [
+        "en"
+      ],
       "cover": "https://aiforall.hkstp.org/assets/img/tencent-fde-banner.jpg?v=20261209b",
       "coverSource": "https://aiforall.hkstp.org/Tencent_FDE_Foundation.html"
     },
@@ -3551,6 +3563,9 @@
         "applied"
       ],
       "id": "029e4c5ec2753d",
+      "languages": [
+        "en"
+      ],
       "cover": "https://aiforall.hkstp.org/assets/img/unitree-edu-robot-banner.jpg?v=20261209b",
       "coverSource": "https://aiforall.hkstp.org/Unitree_EDU_Robot_Secondary_Development.html"
     },
@@ -3568,7 +3583,10 @@
       "topics": [
         "research"
       ],
-      "id": "385488960b57de"
+      "id": "385488960b57de",
+      "languages": [
+        "en"
+      ]
     },
     {
       "title": "2027 Insights at the Speed of AI",
@@ -3603,7 +3621,10 @@
       "topics": [
         "research"
       ],
-      "id": "c07850c1e0563a"
+      "id": "c07850c1e0563a",
+      "languages": [
+        "en"
+      ]
     },
     {
       "title": "InnoX Embodied Intelligence Camp",
