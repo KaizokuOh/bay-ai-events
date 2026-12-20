@@ -16,6 +16,35 @@
     "summary": "A practical event for SMEs on deploying AI agents, data-driven decisions, generative-engine optimization and workflow automation across business functions."
   },
   {
+    "title": "When AI Tells a Joke · How Socially Intelligent AI Shapes Public Engagement",
+    "city": "hk",
+    "type": "Talk",
+    "venue": "KK 301, K. K. Leung Building, The University of Hong Kong",
+    "start": "2027-01-07T10:30:00+08:00",
+    "end": "2027-01-07T12:00:00+08:00",
+    "url": "https://www.hkubs.hku.hk/event/when-ai-tells-a-joke-how-socially-intelligent-ai-shapes-user-engagement-in-public-conversations/",
+    "topics": [
+      "research",
+      "applied"
+    ],
+    "host": "HKU Business School",
+    "summary": "Professor Jie Tang presents research on how socially intelligent AI affects user engagement in public conversations."
+  },
+  {
+    "title": "Creating an Interactive Virtual World · From Visual Generative Models to Recursive Agentic Generation",
+    "city": "hk",
+    "type": "Talk",
+    "venue": "Tam Wing Fan Innovation Wing Two, Main Campus, The University of Hong Kong",
+    "start": "2027-01-07T11:00:00+08:00",
+    "end": "2027-01-07T12:00:00+08:00",
+    "url": "https://datascience.hku.hk/news-and-events/",
+    "topics": [
+      "research"
+    ],
+    "host": "HKU Musketeers Foundation Institute of Data Science",
+    "summary": "Professor Xihui Liu discusses visual generative models and recursive agentic generation for interactive virtual worlds."
+  },
+  {
     "title": "Weirding AI · The Model as Medium",
     "city": "hk",
     "type": "Workshop",
@@ -42,6 +71,37 @@
     ],
     "host": "CUHK Research Institute for the Humanities",
     "summary": "Halim Madi performs a 20-minute work of interactive computer theatre followed by conversation; audience input helps shape the piece."
+  },
+  {
+    "title": "Will AI Supercharge or Supersede Operations Research? · OR/MS at an Inflection Point",
+    "city": "hk",
+    "type": "Talk",
+    "venue": "KK 301, K. K. Leung Building, The University of Hong Kong",
+    "start": "2027-01-14T14:00:00+08:00",
+    "end": "2027-01-14T15:30:00+08:00",
+    "url": "https://www.hkubs.hku.hk/event/will-ai-supercharge-or-supersede-operations-research-or-ms-at-an-inflection-point/",
+    "topics": [
+      "research",
+      "applied"
+    ],
+    "host": "HKU Business School",
+    "summary": "Professor Tinglong Dai examines generative and agentic AI in operations research, supply-chain planning, verification and safety."
+  },
+  {
+    "title": "5th Greater Bay Area Big Data and AI Conference",
+    "titleZh": "第五届大湾区大数据与人工智能大会暨广东省计算机学会、深圳市计算机学会2026年学术年会",
+    "city": "sz",
+    "type": "Conference",
+    "venue": "Shenzhen University Yuehai Campus, 3688 Nanhai Avenue, Nanshan",
+    "start": "2027-01-15",
+    "end": "2027-01-17",
+    "url": "https://www.szccf.org.cn/?p=8318",
+    "topics": [
+      "research",
+      "applied"
+    ],
+    "host": "Shenzhen University and Guangdong Computer Society",
+    "summary": "A research conference with invited talks and parallel sessions on big data, artificial intelligence, computer science and intelligent applications."
   },
   {
     "title": "IAPR/IEEE Winter School on Biometrics 2027",
