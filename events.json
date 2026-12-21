@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-21T07:25:58+08:00",
+  "updated": "2026-12-21T14:21:46+08:00",
   "topicVersion": 4,
   "sources": {
     "hkust": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true
     },
     "hkstp": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true
     },
     "yat-sz": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true
     },
     "yat-hk": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true
     },
     "assistant": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true
     },
     "gm": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true
     },
     "hkust-calendar": {
-      "checked": "2026-12-20T13:40:54+08:00",
-      "ok": false,
+      "checked": "2026-12-21T14:21:46+08:00",
+      "ok": true,
       "label": "HKUST University Event Calendar",
       "page": "https://calendar.hkust.edu.hk/events/new"
     },
     "cuhk-cse": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "CUHK Computer Science & Engineering",
       "page": "https://www.cse.cuhk.edu.hk/all-events/"
     },
     "hku-cs": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "HKU Computer Science",
       "page": "https://www.cs.hku.hk/events/"
@@ -57,19 +57,19 @@
       "page": "https://sds.cuhk.edu.cn/en/taxonomy/term/298"
     },
     "slai": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "Shenzhen Loop Area Institute",
       "page": "https://www.slai.edu.cn/zh-hans/taxonomy/term/184"
     },
     "sustech": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "Southern University of Science and Technology",
       "page": "https://www.sustech.edu.cn/en/events.html"
     },
     "astri": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "Hong Kong ASTRI",
       "page": "https://www.astri.org/en/news/events"
@@ -81,103 +81,103 @@
       "page": "https://www.eventbrite.hk/d/hong-kong-sar--hong-kong/artificial-intelligence/"
     },
     "luma-hk": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "Luma · Hong Kong AI and tech",
       "page": "https://luma.com/discover/hongkong/ai"
     },
     "luma-sz": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "Luma · Shenzhen builders and robotics",
       "page": "https://luma.com/siah"
     },
     "luma-community": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "Luma · AI communities and startups",
       "page": "https://luma.com/startupshk"
     },
     "aen-sz": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "AIEventNow · Shenzhen",
       "page": "https://aieventnow.com/city/shenzhen/"
     },
     "aen-hk": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "AIEventNow · Hong Kong",
       "page": "https://aieventnow.com/city/hongkong/"
     },
     "lianpu": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "Lianpu · Shenzhen AI",
       "page": "https://lianpu.com/topics/shenzhen-ai"
     },
     "szmeetups": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "SZMeetups · Tech & Startups",
       "page": "https://szmeetups.com/meetups/tech-and-startups"
     },
     "polyu-comp": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "PolyU Computing",
       "page": "https://www.polyu.edu.hk/comp/news-and-events/research-seminars-and-conferences/"
     },
     "polyu-eee": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "PolyU Electrical & Electronic Engineering",
       "page": "https://www.polyu.edu.hk/eee/news-and-events/events/"
     },
     "polyu-ise": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "PolyU Industrial & Systems Engineering",
       "page": "https://www.polyu.edu.hk/ise/news-and-events/event-listing/"
     },
     "cityu-cs": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "CityUHK Computer Science",
       "page": "https://www.cs.cityu.edu.hk/en/events/cs-seminars/recent-cs-colloquiums"
     },
     "cityu-ds": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "CityUHK Data Science",
       "page": "https://www.ds.cityu.edu.hk/en/news-event/seminars/seminar-schedule"
     },
     "hku-lawtech": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "HKU Law Tech",
       "page": "https://www.lawtech.hku.hk/event/"
     },
     "wqai": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "GBA AI Calendar",
       "page": "https://wqai.ltd/calendar/"
     },
     "waytoagi": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "WaytoAGI Events",
       "page": "https://events.waytoagi.com/events"
     },
     "sustech-stat": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "SUSTech Statistics · Invited talks",
       "page": "https://stat-ds.sustech.edu.cn/portal/list/seminar"
     },
     "sustech-colloquium": {
-      "checked": "2026-12-21T07:25:58+08:00",
+      "checked": "2026-12-21T14:21:46+08:00",
       "ok": true,
       "label": "SUSTech Statistics · Colloquia",
       "page": "https://stat-ds.sustech.edu.cn/portal/list/ssScience"
@@ -259,65 +259,6 @@
       "languageInferred": true,
       "cover": "https://aieventnow.com/covers/4d0770287f2b.jpg",
       "coverSource": "https://aieventnow.com/e/d951f443df/"
-    },
-    {
-      "title": "Thesis defense · From Language and Vision to Actions: Tool Planning, Integration, and Scaling in Multimodal Agents",
-      "city": "hk",
-      "venue": "Room 2129A (Lift 19/22), 2/F Academic Building, HKUST",
-      "host": "HKUST",
-      "type": "Talk",
-      "summary": "University thesis defense. Check with the department about visitor access before travelling.",
-      "url": "https://calendar.hkust.edu.hk/events/phd-computer-science-engg-language-and-vision-actions-tool-planning-integration-and-scaling",
-      "start": "2026-12-21T10:00:00+08:00",
-      "end": "2026-12-21T13:00:00+08:00",
-      "feed": "hkust-calendar",
-      "topics": [
-        "agents",
-        "vision"
-      ],
-      "id": "14631d28459b65",
-      "languages": [
-        "en"
-      ]
-    },
-    {
-      "title": "Thesis defense · Reinforcement Learning for Transit Route Network Design",
-      "city": "hk",
-      "venue": "Room 3574 (Lifts 27 & 28), 3/F Academic Building, HKUST",
-      "host": "HKUST",
-      "type": "Talk",
-      "summary": "University thesis defense. Check with the department about visitor access before travelling.",
-      "url": "https://calendar.hkust.edu.hk/events/phd-civil-engineering-reinforcement-learning-transit-route-network-design",
-      "start": "2026-12-21T10:00:00+08:00",
-      "end": "2026-12-21T13:00:00+08:00",
-      "feed": "hkust-calendar",
-      "topics": [
-        "ml"
-      ],
-      "id": "3a74e66e9651c7",
-      "languages": [
-        "en"
-      ]
-    },
-    {
-      "title": "From Video Generation Towards Consistent and Interactive World Models",
-      "city": "hk",
-      "type": "Talk",
-      "venue": "PQ303, PolyU",
-      "host": "PolyU Computing",
-      "url": "https://www.polyu.edu.hk/comp/-/media/department/comp/events/research-seminar/2026/20261221prof-tientsin-wong.pdf?rev=86b29dee570f4fa38c391821e081b5d5&hash=CAFAE8EDFB6E80C18F6DB44D9A07FB7E",
-      "start": "2026-12-21T11:00:00+08:00",
-      "end": "2026-12-21T12:00:00+08:00",
-      "feed": "polyu-comp",
-      "topics": [
-        "vision",
-        "ml"
-      ],
-      "id": "96aa158950aaaf",
-      "languages": [
-        "en"
-      ],
-      "languageInferred": true
     },
     {
       "title": "Thesis defense · Towards Unified 3D Scene Understanding and Generation",
@@ -693,6 +634,21 @@
       "coverSource": "https://luma.com/tdk8v932",
       "summary": "The organizer reviews registrations.",
       "host": "Animoca Brands, Minds by Animoca Brands"
+    },
+    {
+      "title": "Heterogeneous Design for Edge AI Systems with FPGA",
+      "city": "hk",
+      "venue": "SHB 1037, CUHK",
+      "host": "CUHK CSE",
+      "type": "Talk",
+      "url": "https://www.cse.cuhk.edu.hk/upcoming-events/heterogeneous-design-for-edge-ai-systems-with-fpga/",
+      "start": "2026-12-22T11:00:00+08:00",
+      "end": "2026-12-22T12:00:00+08:00",
+      "feed": "cuhk-cse",
+      "topics": [
+        "other"
+      ],
+      "id": "08bc999bb2f7fb"
     },
     {
       "title": "GAIC Global Artificial Intelligence Conference · AI Education Theme Forum (Shenzhen Stop)",
@@ -2166,6 +2122,33 @@
       "coverSource": "https://aieventnow.com/e/8a8ae69e1d/"
     },
     {
+      "title": "Startup Project Roadshow · Shenzhen (Dec 26)",
+      "titleZh": "12月26 创业项目路演 · 深圳",
+      "venue": "宝安区西乡梦想城B1梦想路演厅",
+      "venueZh": "宝安区西乡梦想城B1梦想路演厅",
+      "host": "深圳梦想城",
+      "type": "Meetup",
+      "city": "sz",
+      "fee": "See options",
+      "feeZh": "免费（出席保证金¥49，签到后全退）",
+      "ref": "7pd8ia",
+      "sourceUrl": "https://yatslist.com/e/7pd8ia/?ref=agent",
+      "url": "https://www.huodongxing.com/event/2891614305011",
+      "start": "2026-12-26T14:00:00+08:00",
+      "end": "2026-12-26T17:30:00+08:00",
+      "feed": "yat-sz",
+      "topics": [
+        "other"
+      ],
+      "id": "5f42888a9ca6ac",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true,
+      "cover": "https://wimg.huodongxing.com/logo/202612/2891614305011/186191766761065_v2.jpg@!wmlogo",
+      "coverSource": "https://www.huodongxing.com/event/2891614305011"
+    },
+    {
       "city": "sz",
       "title": "普通人轻资产 AI 创业沙龙",
       "titleZh": "普通人轻资产 AI 创业沙龙",
@@ -2191,29 +2174,30 @@
       "languageInferred": true
     },
     {
-      "title": "CES 2027 Preview · AI Hardware Landmark",
+      "title": "CES 2027 Preview: AI Hardware Landmark Shenzhen",
       "titleZh": "2027CES前瞻-AI硬件Landmark深圳站",
-      "city": "sz",
+      "venue": "深圳（地标空间，详细地址报名审核后可见）",
+      "venueZh": "深圳（地标空间，详细地址报名审核后可见）",
+      "host": "DuoDuoLand / 链洞察AI",
       "type": "Meetup",
-      "venue": "Shenzhen · Address after registration",
-      "venueZh": "深圳，报名后提供详细地址",
-      "summary": "Founders and product teams review demos of AI glasses and robots before CES. Attendance requires approval.",
-      "host": "DuoDuoLand × ChainInsight",
-      "fee": "See options",
-      "ref": "aen-f889312002",
-      "sourceUrl": "https://aieventnow.com/e/f889312002/",
+      "city": "sz",
+      "fee": "Free",
+      "feeZh": "免费（审核制）",
+      "ref": "ac69jt",
+      "sourceUrl": "https://yatslist.com/e/ac69jt/?ref=agent",
       "url": "https://www.huodongxing.com/event/9891740173700",
       "start": "2026-12-27T13:30:00+08:00",
       "end": "2026-12-27T18:30:00+08:00",
-      "feed": "organizer",
+      "feed": "yat-sz",
       "topics": [
         "embodied"
       ],
-      "id": "db31c65a2c39b6",
+      "id": "dfa65ffc48db86",
       "languages": [
         "cmn"
       ],
       "languageInferred": true,
+      "summary": "Founders and product teams review demos of AI glasses and robots before CES. Attendance requires approval.",
       "cover": "https://wimg.huodongxing.com/logo/202612/9891740173700/706192697634117_v2.jpg@!wmlogo",
       "coverSource": "https://www.huodongxing.com/event/9891740173700"
     },
@@ -2492,10 +2476,6 @@
         "other"
       ],
       "id": "e1f104edb62479",
-      "languages": [
-        "yue"
-      ],
-      "languageInferred": true,
       "cover": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/uploads/5l/784dff83-8900-461d-8737-437960646c13.png",
       "coverSource": "https://luma.com/dmcj5tps"
     },
@@ -3852,9 +3832,8 @@
       "venue": "Room 5583 (lift 29-30), HKUST",
       "host": "HKUST",
       "type": "Talk",
-      "summary": "A joint research seminar with Tinglong Dai on AI and supply chain planning. Check university access requirements before attending.",
       "url": "https://calendar.hkust.edu.hk/events/department-industrial-engineering-decision-analytics-joint-iedaisom-seminar-will-ai",
-      "cover": "https://calendar.hkust.edu.hk/sites/prod.ucal02.ust.hk/files/styles/960x/public/2026-12/Calender_Tinglong%20Dai.jpg?itok=unSYGIG2",
+      "cover": "https://calendar.hkust.edu.hk/sites/prod.ucal02.ust.hk/files/styles/960x/public/2026-12/Calender_Tinglong%20Dai.jpg?itok=xO96ToVC",
       "coverSource": "https://calendar.hkust.edu.hk/events/department-industrial-engineering-decision-analytics-joint-iedaisom-seminar-will-ai",
       "start": "2027-01-12T10:30:00+08:00",
       "end": "2027-01-12T11:30:00+08:00",
@@ -3865,7 +3844,8 @@
       "id": "31326fbec79d45",
       "languages": [
         "en"
-      ]
+      ],
+      "summary": "A joint research seminar with Tinglong Dai on AI and supply chain planning. Check university access requirements before attending."
     },
     {
       "title": "AI for Financial Services · Risk Management and Compliance",
@@ -4213,6 +4193,24 @@
         "ml"
       ],
       "id": "38227477705dee"
+    },
+    {
+      "city": "sz",
+      "title": "第五届大湾区大数据与人工智能大会暨广东省计算机学会 2026 年学术年会",
+      "titleZh": "第五届大湾区大数据与人工智能大会暨广东省计算机学会 2026 年学术年会",
+      "venue": "深圳大学（粤海校区）",
+      "venueZh": "深圳大学（粤海校区）",
+      "type": "Conference",
+      "ref": "forum-gba-bigdata-ai-2027",
+      "host": "深圳大学、广东省计算机学会",
+      "url": "https://wqai.ltd/calendar/event/gba-bigdata-ai-2027.html",
+      "start": "2027-01-15",
+      "end": "2027-01-17",
+      "feed": "wqai",
+      "topics": [
+        "other"
+      ],
+      "id": "9d7e2e25d70d3b"
     },
     {
       "title": "2027 TikTok Top Sellers AI Strategy Conference",
@@ -4982,7 +4980,7 @@
       "cover": "https://images.lumacdn.com/uploads/69/6277cd8b-1f70-422f-bf82-0b7a5d614394.png",
       "coverSource": "https://luma.com/xgk2hvml",
       "start": "2027-01-27T18:00:00+08:00",
-      "end": "2027-01-27T20:00:00+08:00",
+      "end": "2027-01-27T21:00:00+08:00",
       "feed": "luma-hk",
       "topics": [
         "other"
@@ -5010,26 +5008,6 @@
         "chips"
       ],
       "id": "3697b107b28deb"
-    },
-    {
-      "title": "Hybrid AI for Reliable Control of Distributed Energy Resources",
-      "city": "hk",
-      "venue": "Room 3574 (Lift 27/28), Conference Room, Civil Engineering, Academic Building, HKUST",
-      "host": "HKUST",
-      "type": "Talk",
-      "url": "https://calendar.hkust.edu.hk/events/civil-engineering-departmental-seminar-hybrid-ai-reliable-control-distributed-energy",
-      "cover": "https://calendar.hkust.edu.hk/sites/prod.ucal02.ust.hk/files/styles/960x/public/2026-12/28012027_Prof%20%20HU%20Qinran.jpg?itok=o5pSmQdO",
-      "coverSource": "https://calendar.hkust.edu.hk/events/civil-engineering-departmental-seminar-hybrid-ai-reliable-control-distributed-energy",
-      "start": "2027-01-28T09:30:00+08:00",
-      "end": "2027-01-28T10:30:00+08:00",
-      "feed": "hkust-calendar",
-      "topics": [
-        "other"
-      ],
-      "id": "c07850c1e0563a",
-      "languages": [
-        "en"
-      ]
     },
     {
       "title": "InnoX Embodied Intelligence Camp",
