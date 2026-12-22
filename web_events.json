@@ -259,5 +259,97 @@
       "embodied"
     ],
     "url": "https://www.robotechasia.com/zh-cn/about/zhgl.html"
+  },
+  {
+    "title": "AI, Law and Health · Cross-Cultural Perspectives",
+    "city": "hk",
+    "type": "Conference",
+    "venue": "Academic Conference Room, 11/F, Cheng Yu Tung Tower, Centennial Campus, The University of Hong Kong",
+    "start": "2027-01-06T13:15:00+08:00",
+    "end": "2027-01-06T14:30:00+08:00",
+    "url": "https://cmel.hku.hk/events/symposium-ai-law-health-cross-cultural-perspectives/",
+    "topics": [
+      "research",
+      "applied"
+    ],
+    "host": "HKU Centre for Medical Ethics and Law and UNESCO Chair in Bioethics and Human Rights",
+    "fee": "Free",
+    "summary": "A public symposium on AI autonomy, healthcare, privacy, dignity and human rights, with perspectives from secular, Christian, Confucian, Hindu and Islamic scholars."
+  },
+  {
+    "title": "Who Controls AI? · AI Ethics, Governance and Talent",
+    "titleZh": "誰在掌控AI？——AI倫理、治理與人才",
+    "city": "hk",
+    "type": "Conference",
+    "venue": "Lecture Hall, 4/F, Sun Hung Kai Centre, 30 Harbour Road, Wan Chai",
+    "start": "2027-01-08T14:30:00+08:00",
+    "end": "2027-01-08T17:30:00+08:00",
+    "url": "https://www.ourhkfoundation.org.hk/tc/events/%E8%AA%B0%E5%9C%A8%E6%8E%8C%E6%8E%A7ai%EF%BC%9F%E2%80%94%E2%80%94ai%E5%80%AB%E7%90%86%E3%80%81%E6%B2%BB%E7%90%86%E8%88%87%E4%BA%BA%E6%89%8D",
+    "topics": [
+      "research",
+      "applied"
+    ],
+    "host": "Our Hong Kong Foundation and CUHK Centre for Bioethics",
+    "summary": "A public English-language forum bringing together healthcare, biotechnology, law and technology leaders to discuss trustworthy AI, ethics, governance and talent."
+  },
+  {
+    "title": "Smart and Safe AI Workshop",
+    "titleZh": "「智用AI 安全先行」工作坊",
+    "city": "hk",
+    "type": "Workshop",
+    "venue": "Chamber Theatre, 22/F, United Centre, Admiralty",
+    "start": "2027-02-16T18:00:00+08:00",
+    "end": "2027-02-17T21:00:00+08:00",
+    "url": "https://www.chamber.org.hk/en/academy/W270216TD/smart-and-safe-ai-workshop",
+    "topics": [
+      "applied"
+    ],
+    "host": "Hong Kong General Chamber of Commerce Academy",
+    "summary": "A two-evening practical workshop on AI governance, model and deployment choices, data handling, vendor risk, incident response and drafting a company AI-use policy."
+  },
+  {
+    "title": "AI Personhood · Legal and Philosophical Perspectives",
+    "city": "hk",
+    "type": "Workshop",
+    "venue": "Academic Conference Room, 11/F, Cheng Yu Tung Tower, Centennial Campus, The University of Hong Kong",
+    "start": "2027-02-19T13:30:00+08:00",
+    "end": "2027-02-19T18:30:00+08:00",
+    "url": "https://ai-humanity.net/ai-personhood-legal-and-philosophical-perspectives/",
+    "topics": [
+      "research"
+    ],
+    "host": "HKU AI & Humanity Lab, Global AI Governance Hub and Law & Technology Centre",
+    "summary": "Legal scholars and philosophers examine whether AI systems should be treated as artificial persons, protected non-persons or full persons, and what evidence could justify each status."
+  },
+  {
+    "title": "AI Agents for Marketing",
+    "titleZh": "AI 營銷代理",
+    "city": "hk",
+    "type": "Workshop",
+    "venue": "HKU SPACE Centre computer lab, Hong Kong Island",
+    "start": "2027-02-28T10:00:00+08:00",
+    "end": "2027-02-28T17:00:00+08:00",
+    "url": "https://www.hkuspace.hku.hk/prog/ai-agents-for-marketing/",
+    "topics": [
+      "applied"
+    ],
+    "host": "HKU SPACE",
+    "fee": "HK$1,900",
+    "summary": "A one-day English course combining prompt patterns with hands-on content, research and campaign-assistant agents using tools including ChatGPT, Claude, Replit, Perplexity and Zapier AI."
+  },
+  {
+    "title": "ACIRS 2027 · Asia-Pacific Conference on Intelligent Robotic Systems",
+    "city": "hk",
+    "type": "Conference",
+    "venue": "City University of Hong Kong, Tat Chee Avenue, Kowloon",
+    "start": "2027-07-23",
+    "end": "2027-07-25",
+    "url": "https://www.acirs.org/",
+    "topics": [
+      "research",
+      "robotics"
+    ],
+    "host": "City University of Hong Kong",
+    "summary": "Research conference on robot learning and embodied intelligence, perception, planning, control, autonomous and multi-robot systems, human–robot interaction and robotics applications."
   }
 ]
