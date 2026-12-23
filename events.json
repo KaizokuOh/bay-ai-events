@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-23T14:34:45+08:00",
+  "updated": "2026-12-24T07:41:20+08:00",
   "topicVersion": 4,
   "sources": {
     "hkust": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true
     },
     "hkstp": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true
     },
     "yat-sz": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true
     },
     "yat-hk": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true
     },
     "assistant": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true
     },
     "gm": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true
     },
     "hkust-calendar": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "HKUST University Event Calendar",
       "page": "https://calendar.hkust.edu.hk/events/new"
     },
     "cuhk-cse": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "CUHK Computer Science & Engineering",
       "page": "https://www.cse.cuhk.edu.hk/all-events/"
     },
     "hku-cs": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "HKU Computer Science",
       "page": "https://www.cs.hku.hk/events/"
@@ -57,19 +57,19 @@
       "page": "https://sds.cuhk.edu.cn/en/taxonomy/term/298"
     },
     "slai": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "Shenzhen Loop Area Institute",
       "page": "https://www.slai.edu.cn/zh-hans/taxonomy/term/184"
     },
     "sustech": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "Southern University of Science and Technology",
       "page": "https://www.sustech.edu.cn/en/events.html"
     },
     "astri": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "Hong Kong ASTRI",
       "page": "https://www.astri.org/en/news/events"
@@ -81,103 +81,103 @@
       "page": "https://www.eventbrite.hk/d/hong-kong-sar--hong-kong/artificial-intelligence/"
     },
     "luma-hk": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "Luma · Hong Kong AI and tech",
       "page": "https://luma.com/discover/hongkong/ai"
     },
     "luma-sz": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "Luma · Shenzhen builders and robotics",
       "page": "https://luma.com/siah"
     },
     "luma-community": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "Luma · AI communities and startups",
       "page": "https://luma.com/startupshk"
     },
     "aen-sz": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "AIEventNow · Shenzhen",
       "page": "https://aieventnow.com/city/shenzhen/"
     },
     "aen-hk": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "AIEventNow · Hong Kong",
       "page": "https://aieventnow.com/city/hongkong/"
     },
     "lianpu": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "Lianpu · Shenzhen AI",
       "page": "https://lianpu.com/topics/shenzhen-ai"
     },
     "szmeetups": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "SZMeetups · Tech & Startups",
       "page": "https://szmeetups.com/meetups/tech-and-startups"
     },
     "polyu-comp": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "PolyU Computing",
       "page": "https://www.polyu.edu.hk/comp/news-and-events/research-seminars-and-conferences/"
     },
     "polyu-eee": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "PolyU Electrical & Electronic Engineering",
       "page": "https://www.polyu.edu.hk/eee/news-and-events/events/"
     },
     "polyu-ise": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "PolyU Industrial & Systems Engineering",
       "page": "https://www.polyu.edu.hk/ise/news-and-events/event-listing/"
     },
     "cityu-cs": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "CityUHK Computer Science",
       "page": "https://www.cs.cityu.edu.hk/en/events/cs-seminars/recent-cs-colloquiums"
     },
     "cityu-ds": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "CityUHK Data Science",
       "page": "https://www.ds.cityu.edu.hk/en/news-event/seminars/seminar-schedule"
     },
     "hku-lawtech": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "HKU Law Tech",
       "page": "https://www.lawtech.hku.hk/event/"
     },
     "wqai": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "GBA AI Calendar",
       "page": "https://wqai.ltd/calendar/"
     },
     "waytoagi": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "WaytoAGI Events",
       "page": "https://events.waytoagi.com/events"
     },
     "sustech-stat": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "SUSTech Statistics · Invited talks",
       "page": "https://stat-ds.sustech.edu.cn/portal/list/seminar"
     },
     "sustech-colloquium": {
-      "checked": "2026-12-23T14:34:45+08:00",
+      "checked": "2026-12-24T07:41:20+08:00",
       "ok": true,
       "label": "SUSTech Statistics · Colloquia",
       "page": "https://stat-ds.sustech.edu.cn/portal/list/ssScience"
@@ -210,432 +210,6 @@
       "languageInferred": true,
       "cover": "https://wimg.huodongxing.com/logo/202611/6886535419100/336156496437577_v2.jpg@!wmlogo",
       "coverSource": "https://www.huodongxing.com/event/6886535419100"
-    },
-    {
-      "title": "COSAI 2026 · Optimization, Statistics & AI",
-      "city": "hk",
-      "venue": "Room TU107, Core T, Hong Kong Polytechnic University",
-      "host": "Hong Kong Polytechnic University",
-      "type": "Workshop",
-      "summary": "Research workshop on optimization and statistics, including generative modelling and efficient LLM training. Registration starts on the 21st, with talks on the 22nd and 23rd.",
-      "url": "https://events.polyu.edu.hk/cosai/home",
-      "start": "2026-12-21T15:00:00+08:00",
-      "end": "2026-12-23T17:10:00+08:00",
-      "feed": "organizer",
-      "topics": [
-        "llms",
-        "ml"
-      ],
-      "id": "d30d043b04f492"
-    },
-    {
-      "title": "3rd Guangming Science City Sci-Fi Short Film Competition: International Screenings and Masterclass",
-      "titleZh": "第三届光明科学城科幻短片大赛：国际佳片展映+科幻大师班",
-      "venue": "Lecture Hall, 1F, Guangming District Library / Outdoor Atrium, Guangming Culture and Art Centre",
-      "venueZh": "光明区图书馆一楼报告厅 / 光明文化艺术中心户外中庭·艺术聚落",
-      "host": "Guangming District Culture Centre & Library",
-      "type": "Workshop",
-      "city": "sz",
-      "fee": "Free",
-      "feeZh": "免费（展映无需预约；大师班扫码报名）",
-      "ref": "jqufjk",
-      "sourceUrl": "https://yatslist.com/e/jqufjk/?ref=agent",
-      "url": "https://mp.weixin.qq.com/s/Vn2cZbi_p3CF3ZicTgKLKQ",
-      "start": "2026-12-22T15:00:00+08:00",
-      "end": "2026-12-23T19:00:00+08:00",
-      "feed": "yat-sz",
-      "topics": [
-        "llms",
-        "embodied"
-      ],
-      "id": "14b3dcbb4c129b"
-    },
-    {
-      "title": "SigmaStar Comake Developer Conference",
-      "city": "sz",
-      "type": "Conference",
-      "venue": "Sheraton Shenzhen Nanshan, Shenzhen",
-      "sourceUrl": "https://shenzhenassistant.com/events",
-      "url": "https://p.eda.cn/e-1443067248481665025",
-      "start": "2026-12-23",
-      "end": "2026-12-23",
-      "feed": "assistant",
-      "topics": [
-        "embodied"
-      ],
-      "id": "302878c2f4785b",
-      "cover": "https://file1.huaqiu.com/web3/M00/7C/27/wKgzfmsHxRiADDYaAAPOuXk93T0853.png",
-      "coverSource": "https://p.eda.cn/e-1443067248481665025"
-    },
-    {
-      "title": "2026 Greater Bay Area Sci-Tech Innovation Forum & Innovation Awards Demo Day",
-      "titleZh": "2026 粤港澳大湾区科技创新论坛暨粤港澳大湾区创新大奖 Demo Day",
-      "venue": "B1, Building B, Shenzhen Tsinghua Research Institute (39 Gaoxin South 9th Road, Nanshan)",
-      "venueZh": "深圳清华研究院新大楼 B 座负一层·会议厅、报告厅（南山区高新南九道 39 号）",
-      "host": "Hong Kong International Investment Association, Macau Economic & Livelihood Alliance",
-      "type": "Conference",
-      "city": "sz",
-      "feeZh": "票价见官方页",
-      "ref": "d64n3m",
-      "sourceUrl": "https://yatslist.com/e/d64n3m/?ref=agent",
-      "url": "https://doc.weixin.qq.com/forms/AJsAQQdSAEUAToArwZkACUCNC7vYpqsof_draft",
-      "start": "2026-12-23T08:30:00+08:00",
-      "end": "2026-12-23T18:10:00+08:00",
-      "feed": "yat-sz",
-      "topics": [
-        "agents",
-        "embodied",
-        "ml"
-      ],
-      "id": "6bc2e9f7a69d58"
-    },
-    {
-      "city": "sz",
-      "title": "思高科技|AI营销员工实战课",
-      "titleZh": "思高科技|AI营销员工实战课",
-      "venue": "深圳·南山区·前海深港青年梦工场北区M栋（1楼思高科技）",
-      "type": "Workshop",
-      "ref": "aen-fffbbf4336",
-      "host": "三哥前海AI企业家生态圈",
-      "fee": "¥99",
-      "sourceUrl": "https://aieventnow.com/e/fffbbf4336/",
-      "url": "https://www.huodongxing.com/event/6892312459200",
-      "cover": "https://aieventnow.com/covers/9950905485a8.jpg",
-      "coverSource": "https://aieventnow.com/e/fffbbf4336/",
-      "start": "2026-12-23T09:00:00+08:00",
-      "end": "2026-12-23T18:00:00+08:00",
-      "feed": "aen-sz",
-      "topics": [
-        "other"
-      ],
-      "id": "601c23917d97db",
-      "languages": [
-        "cmn"
-      ],
-      "languageInferred": true
-    },
-    {
-      "title": "AI Transformation Hands-on Workshop for Outbound Companies",
-      "titleZh": "出海企业AI转型实战工作坊",
-      "venue": "Shenzhen (exact venue after registration)",
-      "venueZh": "深圳（具体地点报名后可知）",
-      "host": "Meet Experience and Google Cloud",
-      "type": "Workshop",
-      "city": "sz",
-      "fee": "Free",
-      "feeZh": "免费",
-      "ref": "8fvuc3",
-      "sourceUrl": "https://yatslist.com/e/8fvuc3/?ref=agent",
-      "url": "https://www.huodongxing.com/event/3891169290500",
-      "start": "2026-12-23T10:00:00+08:00",
-      "end": "2026-12-23T17:00:00+08:00",
-      "feed": "yat-sz",
-      "topics": [
-        "agents",
-        "vision"
-      ],
-      "id": "344005d14c233e",
-      "languages": [
-        "cmn"
-      ],
-      "languageInferred": true,
-      "cover": "https://assets.qundaosys.com/uploads/web-event-cover/0000/web-event-cover_admin8_17975667603771776_md.webp",
-      "coverSource": "https://lianpu.com/event/chuhai-qiye-ai-zhuanxing-shizhan-gongzuofang"
-    },
-    {
-      "city": "sz",
-      "title": "WorkBuddy · Enterprise AI Bootcamp",
-      "titleZh": "WorkBuddy 企业 AI 落地实战训练营",
-      "venue": "深圳·南山区·海岸大厦（后海地铁站东座 B 栋 14 楼）",
-      "type": "Workshop",
-      "ref": "aen-7aa01e1a9b",
-      "host": "深圳市易尚云网络科技有限公司",
-      "fee": "¥198–415",
-      "sourceUrl": "https://aieventnow.com/e/7aa01e1a9b/",
-      "url": "https://www.huodongxing.com/event/5891025435400",
-      "cover": "https://aieventnow.com/covers/0a5b31c11d01.jpg",
-      "coverSource": "https://aieventnow.com/e/7aa01e1a9b/",
-      "start": "2026-12-23T10:00:00+08:00",
-      "end": "2026-12-23T17:30:00+08:00",
-      "feed": "aen-sz",
-      "topics": [
-        "agents"
-      ],
-      "id": "a7b0d75ae7c85b",
-      "languages": [
-        "cmn"
-      ],
-      "languageInferred": true
-    },
-    {
-      "title": "AI x TikTok Latin America operations summit",
-      "titleZh": "风起TikTok 拉美正当时 AIxTikTok科学操盘实战千人会",
-      "venue": "天安云谷国际会议厅",
-      "venueZh": "天安云谷国际会议厅",
-      "type": "Conference",
-      "city": "sz",
-      "fee": "Free",
-      "feeZh": "免费",
-      "ref": "7onl1m",
-      "sourceUrl": "https://yatslist.com/e/7onl1m/?ref=agent",
-      "url": "https://h5-party-ebz77.hudongba.com/party/ebz77.html",
-      "start": "2026-12-23T13:30:00+08:00",
-      "end": "2026-12-23T18:00:00+08:00",
-      "feed": "yat-sz",
-      "topics": [
-        "other"
-      ],
-      "id": "0f787809f1d325",
-      "languages": [
-        "cmn"
-      ],
-      "languageInferred": true,
-      "cover": "https://img-user-resource-uc.hudongba.cn/jootun_user_resource/upload/U36_yst1zu/image/202611/16_1794810671984_1305_9994.png?x-oss-process=style/pc-detail-post-image",
-      "coverSource": "https://h5-party-ebz77.hudongba.com/party/ebz77.html"
-    },
-    {
-      "title": "AII Smart Play · AI Toys and Companions",
-      "titleZh": "2026 AII 智玩生态大会",
-      "venue": "Galaxy G Hotel, Longgang",
-      "venueZh": "深圳星河吉酒店臻品之选一楼大宴会厅",
-      "host": "Qiu Zhiyue",
-      "type": "Conference",
-      "city": "sz",
-      "summary": "Toy makers discuss AI hardware, connected toys and interactive companions.",
-      "fee": "Free",
-      "feeZh": "免费",
-      "ref": "28f3ox",
-      "sourceUrl": "https://yatslist.com/e/28f3ox/?ref=agent",
-      "url": "https://h5-party-axf77.hudongba.com/party/axf77.html",
-      "start": "2026-12-23T13:30:00+08:00",
-      "end": "2026-12-23T18:30:00+08:00",
-      "feed": "yat-sz",
-      "topics": [
-        "other"
-      ],
-      "id": "0c04ba37c880d3",
-      "languages": [
-        "cmn"
-      ],
-      "languageInferred": true,
-      "cover": "https://img-user-resource-uc.hudongba.cn/jootun_user_resource/upload/U36_qaz6a/image/202612/10_1796892216354_1228_6392.png?x-oss-process=style/pc-detail-post-image",
-      "coverSource": "https://h5-party-axf77.hudongba.com/party/axf77.html"
-    },
-    {
-      "title": "AI Cross-border Social Media × Enterprise FDE Landing Salon",
-      "titleZh": "AI跨境社媒×企业FDE落地分享沙龙",
-      "venue": "2F, Tower T2, Lijincheng Center, Longhua, Shenzhen",
-      "venueZh": "深圳龙华利金城中心 T2 栋 2 楼",
-      "host": "Datawhale Shenzhen × Lijincheng Center",
-      "type": "Talk",
-      "city": "sz",
-      "fee": "Free",
-      "feeZh": "免费",
-      "ref": "bawxy5",
-      "sourceUrl": "https://yatslist.com/e/bawxy5/?ref=agent",
-      "url": "https://www.feishu.cn/share/base/form/shrcnLtrFRUwIUGERXZpYUFIPqg?share_link_type=qrcode&ccm_open_type=form_qrcode",
-      "start": "2026-12-23T14:00:00+08:00",
-      "end": "2026-12-23T17:30:00+08:00",
-      "feed": "yat-sz",
-      "topics": [
-        "other"
-      ],
-      "id": "954e806b42c83f",
-      "languages": [
-        "cmn"
-      ],
-      "languageInferred": true,
-      "cover": "https://assets.qundaosys.com/uploads/web-event-cover/0000/web-event-cover_admin8_17975667200166636_md.webp",
-      "coverSource": "https://lianpu.com/event/ai-cross-border-social-media-fde-salon"
-    },
-    {
-      "title": "Shenzhen Venture Day · AI & Robotics Session",
-      "titleZh": "2026.12.23 深圳创投日·人工智能与机器人专场",
-      "venue": "ICBC Private Banking Center, 52F, Excellence Times Plaza Phase 1, 4068 Yitian Rd, Futian",
-      "venueZh": "福田区益田路4068号卓越时代广场1期52楼工商银行私人银行中心",
-      "host": "Shenzhen Enterprise Technology Innovation Promotion Association",
-      "type": "Meetup",
-      "city": "sz",
-      "fee": "Free",
-      "feeZh": "免费",
-      "ref": "7eeomf",
-      "sourceUrl": "https://yatslist.com/e/7eeomf/?ref=agent",
-      "url": "https://h5-party-7zut7.hudongba.com/party/7zut7.html",
-      "start": "2026-12-23T14:00:00+08:00",
-      "end": "2026-12-23T17:00:00+08:00",
-      "feed": "yat-sz",
-      "topics": [
-        "embodied"
-      ],
-      "id": "345de214fc49d8",
-      "languages": [
-        "cmn"
-      ],
-      "languageInferred": true,
-      "cover": "https://img-user-resource-uc.hudongba.cn/jootun_user_resource/upload/U36_1ljqs/image/202612/21_1797845499554_1268_7323.png?x-oss-process=style/pc-detail-post-image",
-      "coverSource": "https://h5-party-7zut7.hudongba.com/party/7zut7.html"
-    },
-    {
-      "city": "sz",
-      "title": "鸿企AI企业提效日 第二场",
-      "titleZh": "鸿企AI企业提效日 第二场",
-      "venue": "深圳·龙华环智中心",
-      "type": "Meetup",
-      "ref": "aen-b3ca437cff",
-      "host": "深圳市瞳景科技有限公司",
-      "fee": "Free",
-      "sourceUrl": "https://aieventnow.com/e/b3ca437cff/",
-      "url": "https://www.huodongxing.com/event/3892621443200",
-      "cover": "https://aieventnow.com/covers/edf4323b9c34.jpg",
-      "coverSource": "https://aieventnow.com/e/b3ca437cff/",
-      "start": "2026-12-23T14:00:00+08:00",
-      "end": "2026-12-23T17:00:00+08:00",
-      "feed": "aen-sz",
-      "topics": [
-        "other"
-      ],
-      "id": "ab7eb5342e82f6",
-      "languages": [
-        "cmn"
-      ],
-      "languageInferred": true
-    },
-    {
-      "title": "3rd AI Trusted Sources & Brand GEO Closed-door Sharing",
-      "titleZh": "第三期 AI 可信信源与品牌 GEO 实战闭门分享会",
-      "venue": "Exact address shown after registration (Shenzhen)",
-      "venueZh": "报名后可查看详细地址（深圳）",
-      "host": "Lankuai Intelligence",
-      "type": "Workshop",
-      "city": "sz",
-      "fee": "Free",
-      "feeZh": "免费",
-      "ref": "2ufh4f",
-      "sourceUrl": "https://yatslist.com/e/2ufh4f/?ref=agent",
-      "url": "https://www.huodongxing.com/event/2892714613311",
-      "start": "2026-12-23T14:30:00+08:00",
-      "end": "2026-12-23T16:00:00+08:00",
-      "feed": "yat-sz",
-      "topics": [
-        "llms"
-      ],
-      "id": "194ad5bfd3424e",
-      "languages": [
-        "cmn"
-      ],
-      "languageInferred": true,
-      "cover": "https://aieventnow.com/covers/b0ed345acc63.jpg",
-      "coverSource": "https://aieventnow.com/e/59a8acbb91/"
-    },
-    {
-      "title": "AI Intelligent Enterprise Transformation Private Session",
-      "titleZh": "AI智能企业变革私享会",
-      "venue": "Rooms ABC, 28F Rainbow Building, Caitian South Road",
-      "venueZh": "彩田南路彩虹大厦28楼ABC室",
-      "host": "AI Intelligent Enterprise Transformation organizers",
-      "type": "Meetup",
-      "city": "sz",
-      "fee": "Free",
-      "feeZh": "免费",
-      "ref": "cazs1h",
-      "sourceUrl": "https://yatslist.com/e/cazs1h/?ref=agent",
-      "url": "https://h5-party-sfs77.hudongba.com/party/sfs77.html",
-      "start": "2026-12-23T14:30:00+08:00",
-      "end": "2026-12-23T17:00:00+08:00",
-      "feed": "yat-sz",
-      "topics": [
-        "other"
-      ],
-      "id": "cad250ed860f1d",
-      "languages": [
-        "cmn"
-      ],
-      "languageInferred": true,
-      "cover": "https://img-user-resource-uc.hudongba.cn/upload/_oss/userpartyimg/202612/14/1153645581797211809731_party0.png?x-oss-process=style/pc-detail-post-image",
-      "coverSource": "https://h5-party-sfs77.hudongba.com/party/sfs77.html"
-    },
-    {
-      "title": "Community Care Forum · AI Devices for Older Adults",
-      "titleZh": "2026老幼共融服务创新论坛",
-      "city": "sz",
-      "type": "Conference",
-      "venue": "2F, Qianhai International Convention Center",
-      "venueZh": "前海国际会议中心2楼",
-      "summary": "Sessions cover assistive AI devices for home care and a neighborhood platform for matching residents with support.",
-      "fee": "Free",
-      "ref": "aen-5d7a59a7e1",
-      "sourceUrl": "https://aieventnow.com/e/5d7a59a7e1/",
-      "url": "https://www.huodongxing.com/event/9891328661100",
-      "start": "2026-12-23T14:30:00+08:00",
-      "end": "2026-12-23T16:30:00+08:00",
-      "feed": "organizer",
-      "topics": [
-        "other"
-      ],
-      "id": "29e95f02965c72",
-      "languages": [
-        "cmn"
-      ],
-      "languageInferred": true,
-      "cover": "https://wimg.huodongxing.com/logo/202612/9891328661100/206189792774564_v2.jpg@!wmlogo",
-      "coverSource": "https://www.huodongxing.com/event/9891328661100"
-    },
-    {
-      "title": "GGC GO GLOBAL | Game AI & Pan-Entertainment Global Expansion Closed-Door Session",
-      "titleZh": "GGC GO GLOBAL｜游戏 AI·泛娱乐出海闭门会",
-      "venue": "Nanshan District (exact venue after approval)",
-      "venueZh": "南山区（具体地址报名审核后通知）",
-      "host": "GGC",
-      "type": "Meetup",
-      "city": "sz",
-      "fee": "Free",
-      "feeZh": "免费（申请审核制）",
-      "ref": "3yf9vg",
-      "sourceUrl": "https://yatslist.com/e/3yf9vg/?ref=agent",
-      "url": "https://luma.com/nkrddgyc",
-      "start": "2026-12-23T14:30:00+08:00",
-      "end": "2026-12-23T18:35:00+08:00",
-      "feed": "yat-sz",
-      "topics": [
-        "agents",
-        "vision",
-        "embodied"
-      ],
-      "id": "345e30b65cd6c1",
-      "cover": "https://aieventnow.com/covers/864b270aa17b.jpg",
-      "coverSource": "https://aieventnow.com/e/69e6e9bfc7/",
-      "languages": [
-        "cmn"
-      ],
-      "languageInferred": true
-    },
-    {
-      "title": "Back to the Future · A Pearl Social Salon",
-      "titleZh": "Back to the Future, A Pearl Social Salon",
-      "venue": "Central Hong Kong Island, Hong Kong",
-      "venueZh": "Central Hong Kong Island, Hong Kong",
-      "host": "Lucy S",
-      "type": "Meetup",
-      "city": "hk",
-      "summary": "A discussion of two views of AI over the next decade, comparing Elon Musk’s and Yuval Noah Harari’s predictions.",
-      "fee": "HK$250",
-      "feeZh": "HK$250",
-      "ref": "4h53sf",
-      "sourceUrl": "https://yatslist.com/hkevents/e/4h53sf/?ref=agent",
-      "url": "https://luma.com/bm83z0iv",
-      "start": "2026-12-23T19:00:00+08:00",
-      "end": "2026-12-23T21:00:00+08:00",
-      "feed": "yat-hk",
-      "topics": [
-        "embodied"
-      ],
-      "id": "864bc9350ece6b",
-      "languages": [
-        "en"
-      ],
-      "cover": "https://images.lumacdn.com/uploads/um/c89f63cb-86c1-4d6e-bb1b-0e74c936e063.png",
-      "coverSource": "https://luma.com/bm83z0iv",
-      "languageInferred": true
     },
     {
       "title": "FAIR plus x Guoxian Demo Hub, Session 13",
@@ -861,6 +435,31 @@
         "other"
       ],
       "id": "a5add9840ca54f"
+    },
+    {
+      "city": "sz",
+      "title": "AGENT 2048 Mayfly产品体验局",
+      "titleZh": "AGENT 2048 Mayfly产品体验局",
+      "venue": "深圳·南山区·盈峰中心（19F）",
+      "type": "Meetup",
+      "ref": "aen-dc22719bd3",
+      "host": "AGENT 2048组委会",
+      "fee": "Free",
+      "sourceUrl": "https://aieventnow.com/e/dc22719bd3/",
+      "url": "https://www.huodongxing.com/event/2892884265000",
+      "cover": "https://aieventnow.com/covers/2316a8df7eca.jpg",
+      "coverSource": "https://aieventnow.com/e/dc22719bd3/",
+      "start": "2026-12-24T18:30:00+08:00",
+      "end": "2026-12-24T19:00:00+08:00",
+      "feed": "aen-sz",
+      "topics": [
+        "agents"
+      ],
+      "id": "1f097f6fac8c9b",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
     },
     {
       "city": "sz",
@@ -2028,26 +1627,6 @@
       "languageInferred": true
     },
     {
-      "title": "AI VIDEO BATTLE Arena · Shenzhen (What would you shoot with AI in 3 hours?)",
-      "titleZh": "AI切磋大会｜VIDEO BATTLE模型竞技场·深圳（给你3小时，想用AI拍什么？）",
-      "venue": "National Base for International Cultural Trade (Overseas Center), 5F, Qianhai Yidu Building, Nanshan District",
-      "venueZh": "前海颐都大厦5楼国家对外文化贸易基地（出海中心）",
-      "host": "WaytoAGI",
-      "type": "Conference",
-      "city": "sz",
-      "feeZh": "票价见官方页",
-      "ref": "1ki6lq",
-      "sourceUrl": "https://yatslist.com/e/1ki6lq/?ref=agent",
-      "url": "https://events.waytoagi.com/collections/qiecuo-202612/register?event=e_bd3edfc0e4",
-      "start": "2026-12-27T13:30:00+08:00",
-      "end": "2026-12-27T18:00:00+08:00",
-      "feed": "yat-sz",
-      "topics": [
-        "vision"
-      ],
-      "id": "731abeb66f9b43"
-    },
-    {
       "title": "CES 2027 Preview: AI Hardware Landmark Shenzhen",
       "titleZh": "2027CES前瞻-AI硬件Landmark深圳站",
       "venue": "深圳（地标空间，详细地址报名审核后可见）",
@@ -2168,6 +1747,27 @@
       "languageInferred": true,
       "cover": "https://aieventnow.com/covers/65687f75de38.jpg",
       "coverSource": "https://aieventnow.com/e/bf646dc6e7/"
+    },
+    {
+      "title": "Duibai 'More Than Funny' Open Mic (AI and Me Theme)",
+      "titleZh": "对白·不止好笑开放麦（AI与我主题）",
+      "venue": "Duibai Space Academic Bar (Xili)",
+      "venueZh": "对白Space·学术酒吧（西丽店）",
+      "host": "Duibai Space Academic Bar",
+      "type": "Meetup",
+      "city": "sz",
+      "fee": "From ¥39",
+      "feeZh": "¥39起",
+      "ref": "g51aiu",
+      "sourceUrl": "https://yatslist.com/e/g51aiu/?ref=agent",
+      "url": "https://yatslist.com/e/g51aiu/",
+      "start": "2026-12-27T16:30:00+08:00",
+      "end": "2026-12-27T18:30:00+08:00",
+      "feed": "yat-sz",
+      "topics": [
+        "other"
+      ],
+      "id": "88ab4792c3724c"
     },
     {
       "title": "Bao'an AI Smart Hardware Investment Roadshow (7 Projects)",
@@ -2334,8 +1934,8 @@
     {
       "title": "AI Marketing Acquisition & Business Growth Seminar",
       "titleZh": "AI营销获客&企业增长研讨会",
-      "venue": "Conference hall, Building B, Technology Ecological Park, Nanshan",
-      "venueZh": "南山区科技生态园B栋会议厅",
+      "venue": "5F conference room, Xiangjiang Financial Center, Nanshan",
+      "venueZh": "南山区香江金融中心5F会议室",
       "host": "Fuguo Business School",
       "type": "Talk",
       "city": "sz",
@@ -2460,7 +2060,7 @@
       "host": "Physical AI Founders",
       "fee": "¥258",
       "sourceUrl": "https://aieventnow.com/e/7abc750948/",
-      "url": "https://www.huodongxing.com/event/2891440852800",
+      "url": "https://aieventnow.com/e/7abc750948/",
       "cover": "https://aieventnow.com/covers/0529825327a0.jpg",
       "coverSource": "https://aieventnow.com/e/7abc750948/",
       "start": "2026-12-29T19:30:00+08:00",
@@ -2730,7 +2330,7 @@
       "type": "Meetup",
       "ref": "aen-ab8312dd0b",
       "sourceUrl": "https://aieventnow.com/e/ab8312dd0b/",
-      "url": "https://www.huodongxing.com/event/2892598995100",
+      "url": "https://aieventnow.com/e/ab8312dd0b/",
       "cover": "https://aieventnow.com/covers/993fcd973e91.jpg",
       "coverSource": "https://aieventnow.com/e/ab8312dd0b/",
       "start": "2027-01-05T09:00:00+08:00",
@@ -2929,7 +2529,7 @@
       "host": "世界人工智能与物联网创新联盟（WAIA）",
       "fee": "¥199",
       "sourceUrl": "https://aieventnow.com/e/3f5563340e/",
-      "url": "https://www.huodongxing.com/event/1892139113400",
+      "url": "https://aieventnow.com/e/3f5563340e/",
       "cover": "https://aieventnow.com/covers/c6616167f0cc.jpg",
       "coverSource": "https://aieventnow.com/e/3f5563340e/",
       "start": "2027-01-06T14:00:00+08:00",
@@ -3113,7 +2713,7 @@
       "host": "北京曼顿培训网",
       "fee": "¥4380",
       "sourceUrl": "https://aieventnow.com/e/f6db083ef1/",
-      "url": "https://www.huodongxing.com/event/5891566425500",
+      "url": "https://aieventnow.com/e/f6db083ef1/",
       "cover": "https://aieventnow.com/covers/554bbb9d9885.jpg",
       "coverSource": "https://aieventnow.com/e/f6db083ef1/",
       "start": "2027-01-08",
@@ -3157,7 +2757,7 @@
       "host": "曼顿培训网",
       "fee": "¥4980",
       "sourceUrl": "https://aieventnow.com/e/5b8fbd0cfe/",
-      "url": "https://www.huodongxing.com/event/5891595526400",
+      "url": "https://aieventnow.com/e/5b8fbd0cfe/",
       "cover": "https://aieventnow.com/covers/c783ca7aac30.jpg",
       "coverSource": "https://aieventnow.com/e/5b8fbd0cfe/",
       "start": "2027-01-08",
@@ -3342,6 +2942,31 @@
       "languageInferred": true
     },
     {
+      "city": "sz",
+      "title": "AIRBOT P7具身智能实训营",
+      "titleZh": "AIRBOT P7具身智能实训营",
+      "venue": "深圳·南山区",
+      "type": "Meetup",
+      "ref": "aen-3203d05fc5",
+      "host": "具身智能之心、求之科技、同舟问智",
+      "sourceUrl": "https://aieventnow.com/e/3203d05fc5/",
+      "url": "https://aieventnow.com/e/3203d05fc5/",
+      "cover": "https://aieventnow.com/covers/1c709bea18cf.jpg",
+      "coverSource": "https://aieventnow.com/e/3203d05fc5/",
+      "start": "2027-01-09",
+      "end": "2027-01-10",
+      "feed": "aen-sz",
+      "topics": [
+        "agents",
+        "embodied"
+      ],
+      "id": "dba040d90eccb9",
+      "languages": [
+        "cmn"
+      ],
+      "languageInferred": true
+    },
+    {
       "title": "2027 Global AI Toys & AI Hardware Industry Chain Going-Global Matchmaking Exchange",
       "titleZh": "2027全球 AI玩具与AI硬件产业链出海对接交流会",
       "venue": "宝安区·宝立方国际会议中心",
@@ -3396,7 +3021,7 @@
       "host": "TT123、C牛出海、混沌大湾区 HUNDUN",
       "fee": "¥199",
       "sourceUrl": "https://aieventnow.com/e/6b16183963/",
-      "url": "https://www.huodongxing.com/event/7890587326300",
+      "url": "https://aieventnow.com/e/6b16183963/",
       "cover": "https://aieventnow.com/covers/347620d75a23.jpg",
       "coverSource": "https://aieventnow.com/e/6b16183963/",
       "start": "2027-01-09T09:00:00+08:00",
@@ -3857,6 +3482,22 @@
       "coverSource": "https://luma.com/ldq85ykx"
     },
     {
+      "title": "Ethically Responsible Use of AI in Healthcare · Lessons from AI Scribes",
+      "city": "hk",
+      "type": "Talk",
+      "venue": "SR304, 3/F, William M.W. Mong Block, 21 Sassoon Road, Pokfulam",
+      "host": "HKU Medical Ethics and Humanities Unit",
+      "summary": "An in-person seminar and panel on clinical, ethical and governance lessons from generative-AI scribes in primary care, including bias, deskilling and overreliance.",
+      "url": "https://mehu.hku.hk/26-27-mhcc-08-ethically-responsible-use-of-ai-in-healthcare-what-ai-scribes-in-primary-care-can-teach-us/",
+      "start": "2027-01-11T13:00:00+08:00",
+      "end": "2027-01-11T15:00:00+08:00",
+      "feed": "organizer",
+      "topics": [
+        "science"
+      ],
+      "id": "a5e6c11d7baed2"
+    },
+    {
       "title": "Build Sprint: 10 days in Shenzhen",
       "titleZh": "Build Sprint: 10 days in Shenzhen · 硬件机器人创始人10天冲刺",
       "venue": "Shenzhen (coworking space, exact venue confirmed after booking)",
@@ -4076,6 +3717,26 @@
         "other"
       ],
       "id": "d20cf2fbab82c0"
+    },
+    {
+      "title": "2027 Kickstarters: Human + Artificial Intelligence at the Workplace?",
+      "titleZh": "2027 Kickstarters: Human + Artificial Intelligence at the Workplace?",
+      "venue": "Faculty Lounge（83 Tat Chee Avenue, Hong Kong, KOW）",
+      "venueZh": "Faculty Lounge（83 Tat Chee Avenue, Hong Kong, KOW）",
+      "type": "Meetup",
+      "city": "hk",
+      "fee": "HK$349.77–402.76",
+      "feeZh": "HK$349.77–402.76",
+      "ref": "4pjrdk",
+      "sourceUrl": "https://yatslist.com/hkevents/e/4pjrdk/?ref=agent",
+      "url": "https://www.eventbrite.hk/e/2027-kickstarters-human-artificial-intelligence-at-the-workplace-tickets-2007749306222",
+      "start": "2027-01-12T19:00:00+08:00",
+      "end": "2027-01-12T22:00:00+08:00",
+      "feed": "yat-hk",
+      "topics": [
+        "other"
+      ],
+      "id": "985ddfeb9ca57d"
     },
     {
       "title": "Building a Personal Brand Without an Editor: A Cantonese Short Video in 20 Minutes with AI Skills",
@@ -4863,6 +4524,23 @@
       ]
     },
     {
+      "title": "Mathematics and AI · From Equations to an AI-Agent World",
+      "titleZh": "數學與人工智能的雙重探索：從方程到智慧體世界",
+      "city": "hk",
+      "type": "Talk",
+      "venue": "Lecture Hall, 1/F, Hong Kong Science Museum, Tsim Sha Tsui East",
+      "host": "HKUST School of Science and Hong Kong Science Museum",
+      "summary": "A Cantonese public talk and live demonstration of an AI-agent town whose characters learn, remember, plan, socialize and make autonomous decisions.",
+      "url": "https://science.hkust.edu.hk/zh-hant/events/quanminkexue2027",
+      "start": "2027-01-16T15:00:00+08:00",
+      "end": "2027-01-16T17:00:00+08:00",
+      "feed": "organizer",
+      "topics": [
+        "agents"
+      ],
+      "id": "6cc7a87facde2d"
+    },
+    {
       "title": "SZ Day Trip: Bots, Bubbles, & Bliss",
       "titleZh": "SZ Day Trip: Bots, Bubbles, & Bliss · MooMeetup 深圳一日游",
       "venue": "Shenzhen (meeting point shared after confirmation)",
@@ -5240,6 +4918,42 @@
       "id": "185f6655046cf7",
       "cover": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=2,background=white,quality=75,width=400,height=400/uploads/6d/8b2c5dbd-19b1-43d5-bb2b-0a2ca9178de4.png",
       "coverSource": "https://luma.com/ym7gxt0e"
+    },
+    {
+      "title": "全球高校AIGC創作大賽 創作者發佈會 香港站",
+      "city": "hk",
+      "venue": "City University of Hong Kong (CityU)",
+      "type": "Meetup",
+      "host": "AIGC ASIA, Zeneth Wong",
+      "summary": "The organizer reviews registrations.",
+      "url": "https://luma.com/cu31lvg4",
+      "cover": "https://images.lumacdn.com/uploads/qf/ece925e5-1ebe-4ba0-8d60-8d15c144eb7d.png",
+      "coverSource": "https://luma.com/cu31lvg4",
+      "start": "2027-01-23T14:00:00+08:00",
+      "end": "2027-01-23T18:00:00+08:00",
+      "feed": "luma-hk",
+      "topics": [
+        "other"
+      ],
+      "id": "5991ff376362c8"
+    },
+    {
+      "title": "羊年開局前，先把功課溫好。",
+      "city": "hk",
+      "venue": "LONGBRIDGE café（尖沙咀店）",
+      "type": "Meetup",
+      "host": "Marni Lee, Vivian Chan",
+      "summary": "The organizer reviews registrations.",
+      "url": "https://luma.com/o9j5tvci",
+      "cover": "https://images.lumacdn.com/uploads/uq/cac19e95-8b82-4497-a362-8877f186bc9a.png",
+      "coverSource": "https://luma.com/o9j5tvci",
+      "start": "2027-01-23T14:00:00+08:00",
+      "end": "2027-01-23T16:00:00+08:00",
+      "feed": "luma-hk",
+      "topics": [
+        "other"
+      ],
+      "id": "1c8e972246ea97"
     },
     {
       "title": "AI 2030 Summit Hong Kong 2027",
@@ -6078,6 +5792,22 @@
       ]
     },
     {
+      "title": "ISUN-AI 2027 · International Symposium on Drones and Artificial Intelligence",
+      "city": "sz",
+      "type": "Conference",
+      "venue": "Shenzhen (venue to be announced by the organizer)",
+      "host": "SARES, World UAV Federation and Piri Reis University",
+      "summary": "A research and industry symposium held with the Drone World Congress and Shenzhen International UAV Expo, covering autonomous navigation, aerial data analysis, onboard AI and safe field deployment.",
+      "url": "https://isun-ai.org/",
+      "start": "2027-05-20",
+      "end": "2027-05-23",
+      "feed": "organizer",
+      "topics": [
+        "embodied"
+      ],
+      "id": "3d8c32717d44fb"
+    },
+    {
       "title": "RobCE 2027 · Robotics and Control Engineering",
       "city": "sz",
       "type": "Conference",
@@ -6249,7 +5979,8 @@
         "agents",
         "embodied"
       ],
-      "id": "7b23fad39415f1"
+      "id": "7b23fad39415f1",
+      "titleZh": "AGIC 2027 深圳国际通用人工智能产业博览会暨 GERX 全球具身智能机器人产业博览会"
     },
     {
       "title": "CIOE 2027 · Optical Interconnects for AI Computing",
