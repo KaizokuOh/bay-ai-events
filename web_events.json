@@ -351,5 +351,69 @@
     ],
     "host": "City University of Hong Kong",
     "summary": "Research conference on robot learning and embodied intelligence, perception, planning, control, autonomous and multi-robot systems, human–robot interaction and robotics applications."
+  },
+  {
+    "title": "Ethically Responsible Use of AI in Healthcare · Lessons from AI Scribes",
+    "city": "hk",
+    "type": "Talk",
+    "venue": "SR304, 3/F, William M.W. Mong Block, 21 Sassoon Road, Pokfulam",
+    "start": "2027-01-11T13:00:00+08:00",
+    "end": "2027-01-11T15:00:00+08:00",
+    "url": "https://mehu.hku.hk/26-27-mhcc-08-ethically-responsible-use-of-ai-in-healthcare-what-ai-scribes-in-primary-care-can-teach-us/",
+    "topics": [
+      "research",
+      "applied"
+    ],
+    "host": "HKU Medical Ethics and Humanities Unit",
+    "summary": "An in-person seminar and panel on clinical, ethical and governance lessons from generative-AI scribes in primary care, including bias, deskilling and overreliance."
+  },
+  {
+    "title": "Mathematics and AI · From Equations to an AI-Agent World",
+    "titleZh": "數學與人工智能的雙重探索：從方程到智慧體世界",
+    "city": "hk",
+    "type": "Talk",
+    "venue": "Lecture Hall, 1/F, Hong Kong Science Museum, Tsim Sha Tsui East",
+    "start": "2027-01-16T15:00:00+08:00",
+    "end": "2027-01-16T17:00:00+08:00",
+    "url": "https://science.hkust.edu.hk/zh-hant/events/quanminkexue2027",
+    "topics": [
+      "research",
+      "applied"
+    ],
+    "host": "HKUST School of Science and Hong Kong Science Museum",
+    "summary": "A Cantonese public talk and live demonstration of an AI-agent town whose characters learn, remember, plan, socialize and make autonomous decisions."
+  },
+  {
+    "title": "ISUN-AI 2027 · International Symposium on Drones and Artificial Intelligence",
+    "city": "sz",
+    "type": "Conference",
+    "venue": "Shenzhen (venue to be announced by the organizer)",
+    "start": "2027-05-20",
+    "end": "2027-05-23",
+    "url": "https://isun-ai.org/",
+    "topics": [
+      "research",
+      "applied",
+      "robotics"
+    ],
+    "host": "SARES, World UAV Federation and Piri Reis University",
+    "summary": "A research and industry symposium held with the Drone World Congress and Shenzhen International UAV Expo, covering autonomous navigation, aerial data analysis, onboard AI and safe field deployment."
+  },
+  {
+    "title": "AGIC 2027 · Shenzhen General AI and Embodied Robotics Expo",
+    "titleZh": "AGIC 2027 深圳国际通用人工智能产业博览会暨 GERX 全球具身智能机器人产业博览会",
+    "city": "sz",
+    "type": "Expo",
+    "venue": "Shenzhen World Exhibition & Convention Center, Bao’an",
+    "start": "2027-09-01",
+    "end": "2027-09-03",
+    "url": "https://www.agicexpo.com/AIHTML/AGICIntro",
+    "topics": [
+      "applied",
+      "robotics",
+      "chips"
+    ],
+    "host": "Shenzhen Artificial Intelligence Industry Association and Ulink Media",
+    "summary": "A general-AI and embodied-robotics expo with more than 30 forums on AI technology and applications, agents, intelligent computing chips, AI infrastructure and robotics."
   }
 ]
