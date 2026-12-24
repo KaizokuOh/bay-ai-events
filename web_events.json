@@ -415,5 +415,35 @@
     ],
     "host": "Shenzhen Artificial Intelligence Industry Association and Ulink Media",
     "summary": "A general-AI and embodied-robotics expo with more than 30 forums on AI technology and applications, agents, intelligent computing chips, AI infrastructure and robotics."
+  },
+  {
+    "title": "BRAIN 2027 · Neuro-rehabilitation, Brain–Computer Interfaces and Robotics",
+    "city": "hk",
+    "type": "Conference",
+    "venue": "CUHK Medical Centre, 9 Chak Cheung Street, Sha Tin",
+    "start": "2027-01-30",
+    "end": "2027-01-31",
+    "url": "https://cu-brain.cuhk.edu.hk/",
+    "topics": [
+      "research",
+      "applied",
+      "robotics"
+    ],
+    "host": "CUHK Division of Neurosurgery, Department of Surgery",
+    "summary": "A multidisciplinary nervous-system conference with dedicated neuro-rehabilitation and brain–computer-interface sessions, neuro-interface technology, assistive technology and humanoid robotics."
+  },
+  {
+    "title": "WSDM 2027 · ACM Web Search and Data Mining Conference",
+    "city": "hk",
+    "type": "Conference",
+    "venue": "Cordis, Hong Kong, 555 Shanghai Street, Mong Kok",
+    "start": "2027-02-15",
+    "end": "2027-02-19",
+    "url": "https://www.wsdm-conference.org/2027/",
+    "topics": [
+      "research"
+    ],
+    "host": "ACM",
+    "summary": "The 20th ACM International Conference on Web Search and Data Mining, covering principled and applied research in web search, data mining, algorithms and social-web analysis."
   }
 ]
