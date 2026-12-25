@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-25T07:49:26+08:00",
+  "updated": "2026-12-25T14:59:45+08:00",
   "topicVersion": 4,
   "sources": {
     "hkust": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true
     },
     "hkstp": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true
     },
     "yat-sz": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true
     },
     "yat-hk": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true
     },
     "assistant": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true
     },
     "gm": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true
     },
     "hkust-calendar": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "HKUST University Event Calendar",
       "page": "https://calendar.hkust.edu.hk/events/new"
     },
     "cuhk-cse": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "CUHK Computer Science & Engineering",
       "page": "https://www.cse.cuhk.edu.hk/all-events/"
     },
     "hku-cs": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "HKU Computer Science",
       "page": "https://www.cs.hku.hk/events/"
@@ -57,19 +57,19 @@
       "page": "https://sds.cuhk.edu.cn/en/taxonomy/term/298"
     },
     "slai": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "Shenzhen Loop Area Institute",
       "page": "https://www.slai.edu.cn/zh-hans/taxonomy/term/184"
     },
     "sustech": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "Southern University of Science and Technology",
       "page": "https://www.sustech.edu.cn/en/events.html"
     },
     "astri": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "Hong Kong ASTRI",
       "page": "https://www.astri.org/en/news/events"
@@ -81,103 +81,103 @@
       "page": "https://www.eventbrite.hk/d/hong-kong-sar--hong-kong/artificial-intelligence/"
     },
     "luma-hk": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "Luma · Hong Kong AI and tech",
       "page": "https://luma.com/discover/hongkong/ai"
     },
     "luma-sz": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "Luma · Shenzhen builders and robotics",
       "page": "https://luma.com/siah"
     },
     "luma-community": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "Luma · AI communities and startups",
       "page": "https://luma.com/startupshk"
     },
     "aen-sz": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "AIEventNow · Shenzhen",
       "page": "https://aieventnow.com/city/shenzhen/"
     },
     "aen-hk": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "AIEventNow · Hong Kong",
       "page": "https://aieventnow.com/city/hongkong/"
     },
     "lianpu": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "Lianpu · Shenzhen AI",
       "page": "https://lianpu.com/topics/shenzhen-ai"
     },
     "szmeetups": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "SZMeetups · Tech & Startups",
       "page": "https://szmeetups.com/meetups/tech-and-startups"
     },
     "polyu-comp": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "PolyU Computing",
       "page": "https://www.polyu.edu.hk/comp/news-and-events/research-seminars-and-conferences/"
     },
     "polyu-eee": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "PolyU Electrical & Electronic Engineering",
       "page": "https://www.polyu.edu.hk/eee/news-and-events/events/"
     },
     "polyu-ise": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "PolyU Industrial & Systems Engineering",
       "page": "https://www.polyu.edu.hk/ise/news-and-events/event-listing/"
     },
     "cityu-cs": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "CityUHK Computer Science",
       "page": "https://www.cs.cityu.edu.hk/en/events/cs-seminars/recent-cs-colloquiums"
     },
     "cityu-ds": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "CityUHK Data Science",
       "page": "https://www.ds.cityu.edu.hk/en/news-event/seminars/seminar-schedule"
     },
     "hku-lawtech": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "HKU Law Tech",
       "page": "https://www.lawtech.hku.hk/event/"
     },
     "wqai": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "GBA AI Calendar",
       "page": "https://wqai.ltd/calendar/"
     },
     "waytoagi": {
       "checked": "2026-12-25T07:49:26+08:00",
-      "ok": true,
+      "ok": false,
       "label": "WaytoAGI Events",
       "page": "https://events.waytoagi.com/events"
     },
     "sustech-stat": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "SUSTech Statistics · Invited talks",
       "page": "https://stat-ds.sustech.edu.cn/portal/list/seminar"
     },
     "sustech-colloquium": {
-      "checked": "2026-12-25T07:49:26+08:00",
+      "checked": "2026-12-25T14:59:45+08:00",
       "ok": true,
       "label": "SUSTech Statistics · Colloquia",
       "page": "https://stat-ds.sustech.edu.cn/portal/list/ssScience"
@@ -1443,11 +1443,11 @@
         "vision"
       ],
       "id": "c23a7e495ecefe",
-      "summary": "Bring a laptop or phone to create a short film with code or a video model. Teams and individual creators are welcome.",
       "languages": [
         "cmn"
       ],
-      "languageInferred": true
+      "languageInferred": true,
+      "summary": "Spend three hours making a short film with code or a video model, then watch the screenings. Bring a phone or laptop to create, or join as a viewer."
     },
     {
       "title": "CES 2027 Preview: AI Hardware Landmark Shenzhen",
@@ -2508,6 +2508,25 @@
       "id": "9f128a5fd5979d",
       "cover": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1185234097%2F182288185266%2F1%2Foriginal.20260522-173943?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b35249c21d175bbca569f9f91a92f3df",
       "coverSource": "https://www.eventbrite.hk/e/-vibe-coding-workshop-tickets-2005359054916"
+    },
+    {
+      "city": "sz",
+      "title": "机器人数据采集产业发展研讨会（2027 · 深圳宝安）",
+      "titleZh": "机器人数据采集产业发展研讨会（2027 · 深圳宝安）",
+      "venue": "深圳 · 宝安区沙井 维纳斯皇家酒店（深圳国际会展中心店，沙井路 118 号）",
+      "venueZh": "深圳 · 宝安区沙井 维纳斯皇家酒店（深圳国际会展中心店，沙井路 118 号）",
+      "type": "Meetup",
+      "ref": "forum-robot-data-collection-forum-2027-sz",
+      "host": "艾邦智造（艾邦机器人）",
+      "sourceUrl": "https://wqai.ltd/calendar/event/robot-data-collection-forum-2027-sz.html",
+      "url": "https://www.aibang360.com/m/100346",
+      "start": "2027-01-07",
+      "end": "2027-01-07",
+      "feed": "wqai",
+      "topics": [
+        "embodied"
+      ],
+      "id": "9026f77550a94c"
     },
     {
       "title": "Hong Kong Cyber Trust & Future Readiness Seminar 2027",
